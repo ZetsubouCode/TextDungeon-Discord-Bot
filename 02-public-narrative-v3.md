@@ -1,0 +1,190 @@
+# Nusantara Dungeon
+
+![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+
+*The Price of Desire*
+
+**Public Narrative — V3.0**  
+Bahasa: Indonesia · Status: calon naskah publik, menunggu persetujuan redaksional
+
+---
+
+## The Calamity of Kalimantan
+
+Selama berabad-abad, kisah mengenai makhluk supernatural diwariskan dari generasi ke generasi di penjuru Nusantara. Di tengah kerajaan-kerajaan yang telah berkembang seiring kemajuan ilmu pengetahuan, beberapa kisah bertahan sebagai kepercayaan, beberapa memudar menjadi takhayul. Sesekali, terjadi peristiwa yang membuat batas di antara keduanya sulit dibedakan.
+
+Hingga sesuatu jatuh dari langit.
+
+Lembaga Penerbangan dan Antariksa Nasional (LAPAN) mendeteksi sebuah objek langit tak dikenal yang jatuh di pedalaman Kalimantan. Sebelum penyelidikan dapat dilakukan, kabut pekat menyelimuti kawasan tersebut. Tidak ada yang mampu memastikan apa yang tersisa di lokasi jatuhnya objek itu.
+
+Perkampungan mulai kehilangan penghuninya. Jalan-jalan yang dahulu dilalui setiap hari menjadi jalan tanpa kepulangan. Di perbatasan kabut, kesaksian mengenai sosok-sosok dari cerita rakyat mulai bermunculan.
+
+Tim kepolisian yang dikirim untuk mencari para korban kehilangan kontak. Ketika malapetaka itu berkembang menjadi ancaman keamanan, Kerajaan Mandala Raya mengerahkan NAYAKALARA, satuan pasukan khusus kebanggaan takhta.
+
+Ekspedisi tersebut pun berakhir dengan kegagalan. Persenjataan terbaik kerajaan ternyata tidak cukup untuk menghadapi sesuatu yang selama ini nyaris tidak pernah mereka jumpai.
+
+Sementara itu, kabut terus meluas.
+
+Tak satu pun ilmu spiritual yang dikenal kerajaan pernah diuji menghadapi malapetaka sebesar ini. Kini takhta membutuhkan orang-orang dengan kemampuan yang tidak dimiliki oleh pasukannya. Sebuah sayembara diumumkan ke seluruh penjuru Nusantara.
+
+> Kepada siapa pun yang mampu mengakhiri malapetaka Kalimantan, takhta bersumpah untuk mengabulkan satu permintaan, selama permintaan tersebut berada dalam kuasa kerajaan.
+
+Sebuah janji yang dapat mengangkat rakyat jelata menjadi bangsawan, memberikan pengampunan kepada seorang buronan, atau menjamin kehidupan yang tak akan pernah mengenal kekurangan.
+
+Para praktisi spiritual, pemburu makhluk supernatural, pencari kekayaan, dan mereka yang tak lagi menemukan jalan keluar dari kehidupannya mulai berdatangan.
+
+Wilayah di balik kabut itu kemudian dikenal sebagai *dungeon*.
+
+Tidak seorang pun mengetahui apa yang sesungguhnya menanti di pusatnya. Namun, bagi sebagian manusia, ketidakpastian di balik kabut masih lebih menjanjikan daripada kepastian akan kehidupan yang mereka jalani.
+
+Maka, mereka pun melangkah masuk.
+
+---
+
+## Raden Mandala
+
+*The Overshadowed Prince*  
+**Recognition · Envy**
+
+> Aku muak berada di bawah bayang-bayangnya. Kita lihat siapa yang sebenarnya pantas mengenakan mahkota.
+
+Di istana Mandala Raya, terdapat dua pangeran, tetapi hanya satu nama yang selalu disambut dengan kebanggaan.
+
+Raden Mandala mengenal nama itu lebih baik daripada namanya sendiri.
+
+Dari ruang pendidikan hingga arena latihan, setiap pencapaiannya selalu diukur dengan pencapaian sang kakak. Bahkan kemahirannya dalam ilmu cahaya, warisan spiritual keluarga kerajaan, tak pernah cukup untuk membebaskannya dari perbandingan tersebut.
+
+Ketika kakaknya ditetapkan sebagai putra mahkota, Raden berdiri di antara para bangsawan, bertepuk tangan dengan senyum yang telah ia sempurnakan selama bertahun-tahun. Mahkota itu belum dikenakan, tetapi istana telah memperlakukannya seolah-olah takhta tidak lagi dapat diperebutkan.
+
+Sayembara Kalimantan menawarkan kesempatan yang tak pernah diberikan oleh istana. Namun, permohonan Raden untuk terlibat ditolak. Nyawa seorang pangeran bukan sesuatu yang bersedia dipertaruhkan oleh kerajaan. Kakaknya pun memintanya untuk tetap tinggal.
+
+Sekali lagi, Raden diminta menerima keputusan yang dibuat orang lain atas namanya.
+
+Kali ini, ia tidak membantah.
+
+Tanpa restu keluarga maupun izin kerajaan, Raden meninggalkan istana. Ia tidak mendaftarkan diri sebagai peserta sayembara; tak ada hadiah yang ingin ia tagih dari takhta.
+
+Ia hanya perlu kembali membawa sebuah kemenangan yang bahkan kakaknya belum mampu persembahkan.
+
+*Heir to the light. Prisoner of the shadow.*
+
+---
+
+## Indrayani
+
+*The Forbidden Seeker*  
+**Power · Greed**
+
+> Mereka menyebutnya kutukan hanya karena mereka tidak memahami cara mengendalikannya.
+
+Di antara pegunungan Jayawijaya, nama Indrayani pernah diucapkan dengan penuh harapan oleh mereka yang tidak lagi dapat ditolong dengan cara biasa.
+
+Kini, nama yang sama tercantum dalam daftar buronan.
+
+Bagi seorang praktisi spiritual yang telah lama melampaui batas ilmu sesamanya, perbedaan antara ilmu suci dan ilmu terlarang tak lebih dari keberanian untuk mempelajarinya. Orang-orang yang mempercayakan hidup mereka kepadanya kelak menjadi bagian dari sebuah ritual yang tak pernah seharusnya dilakukan.
+
+Ketika pihak berwenang menemukan tempat ritual tersebut, Indrayani telah menghilang. Yang tersisa hanyalah para korban dan jejak praktik spiritual yang tak mampu mereka pahami.
+
+Kalimantan semula hanyalah tempat persembunyian. Hingga sesuatu jatuh dari langit dan kabut mulai menampakkan fenomena yang membuat seluruh pencapaiannya terasa begitu kecil.
+
+Di perbatasan kabut, Indrayani mengenali gejala spiritual yang tak pernah ia saksikan dalam seluruh pencariannya. Kisah-kisah yang selama ini hanya berbisik di telinga manusia kini memperoleh wujud. Jika sesuatu di dalamnya mampu melakukan hal semacam itu, kemungkinan apa lagi yang tersimpan di sana?
+
+Ketika orang-orang berusaha menjauh dari kabut, Indrayani justru mendekatinya. Ia tak pernah menyerahkan namanya kepada petugas sayembara.
+
+Kerajaan menginginkan akhir dari fenomena itu.
+
+Indrayani menginginkan awal dari sesuatu yang jauh lebih besar.
+
+*Knowledge without restraint. Ambition without end.*
+
+---
+
+## Rastra Sewakotma
+
+*The Cursed Survivor*  
+**Redemption · Guilt**
+
+> Semua telah direnggut dariku. Jika menjadi monster adalah harga yang perlu kubayar, kenapa aku harus takut?
+
+Tidak pernah sekalipun Rastra Sewakotma membayangkan bahwa ia akan kembali dari sebuah misi seorang diri.
+
+Sebagai komandan NAYAKALARA, ia terbiasa memimpin orang-orang yang mempercayakan nyawa mereka kepadanya. Namun, di balik kabut Kalimantan, ia menemukan korban-korban yang telah kehilangan bentuk kemanusiaannya dan makhluk-makhluk yang tak dapat dilukai oleh persenjataan terbaiknya.
+
+Sebagian anggota pasukannya ia saksikan gugur. Sebagian lainnya hanya meninggalkan suara terakhir dari balik perangkat komunikasi. Ketika suara-suara itu lenyap, Rastra bahkan tak lagi mengetahui ke arah mana ia harus mencari mereka.
+
+Ingatan mengenai saat-saat berikutnya terputus. Yang ia ingat ketika tersadar adalah sebuah tanda asing pada tubuhnya—*The Mark*—dan untuk pertama kalinya, serangannya mampu melukai makhluk yang sebelumnya tak tersentuh. Dengan kekuatan yang tak ia pahami itu, Rastra berhasil keluar dari kabut. Seorang diri.
+
+Ia pulang membawa sebuah laporan, tetapi tanda yang tampak pada tubuhnya justru menjadi alasan untuk meragukan setiap kata yang ia ucapkan. Di lingkungan istana, beredar tuduhan bahwa kutukan itulah yang membuatnya menghabisi pasukannya sendiri.
+
+Tak seorang pun mampu membuktikannya. Kerajaan tetap merenggut pangkatnya dan menyingkirkannya dari NAYAKALARA.
+
+Tak lama kemudian, takhta menjanjikan segala sesuatu kepada siapa pun yang mampu menyelesaikan misi yang telah membuatnya kehilangan segalanya.
+
+Sementara itu, setiap kali Rastra menggunakan kekuatan tanda tersebut, suara-suara yang ditinggalkannya di dalam kabut terdengar semakin jelas.
+
+Rastra kembali mempersiapkan persenjataannya.
+
+Ia tidak lagi memiliki perintah untuk dipatuhi, pangkat untuk dipertahankan, ataupun kerajaan untuk dilayani.
+
+Namun, masih ada sebuah misi yang belum selesai.
+
+*A soldier without a kingdom. A duty without an end.*
+
+---
+
+## Pandung Cora
+
+*The Reluctant Thief*  
+**Freedom · Shame**
+
+> Orang kaya menyebutnya keberanian ketika mereka mempertaruhkan nyawa. Orang miskin menyebutnya pilihan terakhir.
+
+Semasa kecil, Pandung Cora sering mendengar kedua orang tuanya mengatakan bahwa mereka telah makan, meskipun tak pernah ada cukup makanan untuk tiga orang.
+
+Mereka mengajarkannya untuk tidak mengambil sesuatu yang bukan miliknya, bahkan ketika kelaparan membuat kejujuran terasa seperti sebuah kemewahan.
+
+Kerja keras dan penghematan tak mampu menjauhkan mereka dari kemiskinan. Pada akhirnya, kelaparan merenggut keduanya, meninggalkan Pandung dengan sebuah liontin sederhana dan kehidupan yang telah mereka pertahankan dengan mengorbankan kehidupan mereka sendiri.
+
+Pandung masih mengingat rasa makanan pertama yang ia curi.
+
+Juga rasa malu yang menyertainya.
+
+Bertahun-tahun kemudian, tangan yang dahulu diajarkan untuk tidak mengambil milik orang lain telah menjadi begitu terampil melakukannya. Sepasang belati menemaninya melewati jalan-jalan yang tidak memberikan perlindungan kepada orang seperti dirinya.
+
+Namun, dari segala benda berharga yang pernah berada dalam genggamannya, hanya satu yang tak pernah sanggup ia tukarkan dengan makanan: liontin peninggalan orang tuanya.
+
+Terkadang ia berharap mereka dahulu memilih untuk mencuri. Mungkin mereka masih hidup. Mungkin ia tak perlu tumbuh menjadi seseorang yang akan membuat mereka kecewa.
+
+Kabar tentang sayembara membawanya ke sebuah pos di perbatasan kabut, sekadar untuk mencari tahu apakah masih ada kesempatan bagi orang seperti dirinya. Di sana, seorang praktisi spiritual mengenali daya perlindungan yang tersimpan dalam liontin yang selalu ia kenakan. Benda sederhana itu ternyata mampu menyalurkan energi spiritual, bahkan melalui belati di tangannya.
+
+Kini ada kemungkinan bahwa ia bisa melawan apa yang menanti di balik kabut.
+
+Pandung mendaftarkan dirinya sebagai peserta sayembara. Ia tak menginginkan mahkota ataupun kejayaan; ia hanya ingin memperoleh kehidupan yang tak lagi mengharuskannya mencuri untuk melihat hari esok.
+
+Untuk kesekian kalinya, orang tuanya seakan memberinya sesuatu yang tidak mampu diberikan oleh dunia.
+
+Sebuah kesempatan.
+
+*A stolen livelihood. An inherited hope.*
+
+---
+
+![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+
+## The Price of Desire
+
+*Empat manusia. Empat keinginan. Satu malapetaka.*
+
+Seorang pangeran yang mendambakan mahkota.
+
+Seorang dukun yang mendambakan kekuatan.
+
+Seorang prajurit yang mendambakan penebusan.
+
+Seorang pencuri yang mendambakan kebebasan.
+
+**Tidak semuanya datang untuk menjadi pahlawan.**
+
+**Namun, semuanya memiliki harga yang harus dibayar.**
+
+![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
