@@ -4,7 +4,7 @@
 
 # Nusantara Dungeon — Narrative Bible
 
-> **Peringatan spoiler:** Referensi internal ini memuat riwayat karakter, manifestasi akhir, dan hasil perjalanan yang telah disetujui.
+> **Peringatan spoiler:** Identitas manifestasi akhir dan hasil perjalanan diungkap pada [bagian 7.3](#73-character-specific-final-boss) dan [bagian 8](#8-resolusi-naratif).
 
 <p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
 
@@ -26,12 +26,12 @@ Dokumen ini adalah referensi internal, bukan naskah yang wajib diperlihatkan kep
 - **TBC — To Be Confirmed / Discussed:** detail yang belum ditetapkan. Usulan di dalamnya bukan canon.
 - **Deprecated / Legacy:** konsep terdahulu yang diganti atau tidak lagi digunakan sebagai fondasi.
 
-Jika naskah publik bertentangan dengan keputusan canon, revisi naskah publik; jangan diam-diam mengubah canon. Seluruh keputusan masih dapat direvisi oleh pemilik proyek. Detail redaksional V3 menunggu persetujuan. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
+Jika naskah publik diduga bertentangan dengan canon, catat perbedaannya untuk peninjauan pemilik proyek. Redaksi V3 dilindungi dan masih menunggu persetujuan. Perubahan redaksi atau canon memerlukan persetujuan eksplisit. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
 
 ### Prinsip penulisan publik
 
 - Cerita utama berdiri sendiri tanpa menjadikan satu playable character sebagai protagonis utama.
-- Introduksi karakter singkat, berpusat pada konflik dan keputusan masuk dungeon; gunakan subteks, citraan, tindakan, dan benda simbolis, bukan uraian psikologi atau kronologi lengkap.
+- Prosa V3 memakai subteks, citraan, tindakan, dan benda simbolis. Profil karakter menampilkan cerita itu secara utuh, lalu memberi konteks psikologi dan kronologi dalam bagian tersendiri.
 - Informasi yang pemain perlukan harus dapat dipahami tanpa membaca dokumen internal.
 - Misteri disengaja boleh tidak terjawab; kontradiksi sebab-akibat tidak boleh ditutupi dengan label misteri.
 - Detail gameplay dan kemampuan numerik tidak ditetapkan oleh dokumen ini.
@@ -76,7 +76,7 @@ Mandala Raya adalah kerajaan asal Raden sekaligus kerajaan yang berwenang menang
 
 Fenomena spiritual sudah ada sebelum malapetaka Kalimantan. Fenomena itu langka, sporadis, sulit dibuktikan secara konsisten, dan umumnya terbatas skalanya. Tidak semua orang yang mengaku praktisi spiritual memiliki kemampuan nyata. Masyarakat dapat mempunyai pandangan berbeda tentang kebenaran kisah-kisah tersebut.
 
-Malapetaka Kalimantan memperlihatkan fenomena supernatural dalam skala yang belum pernah dihadapi kerajaan. Identitas objek langit, hubungan kausal persisnya dengan kabut, dan hakikat sumber fenomena tetap merupakan misteri disengaja. Jangan menyatakan objek itu pasti meteorit, inti energi, alien, atau entitas tertentu.
+Malapetaka Kalimantan memperlihatkan fenomena supernatural dalam skala yang belum pernah dihadapi kerajaan. Identitas objek langit, hubungan kausal persisnya dengan kabut, dan hakikat sumber fenomena tetap merupakan misteri disengaja. Dugaan bahwa objek itu adalah meteorit, inti energi, alien, atau entitas tertentu belum dikonfirmasi.
 
 ### 3.3 Hukum interaksi spiritual (Approved)
 
@@ -93,7 +93,11 @@ Sumber yang sudah ditetapkan:
 
 Cahaya dan ilmu terlarang tidak otomatis menentukan moralitas pemiliknya. Hukum umum tentang akumulasi energi dari emosi, niat, dan tindakan: **TBC**. Kasus minimum liontin Pandung yang mengakumulasi energi positif dari sikap orang tuanya sudah disetujui; jangan menyimpulkan semua benda otomatis memperoleh kekuatan dari emosi.
 
-*Spiritual Resonance* adalah istilah kerja, bukan nama resmi yang wajib ditampilkan di game. Tidak ada aturan damage, tipe elemen, resource, skill, atau balancing yang ditetapkan di sini.
+*Spiritual Resonance* masih merupakan istilah kerja. Nama resminya belum ditetapkan.
+
+#### Batas mekanik interaksi spiritual
+
+Aturan damage, tipe elemen, resource, skill, dan balancing masih terbuka.
 
 ### 3.4 Respons kerajaan dan sayembara (Approved)
 
@@ -107,9 +111,11 @@ Sayembara merupakan mobilisasi sukarela atas kemampuan di luar kerajaan. Praktis
 
 > Kepada siapa pun yang mampu mengakhiri malapetaka Kalimantan, takhta bersumpah untuk mengabulkan satu permintaan, selama permintaan tersebut berada dalam kuasa kerajaan.
 
+#### Hadiah dan ukuran keberhasilan
+
 Hadiah bersifat politis/material dan administratif, bukan pengabulan keinginan secara magis. Contoh: kekayaan, tanah, pengampunan, gelar, perlindungan atau akses sumber daya yang dapat diberikan takhta. Risiko anomali yang terus meluas melampaui biaya satu permintaan.
 
-Tujuan resmi: menghentikan malapetaka, bukan menghancurkan inti meteor yang keberadaannya belum diketahui. Keberhasilan dapat diperiksa melalui surutnya kabut, berhentinya perluasan dan fenomena supernatural, serta penyelidikan setelah akses pulih. Identitas pemenang dapat diverifikasi melalui bukti dan kesaksian; mekanisme administratif rinci bukan prioritas.
+Tujuan resminya adalah menghentikan malapetaka. Keberadaan inti meteor belum dikonfirmasi. Keberhasilan dapat diperiksa melalui surutnya kabut, berhentinya perluasan dan fenomena supernatural, serta penyelidikan setelah akses pulih. Identitas pemenang dapat diverifikasi melalui bukti dan kesaksian. Tata cara resmi klaim masih terbuka.
 
 ## 4. Kronologi internal (Approved)
 
@@ -127,7 +133,7 @@ Tanggal dan jarak waktu pasti **TBC**. Urutan berikut menjadi batas kontinuitas;
 | The Four Desires | Raden ditolak dan menyelinap masuk; Indrayani mengejar kemungkinan kekuatan tanpa mendaftar; Rastra kembali atas kehendak sendiri; Pandung mengetahui kemampuan liontinnya di pos sebelum memutuskan ikut sayembara. |
 | The Dungeon | Perjalanan playable character dimulai selama malapetaka belum berakhir. |
 
-Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter tidak harus masuk bersamaan atau bertemu. Setiap rute merupakan kemungkinan perjalanan tersendiri. [G10](../03-arsenal/game-identity.md#g01g12) menetapkan bahwa replay terdiri dari perjalanan independen tanpa time loop. Posisi karakter lain dalam satu rute tetap TBC.
+Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter tidak harus masuk bersamaan atau bertemu. Setiap rute merupakan kemungkinan perjalanan tersendiri. [Replay](../03-arsenal/core-gameplay.md#replay-ketidakpastian-dan-durasi) terdiri dari perjalanan independen tanpa kebangkitan atau time loop. Belum ada protagonis atau ending universal. Posisi karakter lain dalam satu rute tetap terbuka.
 
 ## 5. Character foundation
 
@@ -144,19 +150,19 @@ Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter
 
 ### 5.1 Raden Mandala — The Overshadowed Prince
 
-[Profil Raden Mandala](../02-characters/raden-mandala.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
+[Profil Raden Mandala](../02-characters/raden-mandala.md) memuat cerita V3 lengkap, epigraf aktif, biografi, dan rincian kekuatan.
 
 ### 5.2 Indrayani — The Forbidden Seeker
 
-[Profil Indrayani](../02-characters/indrayani.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
+[Profil Indrayani](../02-characters/indrayani.md) memuat cerita V3 lengkap, epigraf aktif, biografi, dan rincian kekuatan.
 
 ### 5.3 Rastra Sewakotma — The Cursed Survivor
 
-[Profil Rastra Sewakotma](../02-characters/rastra-sewakotma.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
+[Profil Rastra Sewakotma](../02-characters/rastra-sewakotma.md) memuat cerita V3 lengkap, epigraf aktif, biografi, dan rincian kekuatan.
 
 ### 5.4 Pandung Cora — The Reluctant Thief
 
-[Profil Pandung Cora](../02-characters/pandung-cora.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
+[Profil Pandung Cora](../02-characters/pandung-cora.md) memuat cerita V3 lengkap, epigraf aktif, biografi, dan rincian kekuatan.
 
 ## 6. Antitesis karakter
 
@@ -172,7 +178,7 @@ Raden membenci bayang-bayang keluarganya; Pandung merasa tidak layak atas pengor
 
 Indrayani mengorbankan orang lain demi memperoleh kekuatan. Rastra bersedia mengorbankan dirinya demi orang lain. Indrayani mengejar kekuatan karena tidak pernah merasa cukup; Rastra menerima kekuatan yang tidak pernah ia inginkan karena tidak lagi memiliki pilihan.
 
-Bagi Indrayani, menjadi monster mungkin sebuah pencapaian. Bagi Rastra, menjadi monster merupakan harga yang terpaksa ia bayar. Indrayani dapat menyelamatkan orang lain tanpa berniat demikian, sementara Rastra dituduh membunuh orang-orang yang ingin diselamatkannya.
+Bagi Indrayani, menjadi monster mungkin sebuah pencapaian. Bagi Rastra, menjadi monster merupakan harga yang terpaksa ia bayar.
 
 ### Antitesis tambahan
 
@@ -211,11 +217,17 @@ Kabut mampu memanifestasikan ingatan, ketakutan, kepercayaan, trauma, kebencian,
 
 Contoh tema transisi (eksplorasi, **TBC**): Raden—hierarki kerajaan dan bayang-bayang; Indrayani—ritual dan obsesi; Rastra—jejak ekspedisi; Pandung—kemiskinan, keluarga, dan penghakiman diri.
 
-Daftar folklor harus diriset ketika mengembangkan bestiary; jangan menganggap semua makhluk dari README lama wajib dipakai. Wewe Gombel hanya contoh terdahulu, bukan pilihan roster. Penyesuaian budaya perlu membedakan folklor nyata, adaptasi fiksi dan konsep original.
+Bestiary masih dalam pengembangan. Riset folklor mendahului pemilihan roster. Penyesuaian budaya perlu membedakan folklor nyata, adaptasi fiksi dan konsep original.
 
-Tidak ada keputusan jumlah musuh, encounter, pembagian area, reuse aset, atau sistem stage secara mekanis. Risiko produksi: jika stage II/III seluruhnya unik per karakter, kebutuhan aset dan balancing bertambah besar. Reuse/varian musuh merupakan usulan yang masih **TBC**.
+Jumlah musuh, encounter, pembagian area, reuse aset, dan mekanik stage masih terbuka.
+
+#### Catatan produksi dan contoh terdahulu
+
+Daftar makhluk dari README lama bukan roster baru. Wewe Gombel hanya contoh terdahulu, bukan pilihan roster. Jika stage II/III seluruhnya unik per karakter, kebutuhan aset dan balancing bertambah besar. Reuse/varian musuh merupakan usulan yang masih **TBC**.
 
 ### 7.3 Character-specific final boss
+
+> **Peringatan spoiler:** Bagian ini mengungkap identitas lawan terakhir tiap karakter.
 
 | Karakter | Konsep disetujui | Nama kerja (TBC) | Makna |
 |---|---|---|---|
@@ -227,6 +239,8 @@ Tidak ada keputusan jumlah musuh, encounter, pembagian area, reuse aset, atau si
 Desain rupa, dialog, suara, bentuk tubuh, kemampuan dan nama akhir boss **TBC**. Contoh dialog dari eksplorasi terdahulu: Raden, “Bahkan di tempat sejauh ini, bayang-bayangnya masih mengikutiku.” Indrayani, “Jadi inikah bentuk dari segala sesuatu yang selama ini kucari?” Manifestasi Rastra, “Komandan... kapan kita pulang?” Manifestasi Pandung, “Nak, apakah untuk hidup kau harus menjadi seperti ini?” Semuanya kandidat, bukan dialog wajib.
 
 ## 8. Resolusi naratif
+
+> **Peringatan spoiler:** Bagian ini mengungkap hasil perjalanan dan hubungan antara lawan terakhir dan sumber anomali.
 
 ### 8.1 Struktur yang disetujui
 
@@ -240,6 +254,10 @@ Final boss personal adalah penghalang terakhir sebelum karakter mendapatkan akse
 | Pandung | Mengakhiri malapetaka demi kesempatan hidup baru | TBC; bentuk permintaan dan kehidupan setelahnya belum ditetapkan. |
 
 Identitas sumber, cara menonaktifkannya, bukti yang dibawa karakter, dan naskah ending tetap TBC. Ending Indrayani tidak perlu digunakan untuk menetapkan bahwa rute lainnya tidak pernah terjadi; tidak ada satu ending universal yang ditetapkan.
+
+#### Kontras hasil perjalanan
+
+Indrayani dapat menyelamatkan orang lain tanpa berniat demikian, sementara Rastra dituduh membunuh orang-orang yang ingin diselamatkannya.
 
 ### 8.2 Contoh ending Indrayani (TBC — arsip usulan redaksional)
 

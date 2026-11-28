@@ -6,6 +6,8 @@
 
 Empat perjalanan bermula dari kabut yang sama. Compendium ini menghimpun kisah, catatan karakter, papan konsep, dan arah desain Nusantara Dungeon dalam enam volume. Untuk mulai dari cerita, buka [Public Narrative V3](01-world/public-narrative.md).
 
+[Buka Compendium PDF](../exports/Nusantara_Dungeon_Official_Compendium.pdf) untuk membaca edisi offline dengan daftar isi dan navigasi antarbagian.
+
 ## Daftar isi
 
 ### I · [The World Beyond the Fog](01-world/README.md)
@@ -14,7 +16,7 @@ Malapetaka Kalimantan, persekutuan kerajaan, dan hukum spiritual. Fondasi dunia 
 
 ### II · [The Four Desires](02-characters/README.md)
 
-Raden Mandala, Indrayani, Rastra Sewakotma, dan Pandung Cora. Profil canon disertai papan konsep **Draft** dan gagasan gameplay **Proposed**.
+Cerita V3 lengkap, profil canon, papan konsep **Draft**, dan gagasan gameplay **Proposed** untuk Raden Mandala, Indrayani, Rastra Sewakotma, dan Pandung Cora. [Antitesis karakter](01-world/narrative-bible.md#6-antitesis-karakter) membahas persamaan dan kontras yang menghubungkan mereka.
 
 ### III · [The Arsenal](03-arsenal/README.md)
 

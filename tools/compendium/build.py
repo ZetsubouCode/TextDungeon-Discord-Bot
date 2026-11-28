@@ -16,8 +16,7 @@ from xml.etree.ElementTree import tostring
 
 from markdown_it import MarkdownIt
 from tinyhtml5.parser import HTMLParser
-from weasyprint import HTML
-from weasyprint.urls import FatalURLFetchingError, URLFetcher
+from narrative import MOTTOS, SECTIONS, SOURCE, Narrative
 
 
 TOOL = Path(__file__).resolve().parent
@@ -82,7 +81,7 @@ class MarkdownSource:
                 start, end = token.map
                 blocks.append("\n".join(lines[start:end]).strip())
 
-    def select(self, section, take=None, omit=(), replace=None):
+    def select(self, section, take=None, omit_images=()):
         if section not in self.sections:
             raise ValueError(f"Missing heading in {self.path}: {section}")
         blocks = self.sections[section]
@@ -94,13 +93,20 @@ class MarkdownSource:
             return matches[0]
 
         keep = {unique(prefix) for prefix in take} if take is not None else set(range(len(blocks)))
-        keep.difference_update(unique(prefix) for prefix in omit)
-        content = "\n\n".join(block for index, block in enumerate(blocks) if index in keep)
-        for before, after in (replace or {}).items():
-            if content.count(before) != 1:
-                raise ValueError(f"Expected one match for {before!r} in {self.path} / {section}")
-            content = content.replace(before, after)
-        return content
+        for image in omit_images:
+            matches = []
+            for index, block in enumerate(blocks):
+                if "<img" not in block:
+                    continue
+                nodes = HTMLParser(namespace_html_elements=False).parse_fragment(MARKDOWN.render(block))
+                if (len(nodes) == 1 and nodes[0].tag == "p" and len(nodes[0]) == 1
+                        and nodes[0][0].tag == "img" and nodes[0][0].get("src") == image
+                        and not (nodes[0].text or "").strip() and not (nodes[0][0].tail or "").strip()):
+                    matches.append(index)
+            if len(matches) != 1:
+                raise ValueError(f"Expected one standalone image {image!r} in {self.path} / {section}")
+            keep.remove(matches[0])
+        return "\n\n".join(block for index, block in enumerate(blocks) if index in keep)
 
 
 def link(target, label, css_class=""):
@@ -118,9 +124,12 @@ def navigation(previous, following, plate=None):
 class Publication:
     def __init__(self, manifest):
         self.manifest = manifest
+        if SOURCE in manifest["sources"].values():
+            raise ValueError(f"{SOURCE} can only be published through protected sections")
+        self.narrative = Narrative(repository_file(SOURCE).read_text(encoding="utf-8"))
         self.sources = {name: MarkdownSource(path) for name, path in manifest["sources"].items()}
         self.assets = {}
-        self.references = {}
+        self.references = {(SOURCE, slug(title)): key for key, title in SECTIONS.items()}
         chapters = [chapter for volume in manifest["volumes"] for chapter in volume["chapters"]]
         self.reading_order = [
             *chapters, {"id": "beyond", "title": "Beyond the Veil"},
@@ -128,21 +137,23 @@ class Publication:
         ]
         for chapter in chapters + manifest["bonus"]:
             chapter_id = chapter["id"]
+            if "protected" in chapter and (
+                chapter["protected"] != chapter_id or chapter_id not in SECTIONS or chapter_id == "closing"
+                or set(chapter) & {"take", "omit", "replace"}
+            ):
+                raise ValueError(f"Invalid protected section configuration for {chapter_id}")
             if profile := chapter.get("profile"):
                 source = self.sources[profile]
                 self.references[source.path, ""] = chapter_id
-            for part in chapter["parts"] + chapter.get("profileNotes", []):
+                self.references[source.path, "the-story"] = f"{chapter_id}--story"
+            for part in chapter["parts"] + chapter.get("profileEnd", []):
                 if "source" not in part:
                     continue
                 source = self.sources[part["source"]]
                 section = part["section"]
-                if chapter_id.startswith("beyond-"):
-                    # Source cross-links to deeper material always go through the warning.
-                    self.references[source.path, slug(section)] = "beyond"
-                else:
-                    self.references[source.path, slug(section)] = self.part_id(chapter_id, part)
-                    if section == chapter["title"]:
-                        self.references[source.path, ""] = chapter_id
+                self.references[source.path, slug(section)] = self.part_id(chapter_id, part)
+                if section == chapter["title"] and not chapter_id.startswith("beyond-"):
+                    self.references[source.path, ""] = chapter_id
 
     @staticmethod
     def part_id(chapter_id, part):
@@ -165,7 +176,7 @@ class Publication:
     def ornament(self, name, css_class="rule"):
         return self.image(f"{EDITORIAL}/ornaments/{name}.svg", css_class=css_class)
 
-    def fragment(self, markdown, relative=None, quote_id=None):
+    def fragment(self, markdown, relative=None, quote_id=None, spoiler_context=False):
         if relative is not None:
             # Reject raw HTML before the HTML parser can repair or discard an element.
             tokens = MARKDOWN.parse(markdown)
@@ -196,6 +207,8 @@ class Publication:
             else:
                 target = None
             if target:
+                if target.startswith("beyond-") and not spoiler_context:
+                    target = "beyond"
                 node.set("href", f"#{target}")
             else:
                 node.tag = "span"
@@ -210,8 +223,10 @@ class Publication:
         )
 
     def from_source(self, part, **options):
+        if set(part) & {"take", "omit", "replace"}:
+            raise ValueError(f'Publish the full designated section rather than selecting prose: {part["section"]}')
         source = self.sources[part["source"]]
-        markdown = source.select(part["section"], part.get("take"), part.get("omit", ()), part.get("replace"))
+        markdown = source.select(part["section"], omit_images=part.get("omitImages", ()))
         return self.fragment(markdown, source.path, **options)
 
     def part(self, chapter, part):
@@ -221,7 +236,9 @@ class Publication:
             heading = f'<h{level} id="{self.part_id(chapter["id"], part)}">{escape(title)}</h{level}>'
         if "source" in part:
             label = f'<p class="eyebrow passage-label">{escape(part["label"])}</p>' if "label" in part else ""
-            return heading + label + self.from_source(part, quote_id=part.get("quoteAnchor"))
+            return heading + label + self.from_source(
+                part, quote_id=part.get("quoteAnchor"), spoiler_context=chapter["id"].startswith("beyond-")
+            )
         if relative := part.get("figure"):
             image = self.image(relative, part["alt"])
             return f'<figure class="schematic">{image}<figcaption>{escape(part["caption"])}</figcaption></figure>'
@@ -238,17 +255,9 @@ class Publication:
     def profile(self, chapter):
         source = self.sources[chapter["profile"]]
         title = chapter["title"]
-        blocks = source.sections[title]
-        italic = [block for block in blocks if block.startswith("*") and block.endswith("*")]
-        if len(italic) != 2:
-            raise ValueError(f"Expected a subtitle and motto in {source.path}")
-        subtitle, motto = (self.fragment(block, source.path) for block in italic)
-        quote = self.fragment(source.select(title, take=["> "]), source.path)
-        facts = self.fragment(
-            source.select(title, take=["| Latar |"], replace=chapter.get("profileFacts")), source.path
-        )
+        facts = self.fragment(source.select(title, take=["| Latar |"]), source.path)
         artwork = HTMLParser(namespace_html_elements=False).parse_fragment(
-            source.select(title, take=["<p align="])
+            source.select("Art & Character Design", take=["<p align="])
         )
         images = list(artwork.iter("img"))
         if len(images) != 1:
@@ -270,8 +279,11 @@ class Publication:
             f'{link(following["id"], following["title"] + " ›")}</nav>'
             '</section>'
         )
-        intro = f'<div class="subtitle">{subtitle}</div>{quote}<div class="motto">{motto}</div>{facts}'
-        return intro, plate
+        return facts, plate
+
+    def protected_story(self, key, blocks):
+        html = self.fragment("\n\n".join(blocks), SOURCE, quote_id="royal-decree" if key == "calamity" else None)
+        return f'<div class="v3-story" data-v3-role="story">{html}</div>'
 
     def chapter(self, chapter):
         index = self.reading_order.index(chapter)
@@ -282,17 +294,33 @@ class Publication:
         if chapter.get("newPage"):
             classes += " new-page"
         body = "".join(self.part(chapter, part) for part in chapter["parts"])
-        if notes := chapter.get("profileNotes"):
-            columns = "".join(f'<div>{self.part(chapter, part)}</div>' for part in notes)
-            body += f'<div class="profile-notes">{columns}</div>'
+        title_attr = scope_attr = identity = ""
+        if key := chapter.get("protected"):
+            blocks = self.narrative.blocks(key)
+            title_attr = ' data-v3-role="title"'
+            scope_attr = f' data-v3="{key}"'
+            if key in MOTTOS:
+                identity_html = self.fragment("\n\n".join(blocks[:2]), SOURCE)
+                identity = f'<div class="v3-identity" data-v3-role="identity">{identity_html}</div>'
+                body = (
+                    f'<h3 id="{key}--story">The Story</h3>'
+                    '<p class="eyebrow passage-label">Public Narrative V3 · Draf kandidat</p>'
+                    + self.protected_story(key, blocks[2:]) + body
+                )
+            else:
+                body += self.protected_story(key, blocks)
         nav = navigation(
             self.reading_order[index - 1] if index else None,
             self.reading_order[index + 1],
             f"plate-{chapter_id}" if plate else None,
         )
+        if ending := chapter.get("profileEnd"):
+            notes = "".join(self.part(chapter, part) for part in ending)
+            body += f'<div class="profile-end">{notes}{nav}</div>'
+            nav = ""
         return (
-            f'<section class="{classes}" id="{chapter_id}"{accent}>'
-            f'<h2 class="chapter-title">{escape(chapter["title"])}</h2>{profile_html}{body}{nav}'
+            f'<section class="{classes}" id="{chapter_id}"{accent}{scope_attr}>'
+            f'<h2 class="chapter-title"{title_attr}>{escape(chapter["title"])}</h2>{identity}{profile_html}{body}{nav}'
             f'</section>{plate}'
         )
 
@@ -332,37 +360,40 @@ class Publication:
             dark_rule=self.ornament("chapter-rule-dark"),
             light_rule=self.ornament("chapter-rule-light"),
             original_rule=original,
-            epigraph=self.from_source(self.manifest["epigraph"]),
+            epigraph=self.fragment(self.narrative.blocks("closing")[0], SOURCE),
             contents=self.contents(),
             volumes="".join(self.volume(volume) for volume in self.manifest["volumes"]),
             bonus_index="".join(f'<li>{link(chapter["id"], chapter["title"])}</li>'
                                 for chapter in self.manifest["bonus"]),
             bonus="".join(self.chapter(chapter) for chapter in self.manifest["bonus"]),
+            closing=self.protected_story("closing", self.narrative.blocks("closing")),
         )
 
 
-class LocalAssets(URLFetcher):
-    def __init__(self, assets):
-        super().__init__(allowed_protocols=("file",), allow_redirects=False, fail_on_errors=True)
-        self.assets = assets
+def build(output, publication):
+    from weasyprint import HTML
+    from weasyprint.urls import FatalURLFetchingError, URLFetcher
 
-    def fetch(self, url, headers=None):
-        if url not in self.assets:
-            raise FatalURLFetchingError(f"Blocked resource outside the publication assets: {url}")
-        return super().fetch(url, headers)
-
-
-def build(output):
     if output.suffix.lower() != ".pdf":
         raise ValueError(f"Output must be a PDF: {output}")
-    manifest = json.loads((TOOL / "publication.json").read_text(encoding="utf-8"))
-    publication = Publication(manifest)
     html = publication.render_html()
     tree = HTMLParser(namespace_html_elements=False).parse(html)
+    publication.narrative.check_html(tree)
     ids = [node.get("id") for node in tree.iter() if "id" in node.attrib]
     if len(set(ids)) != len(ids):
         raise ValueError("Duplicate publication IDs")
-    document = HTML(string=html, url_fetcher=LocalAssets(publication.assets)).render()
+
+    class LocalAssets(URLFetcher):
+        def fetch(self, url, headers=None):
+            if url not in publication.assets:
+                raise FatalURLFetchingError(f"Blocked resource outside the publication assets: {url}")
+            return super().fetch(url, headers)
+
+    fetcher = LocalAssets(allowed_protocols=("file",), allow_redirects=False, fail_on_errors=True)
+    try:
+        document = HTML(string=html, url_fetcher=fetcher).render()
+    except FatalURLFetchingError as error:
+        raise ValueError(str(error)) from error
     anchors = {target for page in document.pages for target in page.anchors}
     for page in document.pages:
         for kind, target, *_ in page.links:
@@ -384,10 +415,24 @@ def build(output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=OUTPUT)
+    mirrors = parser.add_mutually_exclusive_group()
+    mirrors.add_argument("--check-mirrors", action="store_true", help="verify V3 regions without writing or rendering")
+    mirrors.add_argument("--sync-mirrors", action="store_true", help="update only generated V3 regions without rendering")
     args = parser.parse_args()
     try:
-        build(args.output.resolve())
-    except (OSError, ValueError, FatalURLFetchingError) as error:
+        manifest = json.loads((TOOL / "publication.json").read_text(encoding="utf-8"))
+        publication = Publication(manifest)
+        mirror_updates = {}
+        for key in MOTTOS:
+            path = repository_file(f"docs/02-characters/{key}.md")
+            if updated := publication.narrative.mirror(key, path, args.sync_mirrors):
+                mirror_updates[path] = updated
+            print(f"[OK] V3 mirror {key}")
+        for path, updated in mirror_updates.items():
+            path.write_bytes(updated)
+        if not args.check_mirrors and not args.sync_mirrors:
+            build(args.output.resolve(), publication)
+    except (OSError, ValueError) as error:
         sys.exit(f"Compendium: {error}")
 
 

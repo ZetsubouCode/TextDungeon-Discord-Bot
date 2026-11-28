@@ -4,7 +4,7 @@
 
 # Core Gameplay
 
-Fondasi **Approved** mengikuti [G01–G12](game-identity.md#g01g12). Contoh dan rekomendasi di bawah memberi bahan untuk pembahasan combat. Aturan giliran, reward pool, dan persistence masih **TBC**.
+Fondasi ini mengikuti [arah desain yang disetujui](game-identity.md). Contoh dan gagasan untuk combat masih berupa eksplorasi. Aturan giliran, kumpulan hadiah, dan data yang bertahan antar-run masih terbuka.
 
 ## Tiga skala keputusan
 
@@ -16,13 +16,13 @@ Fondasi **Approved** mengikuti [G01–G12](game-identity.md#g01g12). Contoh dan 
 
 <p align="center"><img src="../../assets/documentation/diagrams/core-loop.svg" width="700" alt="Diagram konsep tiga loop, dari giliran ke encounter hingga run. Padanan teks terdapat pada tabel dan alur di bawah."></p>
 
-**Alur konseptual.** Dari pintu masuk, pemain mempertimbangkan rute melalui [Fogbound Paths](../05-dungeon/fogbound-paths.md). Combat dan event dapat membuka pilihan berbeda. Bila ada hadiah, pemain mempertimbangkannya sebelum beradaptasi dan turun lebih dalam. Kekalahan mengakhiri upaya yang sedang berjalan. Pada jalur sukses, mengalahkan manifestasi personal terakhir membuka akses ke sumber bersama. Interaksi dengan sumber memberi resolusi. Posisi hadiah, urutan event, dan detail transisi tetap terbuka.
+**Alur konseptual.** Dari pintu masuk, pemain mempertimbangkan rute melalui [Fogbound Paths](../05-dungeon/fogbound-paths.md). Combat dan event dapat membuka pilihan berbeda. Bila ada hadiah, pemain mempertimbangkannya sebelum beradaptasi dan turun lebih dalam. Kekalahan mengakhiri upaya yang sedang berjalan. Run yang berhasil mencapai resolusi perjalanan karakter pilihan. Posisi hadiah, urutan event, dan detail transisi tetap terbuka.
 
 ## Senjata aktif dan pertumbuhan arsenal
 
-Senjata yang tengah digunakan menyediakan beberapa aksi yang bisa dipakai berkali-kali sesuai aturan yang kelak ditetapkan. Deckbuilding umumnya membentuk opsi giliran dari perolehan dan penarikan kartu. Dalam arsenal Nusantara Dungeon, dasar pilihan adalah tindakan yang disediakan senjata aktif dan peran senjata lain yang bisa diakses lewat swap. Swap direncanakan sebagai pilihan strategis. Waktu, biaya, efek, dan batasnya masih [TBC-G01–G05](../handbook/open-decisions.md#5-gameplay).
+Senjata yang tengah digunakan menyediakan beberapa aksi yang bisa dipakai berkali-kali sesuai aturan yang kelak ditetapkan. Deckbuilding umumnya membentuk opsi giliran dari perolehan dan penarikan kartu. Dalam arsenal Nusantara Dungeon, dasar pilihan adalah tindakan yang disediakan senjata aktif dan peran senjata lain yang bisa diakses lewat swap. Swap direncanakan sebagai pilihan strategis. [Waktu, biaya, efek, dan batas swap masih terbuka](../handbook/open-decisions.md#5-gameplay).
 
-Progresi dalam run menekankan penambahan fungsi, kombinasi, dan respons terhadap situasi baru. Pertumbuhan daya yang terukur tetap memungkinkan. Menjaga senjata awal relevan pada situasi tertentu adalah sasaran balancing, dengan hasil yang baru bisa dinilai setelah combat dicoba.
+Progresi dalam run bersifat hybrid dengan penekanan horizontal. Pemain menambah fungsi, kombinasi, dan respons terhadap situasi baru, dengan ruang untuk pertumbuhan daya yang terukur. Menjaga senjata awal relevan pada situasi tertentu adalah sasaran balancing, dengan hasil yang baru bisa dinilai setelah combat dicoba.
 
 ## Hadiah dan perkembangan antar-run
 
@@ -32,7 +32,7 @@ Antar-run, pengetahuan pemain dapat membuka pendekatan baru dan unlock konten da
 
 ## Harga yang berbeda untuk setiap karakter
 
-**Approved.** Tiap karakter mendapat trade-off yang berkaitan dengan hasratnya. Keempat profil menunjukkan interpretasi **Proposed**: [Raden](../02-characters/raden-mandala.md#gameplay-fantasy) dengan disiplin dan keunggulan, [Indrayani](../02-characters/indrayani.md#gameplay-fantasy) dengan ilmu terlarang, [Rastra](../02-characters/rastra-sewakotma.md#gameplay-fantasy) dengan mastery dan corruption, dan [Pandung](../02-characters/pandung-cora.md#gameplay-fantasy) dengan survival dan oportunisme. The Mark memiliki konsekuensi dalam canon Rastra. Passive dan resource per karakter masih TBC, dan tidak ada meter corruption universal yang diwajibkan.
+**Arah desain.** Tiap karakter mendapat trade-off yang berkaitan dengan hasratnya. Gagasan **Proposed** dalam profil menggali disiplin dan keunggulan [Raden](../02-characters/raden-mandala.md#gameplay-fantasy), ilmu terlarang [Indrayani](../02-characters/indrayani.md#gameplay-fantasy), mastery dan corruption [Rastra](../02-characters/rastra-sewakotma.md#gameplay-fantasy), serta survival dan oportunisme [Pandung](../02-characters/pandung-cora.md#gameplay-fantasy). The Mark memiliki konsekuensi dalam canon Rastra. Passive dan resource per karakter masih terbuka, dan tidak ada meter corruption universal yang diwajibkan.
 
 ## Replay, ketidakpastian, dan durasi
 
@@ -40,9 +40,11 @@ Setiap run merupakan kemungkinan perjalanan independen. Kekalahan mengakhiri upa
 
 Randomness terutama memberi variasi pada rute, encounter, hadiah, dan build yang terbentuk. Pemain perlu bisa memahami apa yang membuat suatu tindakan berhasil atau gagal. **Proposed untuk pembahasan combat:** damage dan ketersediaan aksi deterministik secara default, disertai enemy intent yang diberi petunjuk. Variasi damage, tampilan intent, dan seed belum ditetapkan.
 
-Target **40–60 menit untuk run sukses lengkap** memberi ruang bagi perubahan build dan pendekatan dari konflik regional ke konflik personal. Durasi itu juga memperbesar biaya kekalahan di akhir dan risiko repetisi jika encounter terlalu serupa. Save/resume layak dibahas untuk memberi ruang jeda. Aturan penyimpanan dan pacing baru dapat ditetapkan setelah pembahasan dan prototipe. Perkiraan lama 20–35 menit, termasuk contoh sekitar 30 menit, telah digantikan G04.
+Target **40–60 menit untuk run sukses lengkap** memberi ruang bagi perubahan build dan pendekatan dari konflik regional ke konflik personal. Durasi itu juga memperbesar biaya kekalahan di akhir dan risiko repetisi jika encounter terlalu serupa. Save/resume masih berupa usulan agar pemain bisa menjeda perjalanan. Aturan penyimpanan dan pacing masih terbuka.
 
 ## Prototipe combat-first
+
+Perkiraan lama 20–35 menit, termasuk contoh sekitar 30 menit, telah digantikan G04.
 
 Prototipe pertama direncanakan untuk satu karakter. Pertanyaan validasinya adalah apakah aksi senjata memiliki kegunaan yang berbeda, apakah swap menghasilkan pilihan bermakna, apakah lawan yang berbeda menuntut respons berbeda, dan apakah pemain punya alasan mencoba strategi lain pada run berikutnya. Karakter, senjata, musuh, jumlah konten, dan spesifikasi prototipe masih [TBC](../handbook/open-decisions.md#5-gameplay).
 

@@ -41,6 +41,21 @@ Register ini mencatat persetujuan dan alasannya. Rincian berlaku dari bab yang m
 | D08 | Digital Compendium dan PDF artbook sebagai kemungkinan jangka panjang | Format publikasi dapat ditinjau kembali saat konten dan aset cukup matang. | [Roadmap](roadmap.md) |
 | D09 | Satu sumber kebenaran, register, dan pemeriksaan konsistensi | Kepemilikan topik dan riwayat keputusan mengurangi aturan rangkap dan perubahan tanpa persetujuan. | [Kepemilikan topik](documentation-guide.md#kepemilikan-topik) · [Alur revisi](documentation-guide.md#alur-revisi) |
 
+## D10–D15
+
+**Approved · Keputusan pemilik proyek, 28 November 2026.** Keputusan ini berlaku untuk profil yang ada, edisi PDF, dan bab berikutnya.
+
+| ID | Prinsip | Kebijakan |
+|---|---|---|
+| D10 | Narrative Integrity | Perubahan, pemotongan, atau peringkasan prosa naratif memerlukan persetujuan eksplisit. Pertahankan urutan, nuansa, dan hubungan sebab akibat. |
+| D11 | Content Completeness | Profil menampilkan cerita lengkap, konteks canon, konflik, kekuatan, dan papan konsep sehingga dapat dibaca mandiri. |
+| D12 | Publication Fidelity | PDF menerbitkan bagian pembaca secara utuh. Materi administratif, teknis, dan arsip internal tetap berada di sumbernya. |
+| D13 | Spoiler Classification | Riwayat, motif, dan konflik masuk bacaan utama. Identitas lawan terakhir dan hasil perjalanan ditempatkan setelah peringatan spoiler. |
+| D14 | Content-first Layout | Pagination mengikuti panjang naskah. Jaga keterbacaan tanpa pemotongan lore atau pemaksaan profil menjadi satu halaman. |
+| D15 | No Silent Retcons | Perubahan makna canon memerlukan persetujuan eksplisit. Pertahankan ketidakpastian, konteks, dan status setiap klaim. |
+
+Prosedur pelaksanaan ada pada [Standar narasi dan PDF](documentation-guide.md#standar-narasi-dan-pdf).
+
 ## Canon naratif yang diwarisi
 
 > **Peringatan spoiler:** Bagian ini merujuk pada keputusan dunia, manifestasi akhir, dan resolusi karakter.

@@ -21,9 +21,13 @@ Siluet perlu mudah dikenali. Material sebaiknya membantu membedakan latar dan pe
 
 Keempat papan berstatus **Draft**. Proporsi, palet, pakaian, VFX, detail senjata, dan kebijakan varian gender masih **TBC**. Profil masing-masing membedakan fakta canon dari ilustrasi dan memuat tautan file asli.
 
+## Arah visual yang masih terbuka
+
+Sudut pandang kamera, presentasi ruang seperti side-view, 2.5D, atau isometrik, serta pilihan antara metode animasi dan sprite masih terbuka. Tipografi UI, kontrol, dan audio juga memerlukan keputusan tersendiri.
+
 ## Prioritas produksi
 
-Combat-first membantu menguji keterbacaan sebelum memfinalkan aset empat karakter. Utamakan aset yang bisa dipakai ulang bila sesuai, dengan sumber milik proyek atau lisensi yang sesuai. Kamera, side-view/2.5D/isometrik, metode animasi atau sprite, tipografi UI, kontrol, dan audio masih terbuka. Prioritas prototipe mengikuti [Roadmap](../handbook/roadmap.md).
+Combat-first membantu menguji keterbacaan sebelum memfinalkan aset empat karakter. Utamakan aset yang bisa dipakai ulang bila sesuai, dengan sumber milik proyek atau lisensi yang sesuai. Prioritas prototipe mengikuti [Roadmap](../handbook/roadmap.md).
 
 ---
 

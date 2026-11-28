@@ -49,7 +49,11 @@ Hadiah dan encounter seharusnya memberi alasan untuk membaca situasi, mengubah r
 
 ## Mengapa format ini
 
-Dungeon RPG persisten memberi ruang lebih besar untuk perjalanan dan pertumbuhan jangka panjang. Grid tactics memberi bobot pada posisi dan membutuhkan ruang tempur yang dirancang untuk itu. Action roguelite menitikberatkan eksekusi real-time. Format turn-based berbasis senjata memberi ruang untuk membaca situasi, menguji strategi dalam beberapa run, dan memulai produksi solo dari satu karakter serta lingkup combat yang terbatas.
+Dungeon RPG persisten memberi ruang lebih besar untuk perjalanan dan pertumbuhan jangka panjang. Grid tactics memberi bobot pada posisi dan membutuhkan ruang tempur yang dirancang untuk itu. Action roguelite menitikberatkan eksekusi real-time. Format turn-based berbasis senjata memberi ruang untuk membaca situasi dan menguji strategi dalam beberapa run.
+
+## Batas prototipe dan rujukan
+
+Lingkup combat yang terbatas juga memungkinkan produksi solo dimulai dari satu karakter.
 
 Godot 4.x dengan GDScript adalah arah teknis yang direncanakan. Desktop menjadi preferensi awal dengan pertimbangan kompatibilitas Android. Dukungan platform final masih TBC.
 

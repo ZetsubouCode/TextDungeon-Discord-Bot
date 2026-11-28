@@ -13,7 +13,9 @@ Satu malapetaka mempertemukan empat hasrat dengan harga yang berbeda. Setiap tok
 | [Rastra Sewakotma](rastra-sewakotma.md) | The Cursed Survivor | Redemption | Menuntaskan misi yang masih ia anggap tanggung jawabnya. |
 | [Pandung Cora](pandung-cora.md) | The Reluctant Thief | Freedom | Mencari kesempatan untuk hidup tanpa mencuri. |
 
-Setiap profil menampilkan papan konsep **Draft** dengan tautan resolusi asli. Profil memisahkan biografi **Approved / Canon**, pengamatan atas gambar, dan interpretasi gameplay **Proposed**. Label spoiler muncul sebelum riwayat dan hasil perjalanan internal. [Public Narrative V3](../01-world/public-narrative.md) memuat pengantar cerita keempat tokoh.
+Setiap profil memuat cerita lengkap dari [Public Narrative V3](../01-world/public-narrative.md), biografi **Approved / Canon**, interpretasi gameplay **Proposed**, dan papan konsep **Draft** dengan tautan resolusi asli. Naskah V3 masih menunggu persetujuan redaksional. Bagian *Beyond the Veil* pada tiap profil diberi peringatan sebelum mengungkap identitas manifestasi akhir atau hasil perjalanan.
+
+[Character Foundation](../01-world/narrative-bible.md#5-character-foundation) memperbandingkan hasrat dan harga bagi keempat tokoh. [Antitesis karakter](../01-world/narrative-bible.md#6-antitesis-karakter) membahas enam kontras tematik dan hubungan masing-masing dengan masa lalu.
 
 ---
 

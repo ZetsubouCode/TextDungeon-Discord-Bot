@@ -23,7 +23,7 @@ Takhta membuka sayembara. Siapa pun yang mampu mengakhiri malapetaka dapat menga
 
 ## The Four Desires
 
-Profil menandai bagian riwayat dan manifestasi akhir yang mengandung spoiler. Papan di bawah adalah *concept drafts — not final production art*.
+Profil memuat cerita lengkap, riwayat, dan catatan desain tiap tokoh. Pengungkapan tentang lawan terakhir dan hasil perjalanan ditandai sebagai spoiler. Papan di bawah adalah *concept drafts — not final production art*.
 
 | Karakter | Desire dan motivasi | Papan konsep |
 |---|---|---|
@@ -53,6 +53,8 @@ Profil menandai bagian riwayat dan manifestasi akhir yang mengandung spoiler. Pa
 | Engine | Godot 4.x direncanakan |
 
 ## Explore the Compendium
+
+[Buka Compendium PDF](exports/Nusantara_Dungeon_Official_Compendium.pdf) untuk membaca enam volume secara offline.
 
 Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung ke [Public Narrative V3](docs/01-world/public-narrative.md), calon naskah publik yang masih menunggu persetujuan redaksional. Beberapa bab internal memuat spoiler dan menampilkan peringatan sebelum materi terkait.
 

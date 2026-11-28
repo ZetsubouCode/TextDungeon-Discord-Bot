@@ -4,7 +4,7 @@
 
 # Fogbound Paths
 
-**Approved · G03.** Pemain merencanakan rute lewat cabang pada peta node dan memilih encounter secara bertahap. Kabut membatasi apa yang bisa diketahui lebih jauh ke depan. Ketika informasi baru terlihat, pemain bisa menilai kembali rencana sesuai kondisi dan arsenal saat itu.
+**Arah desain.** Pemain merencanakan rute lewat cabang pada peta node dan memilih encounter secara bertahap. Kabut membatasi apa yang bisa diketahui lebih jauh ke depan. Ketika informasi baru terlihat, pemain bisa menilai kembali rencana sesuai kondisi dan arsenal saat itu.
 
 ## Membaca rute di tepi kabut
 
@@ -17,9 +17,15 @@ Pilihan dekat perlu memberi cukup petunjuk agar pemain dapat memperkirakan risik
 | Eksplorasi ruang terhubung | Memberi bobot pada orientasi dan penelusuran ruang. | Menambah kebutuhan layout, navigasi, serta produksi lingkungan. |
 | Fogbound Paths | Mempertahankan perencanaan cabang sambil mengungkap informasi bertahap. | Petunjuk yang terlalu sedikit membuat pilihan sulit dibedakan. Informasi terlalu banyak mengurangi peran kabut. |
 
+**Concept exploration.** Ketika petunjuk rute terbuka, pemain bisa menimbang manfaat memperluas fungsi arsenal atau memulihkan diri sebelum mengambil jalur yang tampak berisiko. Keduanya menggambarkan hubungan antara informasi rute dan [selective rewards](../03-arsenal/core-gameplay.md#hadiah-dan-perkembangan-antar-run).
+
+## Parameter rute yang terbuka
+
+Susunan peta, visibilitas, backtracking, scouting, jaminan resource, petunjuk tentang boss, dan distribusi encounter masih terbuka. Arah tematik tiap bagian perjalanan dijelaskan di [Stage Design](stage-design.md).
+
 ## Keputusan terbuka
 
-[TBC-G08 dan TBC-G09](../handbook/open-decisions.md#5-gameplay) mencakup pembuatan graf, visibilitas, backtracking, scouting, jaminan resource, visibilitas boss, interaksi peta, strategi seed, dan distribusi encounter. Arah tematik tiap bagian perjalanan dijelaskan di [Stage Design](stage-design.md).
+[TBC-G08 dan TBC-G09](../handbook/open-decisions.md#5-gameplay) melacak parameter tersebut serta pembuatan graf, interaksi peta, dan strategi seed.
 
 ---
 

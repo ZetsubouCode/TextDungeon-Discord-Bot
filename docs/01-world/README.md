@@ -8,7 +8,7 @@ Di Nusantara alternatif, kerajaan modern, teknologi, dan tradisi spiritual berja
 
 - [Public Narrative V3](public-narrative.md) membuka cerita dengan malapetaka dan memperkenalkan empat perjalanan. Calon naskah publik ini masih menunggu persetujuan redaksional.
 
-> **Peringatan spoiler:** Narrative Bible memuat kronologi internal, identitas manifestasi akhir, dan resolusi karakter.
+> **Peringatan spoiler:** Identitas manifestasi akhir dan resolusi karakter diberi penanda sebelum pembahasan terkait dalam Narrative Bible.
 
 - [Narrative Bible](narrative-bible.md) adalah sumber **Approved / Canon** untuk aturan dunia, kronologi, dan resolusi. Detail yang masih terbuka ditandai **TBC**.
 

@@ -12,13 +12,19 @@
 | II | Unsur kolektif mulai bercampur dengan manifestasi personal. | Encounter dapat mulai menanggapi riwayat atau hasrat karakter. Bentuk transisinya masih TBC. |
 | III | Konflik personal makin dominan dan berpuncak pada boss personal. | Perjalanan perlu menyisakan ruang bagi puncak emosional karakter yang dipilih. |
 
-Kemenangan melawan boss personal membuka akses ke sumber anomali bersama. Resolusi bergantung pada interaksi dengan sumber.
+## Konten bersama dan variasi rute
+
+Konten bersama dan varian ancaman masih berupa usulan. Keduanya memberi ruang untuk mengenali ancaman yang sama dan melihat perubahan yang mengikuti karakter pilihan seiring perjalanan makin dalam. Porsi konten bersama, lingkungan, encounter eksklusif, nama stage, dan jumlah boss masih terbuka. Label Stage I–III menunjukkan urutan naratif.
+
+## Hubungan dengan resolusi
 
 > **Peringatan spoiler:** [Konsep manifestasi akhir](../01-world/narrative-bible.md#73-character-specific-final-boss) dan [resolusi](../01-world/narrative-bible.md#8-resolusi-naratif) membahas rahasia tiap rute.
 
+Kemenangan melawan boss personal membuka akses ke sumber anomali bersama. Resolusi bergantung pada interaksi dengan sumber.
+
 ## Pertanyaan produksi
 
-Konten bersama dan varian aset merupakan kemungkinan **Proposed** untuk menahan biaya produksi sambil memperkuat karakterisasi seiring kedalaman. Rasio reuse, lingkungan, distribusi, encounter eksklusif, nama stage, dan jumlah boss masih **TBC**. Label Stage I–III menunjukkan urutan naratif.
+Varian aset juga merupakan kemungkinan **Proposed** untuk menahan biaya produksi. Rasio reuse dan distribusi encounter masih **TBC**.
 
 Riset folklor Kalimantan mendahului penyusunan roster baru. Daftar dari Discord berstatus **Legacy**. [Backlog M-01–M-05](../handbook/open-decisions.md#3-manifestasi-dan-final-boss) merinci pertanyaan roster dan reuse yang masih terbuka serta memuat spoiler internal.
 

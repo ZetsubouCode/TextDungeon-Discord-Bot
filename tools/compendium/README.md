@@ -35,6 +35,13 @@ Build berikutnya berjalan offline. Renderer hanya dapat membuka aset lokal yang 
 
 ## Memperbarui edisi
 
-1. Perbarui materi pada bab dokumentasi yang memilikinya. `publication.json` memilih sumber, bagian, urutan, dan tujuan tautan PDF. `take` dan `omit` merujuk ke awal blok Markdown, sedangkan `replace` mengubah satu kutipan sumber secara terarah. Build berhenti jika judul, awalan blok, atau teks pengganti yang diperlukan berubah.
-2. Untuk menambah bab, beri `id` yang unik dan stabil pada volume yang sesuai. Daftarkan sumbernya di `sources`, pilih judul bagian yang tepat, dan tinjau kutipan serta statusnya. Tempatkan riwayat sensitif, wujud akhir, dan resolusi di `bonus`. Jaga judul dan bookmark tetap aman dari pengungkapan.
-3. Rebuild dan tinjau PDF. Periksa nomor daftar isi terhadap halaman sebenarnya, navigasi dua arah profil dan papan konsep, tautan lewati spoiler, perubahan pagination, serta keterbacaan teks dan gambar. Papan konsep harus tetap memakai PNG asli. `print.css` dan `template.html` mengatur tata letak buku.
+1. Perbarui materi pada bab dokumentasi yang memilikinya. `publication.json` memilih bagian pembaca yang diterbitkan utuh. Daftarkan sumber, pilih heading, dan beri bab `id` yang unik dan stabil. Pisahkan bagian administratif dan teknis di sumber, dan letakkan identitas manifestasi akhir, resolusi, serta pengungkapan lain yang ditandai di `bonus`. Riwayat, motif, dan konflik tetap berada di bab pembaca. Pengecualian blok pada manifest saat ini hanya mencegah pengulangan ornamen dan gambar sumber.
+2. Keenam bagian Public Narrative V3 memakai jalur yang dilindungi. Perubahan prosa memerlukan persetujuan eksplisit. Setelah perubahan yang disetujui, sinkronkan salinan profil dengan perintah di bawah. Sumber Markdown V3 tetap menjadi tempat penyuntingan. Verifikasi HTML membandingkan semua blok yang dirender dengan bagian sumber lengkap, termasuk urutan, kutipan, motto, dan penekanan.
+3. Rebuild dan tinjau PDF. Periksa nomor daftar isi terhadap halaman sebenarnya, navigasi dua arah profil dan papan konsep, tautan lewati spoiler, perubahan pagination, serta keterbacaan teks dan gambar. Papan konsep tetap memakai PNG asli. `print.css` dan `template.html` mengatur tata letak buku.
+
+```powershell
+python tools/compendium/build.py --check-mirrors
+python tools/compendium/build.py --sync-mirrors
+```
+
+Pemeriksaan hanya membaca. Sinkronisasi memperbarui isi dua daerah `GENERATED V3` pada tiap profil, termasuk identitas dan cerita beserta motto. Kedua mode salinan dapat dijalankan tanpa Pango. Build biasa memeriksa salinan dan menolak drift sebelum merender PDF.

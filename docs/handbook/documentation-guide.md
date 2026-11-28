@@ -37,7 +37,7 @@ Gunakan kembali [ornamen asli SVG](../../assets/branding/the-price-of-desire.svg
 
 ## Bahasa, status, dan spoiler
 
-Gunakan prosa Indonesia yang alami. Pertahankan istilah game, judul, subtitle, kutipan, dan slogan yang sudah digunakan. Ringkasan publik sebaiknya ringkas, menjaga misteri dan menjelaskan tahap pre-production secara akurat.
+Gunakan prosa Indonesia yang alami. Pertahankan istilah game, judul, subtitle, kutipan, dan slogan yang sudah digunakan. Showcase pada README proyek boleh memberi pengantar singkat dan menjelaskan tahap pre-production secara akurat.
 
 | Status | Arti |
 |---|---|
@@ -49,7 +49,25 @@ Gunakan prosa Indonesia yang alami. Pertahankan istilah game, judul, subtitle, k
 | **Deprecated** | Pilihan lama yang sudah digantikan. |
 | **Draft** | Kondisi aset atau dokumen, terpisah dari status keputusan. |
 
-Letakkan peringatan spoiler sebelum bagian internal atau tautan yang mengungkap manifestasi akhir maupun resolusi. Halaman repositori dan bagian yang dilipat tetap dapat diakses pembaca publik. Public Narrative V3 mempertahankan prosa dan status persetujuannya.
+Letakkan peringatan spoiler sebelum pengungkapan atau tautan yang mengarah langsung ke identitas manifestasi akhir, hasil perjalanan, atau rahasia cerita yang secara khusus ditandai. Riwayat, konflik, motivasi, sumber kekuatan, dan antitesis yang tidak mengungkap hasil perjalanan termasuk bacaan utama. Bagian spoiler dapat diakses pembaca melalui tautan dan halaman publik.
+
+## Standar narasi dan PDF
+
+[D10–D15](decision-register.md#d10d15) melindungi prosa, kelengkapan bab, klasifikasi spoiler, dan kesinambungan canon.
+
+- Keenam bagian Public Narrative V3 mempertahankan kata, tanda baca, kutipan, penekanan, dan urutan paragraf. Perubahan apa pun pada prosa yang dilindungi memerlukan persetujuan eksplisit. V3 tetap draf kandidat. Catat dugaan konflik untuk peninjauan sebelum menyunting naskah atau canon.
+- Profil mempertahankan salinan turunan identitas dan cerita V3 di antara penanda `GENERATED V3`. Sunting prosa di sumber V3 setelah persetujuan, lalu jalankan sinkronisasi. Ubah bagian biografi dan analisis di profil pemilik topik.
+- Manifest PDF memilih bagian pembaca secara eksplisit. Bagian terpilih diterbitkan utuh dan paragraf baru ikut terbit. Pisahkan catatan administratif, teknis, historis, dan pengungkapan dari bagian tersebut pada batas heading yang jelas. Pertahankan semua pembatas fakta, usulan, dan perkara yang masih terbuka.
+- Pagination mengikuti naskah. Periksa awal dan lanjutan profil, tabel, kutipan pendek, papan konsep, halaman peringatan, serta tautan internal. Bandingkan bagian naratif di HTML dan PDF dengan sumber, termasuk penekanan, slogan dan motto. Periksa juga kecocokan salinan turunan sebelum publikasi.
+
+Dari root repositori, gunakan perintah berikut. Penyiapan dan proses build dijelaskan pada [panduan compiler](../../tools/compendium/README.md).
+
+```sh
+python tools/compendium/build.py --check-mirrors
+python tools/compendium/build.py --sync-mirrors
+```
+
+`--check-mirrors` hanya membaca. `--sync-mirrors` hanya memperbarui isi daerah bertanda. Build PDF memeriksa drift dan berhenti jika salinan berbeda.
 
 ## Struktur dan penamaan
 
@@ -59,15 +77,15 @@ Saat memindahkan dokumen atau aset, petakan jalur lama dan baru terlebih dahulu.
 
 ## Kepemilikan topik
 
-Keputusan eksplisit terbaru pemilik adalah otoritas tertinggi. Bab pemilik memuat aturan lengkap. Dokumen lain memberi ringkasan seperlunya dan menautkan sumber. Jika dua instruksi berselisih dan urutannya belum pasti, pertahankan keduanya dan catat konflik sebagai TBC.
+Keputusan eksplisit terbaru pemilik adalah otoritas tertinggi. Bab pemilik memuat aturan lengkap. Dokumen lain dapat menyajikan sintesis bertaut sumber atau salinan turunan yang diverifikasi dari sumber tunggal. Jika dua instruksi berselisih dan urutannya belum pasti, pertahankan keduanya dan catat konflik sebagai TBC.
 
 > **Peringatan spoiler:** Tabel merujuk ke dokumen yang dapat memuat detail cerita internal.
 
 | Topik | Sumber otoritatif | Pemakaian di tempat lain |
 |---|---|---|
 | Aturan dunia, kronologi, ontologi manifestasi, antitesis, resolusi | [Narrative Bible](../01-world/narrative-bible.md) | Ringkasan dengan rujukan ke bagian relevan. |
-| Biografi internal, motif, kekuatan, epigraf aktif, fakta per tokoh | [Profil karakter](../02-characters/README.md) | Bible memuat sintesis lintas karakter dan merujuk profil. |
-| Prosa cerita publik | [Public Narrative](../01-world/public-narrative.md) | README memakai cuplikan dan pengantar ringkas. |
+| Biografi, motif, kekuatan, fakta per tokoh | [Profil karakter](../02-characters/README.md) | Bible memuat sintesis lintas karakter dan merujuk profil. |
+| Prosa cerita publik, slogan aktif, judul dan motto V3 | [Public Narrative](../01-world/public-narrative.md) | Profil memuat salinan turunan verbatim. PDF mengambil langsung dari V3. README proyek memberi pengantar ringkas. |
 | Identitas game, pilar, G01–G12 | [Game Identity](../03-arsenal/game-identity.md) | Register memberi indeks, alasan, dan riwayat. |
 | Loop, progresi, hadiah, dan kebijakan replay | [Core Gameplay](../03-arsenal/core-gameplay.md) | Game Identity merangkum landasannya. |
 | Konsep rute | [Fogbound Paths](../05-dungeon/fogbound-paths.md) | Core Gameplay menautkan pembahasan rute. |
@@ -84,7 +102,7 @@ Keputusan eksplisit terbaru pemilik adalah otoritas tertinggi. Bab pemilik memua
 2. Dapatkan persetujuan eksplisit pemilik sebelum memberi status **Approved**.
 3. Perbarui bab pemilik dan [Decision Register](decision-register.md#format-entri). Pertahankan ID, tulis tanggal persetujuan jika diketahui, dan catat dampak atau dependensi. Sinkronkan [Open Decisions](open-decisions.md) dan [Roadmap](roadmap.md) jika terdampak.
 4. Periksa akibat lintas cerita, gameplay, aset, arsitektur, dan dokumentasi. Tautkan bab yang terdampak agar aturan tetap berada di sumbernya.
-5. Periksa tautan dan konsistensi secara proporsional. Bila ada pemindahan, cek inventaris, jalur rujukan, dan integritas file. Simpan materi yang digantikan sebagai **Deprecated** atau **Legacy** dengan konteks.
+5. Periksa tautan, cakupan publikasi, dan konsistensi secara proporsional. Regenerasi salinan turunan bila sumbernya berubah dengan persetujuan. Bila ada pemindahan, cek inventaris, jalur rujukan, dan integritas file. Simpan materi yang digantikan sebagai **Deprecated** atau **Legacy** dengan konteks.
 6. Mulai implementasi hanya setelah mendapat otorisasi eksplisit.
 
 ---
