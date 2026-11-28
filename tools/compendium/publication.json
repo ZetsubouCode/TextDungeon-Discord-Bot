@@ -7,6 +7,7 @@
     "pandung": "docs/02-characters/pandung-cora.md",
     "identity": "docs/03-arsenal/game-identity.md",
     "gameplay": "docs/03-arsenal/core-gameplay.md",
+    "echo": "docs/03-arsenal/echo-system.md",
     "fog": "docs/05-dungeon/fogbound-paths.md",
     "stages": "docs/05-dungeon/stage-design.md",
     "art": "docs/06-art-and-design/art-direction.md",
@@ -140,6 +141,20 @@
             {"source": "gameplay", "section": "Hadiah dan perkembangan antar-run", "heading": "Hadiah dan perkembangan antar-run"},
             {"source": "gameplay", "section": "Harga yang berbeda untuk setiap karakter", "heading": "Harga yang berbeda untuk setiap karakter"},
             {"source": "gameplay", "section": "Replay, ketidakpastian, dan durasi", "heading": "Replay, ketidakpastian, dan durasi"}
+          ]
+        },
+        {
+          "id": "echo-system", "title": "Echo System",
+          "parts": [
+            {"source": "echo", "section": "Echo System"},
+            {"source": "echo", "section": "Identitas dan batas naratif", "heading": "Identitas dan batas naratif"},
+            {"source": "echo", "section": "Character Influence Matrix", "heading": "Character Influence Matrix"},
+            {"source": "echo", "section": "Influence", "heading": "Influence"},
+            {"source": "echo", "section": "Pembentukan dan kategori", "heading": "Pembentukan dan kategori", "level": 4},
+            {"source": "echo", "section": "Penyimpanan dan bobot", "heading": "Penyimpanan dan bobot", "level": 4},
+            {"source": "echo", "section": "Aktivasi dan konsumsi", "heading": "Aktivasi dan konsumsi", "level": 4},
+            {"source": "echo", "section": "Remnants", "heading": "Remnants"},
+            {"source": "echo", "section": "Discovery", "heading": "Discovery"}
           ]
         }
       ]
