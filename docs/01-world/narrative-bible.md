@@ -1,6 +1,12 @@
+[Compendium](../README.md) · [Volume I](README.md)
+
+*Volume I · The World Beyond the Fog*
+
 # Nusantara Dungeon — Narrative Bible
 
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+> **Peringatan spoiler:** Referensi internal ini memuat riwayat karakter, manifestasi akhir, dan hasil perjalanan yang telah disetujui.
+
+<p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
 
 *The Price of Desire*
 
@@ -12,7 +18,7 @@
 
 Nusantara Dungeon merupakan reimajinasi proyek dungeon crawler Discord menjadi game standalone. Narasi berfungsi membangun identitas dunia, memperkuat motivasi karakter, memberi konteks terhadap kemampuan dan musuh, serta menjaga logika gameplay. Game ini bukan visual novel. Lore panjang, percabangan narasi, dialog kompleks, dan cutscene bukan persyaratan.
 
-Dokumen ini adalah referensi internal, bukan naskah yang wajib diperlihatkan kepada pemain. Naskah pemain berada di [Public Narrative V3](02-public-narrative-v3.md). Keputusan terbuka berada di [Narrative TBC Register](03-narrative-tbc-register.md).
+Dokumen ini adalah referensi internal, bukan naskah yang wajib diperlihatkan kepada pemain. Naskah pemain berada di [Public Narrative V3](public-narrative.md). Keputusan terbuka berada di [Narrative TBC Register](../handbook/open-decisions.md).
 
 ### Status keputusan
 
@@ -20,7 +26,7 @@ Dokumen ini adalah referensi internal, bukan naskah yang wajib diperlihatkan kep
 - **TBC — To Be Confirmed / Discussed:** detail yang belum ditetapkan. Usulan di dalamnya bukan canon.
 - **Deprecated / Legacy:** konsep terdahulu yang diganti atau tidak lagi digunakan sebagai fondasi.
 
-Jika naskah publik bertentangan dengan keputusan canon, revisi naskah publik; jangan diam-diam mengubah canon. Seluruh keputusan masih dapat direvisi oleh pemilik proyek. Detail redaksional V3 menunggu persetujuan. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). README dan kode proyek lama bukan sumber canon baru.
+Jika naskah publik bertentangan dengan keputusan canon, revisi naskah publik; jangan diam-diam mengubah canon. Seluruh keputusan masih dapat direvisi oleh pemilik proyek. Detail redaksional V3 menunggu persetujuan. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
 
 ### Prinsip penulisan publik
 
@@ -40,7 +46,7 @@ Empat manusia menghadapi malapetaka yang sama dengan motif berbeda. Tidak semuan
 
 ### Narasi tematik yang dipertahankan
 
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+<p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
 
 **The Price of Desire**
 
@@ -57,8 +63,6 @@ Seorang pencuri yang mendambakan kebebasan.
 **Tidak semuanya datang untuk menjadi pahlawan.**
 
 **Namun, semuanya memiliki harga yang harus dibayar.**
-
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
 
 ## 3. Worldbuilding
 
@@ -123,7 +127,7 @@ Tanggal dan jarak waktu pasti **TBC**. Urutan berikut menjadi batas kontinuitas;
 | The Four Desires | Raden ditolak dan menyelinap masuk; Indrayani mengejar kemungkinan kekuatan tanpa mendaftar; Rastra kembali atas kehendak sendiri; Pandung mengetahui kemampuan liontinnya di pos sebelum memutuskan ikut sayembara. |
 | The Dungeon | Perjalanan playable character dimulai selama malapetaka belum berakhir. |
 
-Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter tidak harus masuk bersamaan atau bertemu. Setiap rute merupakan kemungkinan perjalanan tersendiri; canon pengulangan run dan posisi karakter lain dalam satu rute belum ditetapkan.
+Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter tidak harus masuk bersamaan atau bertemu. Setiap rute merupakan kemungkinan perjalanan tersendiri. [G10](../03-arsenal/game-identity.md#g01g12) menetapkan bahwa replay terdiri dari perjalanan independen tanpa time loop. Posisi karakter lain dalam satu rute tetap TBC.
 
 ## 5. Character foundation
 
@@ -140,74 +144,19 @@ Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter
 
 ### 5.1 Raden Mandala — The Overshadowed Prince
 
-> Aku muak berada di bawah bayang-bayangnya. Kita lihat siapa yang sebenarnya pantas mengenakan mahkota.
-
-*Heir to the light. Prisoner of the shadow.*
-
-**Canon internal.** Raden adalah pangeran Mandala Raya dengan klaim yang sah atas takhta. Kakaknya lebih berprestasi dan telah dipilih sebagai putra mahkota, tetapi belum dinobatkan. Sistem suksesi menilai kelayakan calon dari garis keturunan yang berhak; keputusan bisa ditinjau dalam keadaan luar biasa. Kemenangan di dungeon tidak otomatis memberinya mahkota, tetapi Raden percaya keberhasilan itu akan memaksa istana menilai dirinya kembali.
-
-Raden memperoleh pendidikan, pelatihan, dan ilmu cahaya dari keluarga kerajaan. Perbandingan terus-menerus menumbuhkan inferioritas, iri hati, dan kebencian terhadap kakaknya. Sang kakak bukan antagonis yang secara sengaja merendahkan Raden; perhatian atau perlindungan dapat ditafsirkan Raden sebagai penghinaan. Raden tidak selalu benar dalam membaca orang lain.
-
-Permohonan terlibat dalam ekspedisi ditolak dengan alasan risiko keselamatan, tanggung jawab dinasti, dan ketidakpastian kemampuan menghadapi ancaman ini. Ketidakpercayaan terhadapnya tetap menjadi konteks emosional. Ia masuk diam-diam karena rencana terbuka akan dicegah. Ia menginginkan pengakuan atas prestasi, bukan hadiah sayembara; akses dan pengetahuan sebagai bangsawan membantu mencapai kawasan yang pengawasannya tidak sempurna.
-
-**Simbolisme:** cahaya dan mahkota berlawanan dengan kebencian serta bayang-bayang sang kakak.  
-**Manifestasi akhir:** gambaran kakak yang sempurna dan mustahil dilampaui menurut persepsi Raden.  
-**TBC:** nama/desain kakak, keluarga lain, rincian suksesi, senjata, teknik ilmu cahaya, bentuk pencapaian setelah menang.
+[Profil Raden Mandala](../02-characters/raden-mandala.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
 
 ### 5.2 Indrayani — The Forbidden Seeker
 
-> Mereka menyebutnya kutukan hanya karena mereka tidak memahami cara mengendalikannya.
-
-*Knowledge without restraint. Ambition without end.*
-
-**Canon internal.** Berasal dari kawasan pegunungan Jayawijaya, Indrayani pernah dihormati sebagai praktisi spiritual. Keserakahannya mendorong eksperimen dan ritual terlarang, termasuk mengambil energi spiritual dari makhluk lain. Ia melibatkan orang-orang yang mempercayainya, mengetahui risiko kematian, tetap meneruskan ritual, dan menjadi buronan setelah tragedi. Detail korban dan ritual tetap **TBC**.
-
-Ia melarikan diri ke Kalimantan sebelum objek langit jatuh, karena jauh dari tempat asalnya, pedalamannya luas, dan yurisdiksinya berbeda. Kemunculan kabut bukan sesuatu yang direncanakannya. Ia mampu mengenali gejala spiritual yang melampaui pengalamannya, tetapi tidak mengetahui identitas sumber maupun kepastian dapat menguasainya. Ia mengejar kemungkinan itu karena tidak sanggup melewatkan kesempatan memperoleh kekuatan. Ia menghindari registrasi dan tidak membutuhkan hadiah atau pengampunan kerajaan.
-
-Indrayani tidak harus memiliki trauma personal untuk menghasilkan manifestasi. Obsesinya dan hasrat akan kekuatan absolut sudah cukup. Keinginan ini tidak memiliki batas kepuasan yang jelas.
-
-**Simbolisme:** ilmu yang kehilangan batas moral; ia mengorbankan orang lain demi kekuatan.  
-**Manifestasi akhir:** representasi kekuatan absolut yang ia dambakan, bukan entitas yang benar-benar mahakuasa.  
-**Resolusi disetujui:** setelah memperoleh akses ke sumber, Indrayani menyerap kekuatan yang dikejarnya; malapetaka berakhir sebagai konsekuensi tidak langsung. Ia tidak mengklaim hadiah; tidak ada pemenang resmi dalam rutenya.  
-**TBC:** praktik ritual konkret, bentuk ilmu terlarang/kegelapan, senjata, tampilan manifestasi, cara sumber diserap dan konsekuensinya.
+[Profil Indrayani](../02-characters/indrayani.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
 
 ### 5.3 Rastra Sewakotma — The Cursed Survivor
 
-> Semua telah direnggut dariku. Jika menjadi monster adalah harga yang perlu kubayar, kenapa aku harus takut?
-
-*A soldier without a kingdom. A duty without an end.*
-
-**Canon internal.** Rastra adalah komandan NAYAKALARA berpengalaman yang bertanggung jawab atas pasukannya. Dalam ekspedisi Kalimantan, ia menyaksikan korban hilang ditemukan dalam kondisi tragis, menghadapi entitas yang tidak dapat dilawan secara efektif, dan melihat anggota pasukannya gugur atau menghilang. Sebagian diketahui gugur, sebagian belum diketahui nasibnya. Ia satu-satunya anggota yang diketahui kembali.
-
-Pada tahap akhir ekspedisi, dalam keadaan shock, kebingungan dan putus asa, Rastra mengalami peristiwa supernatural yang ingatannya tidak utuh. The Mark muncul pada tubuhnya dan memungkinkan ia menyerang esensi spiritual, membuka peluang untuk mundur dan bertahan hidup. Asal-usul persis tanda sengaja belum ditetapkan. Ia tidak pernah diketahui telah mencapai pusat anomali.
-
-The Mark terlihat jelas bagi orang lain dan menjadi dasar untuk mendiskreditkan kesaksiannya. Kerajaan menjadikannya kambing hitam atas kegagalan ekspedisi, dengan narasi bahwa kutukan mengendalikan Rastra dan ia menghabisi pasukannya sendiri. Tuduhan itu **bukan fakta objektif yang telah terbukti**. Ia kehilangan pangkat, kedudukan dan kehormatan; ia tidak ditahan. Usulan bahwa tuduhan merupakan stigma/alasan pemberhentian tanpa pembuktian pidana cukup untuk menutup celah logika, tetapi status hukum dan redaksi resmi tuduhan masih **TBC**. Jangan menambahkan penahanan atau pengawasan intensif sebagai canon.
-
-Kerajaan dapat mengetahui ancaman telah melampaui kemampuan militernya tanpa mengakui ketidakadilan terhadap Rastra. Ironi: Rastra kehilangan segalanya karena gagal menyelesaikan misi, lalu takhta menjanjikan segalanya kepada siapa pun yang menyelesaikan misi yang sama.
-
-Ia kembali bukan demi pangkat, hadiah, atau balas dendam, tetapi untuk menyelesaikan misi terakhir, menemukan nasib pasukannya, dan memastikan pengorbanan mereka tidak sia-sia. Penggunaan The Mark memperburuk corruption, mengikis kewarasan dan persepsinya. Ia mempunyai kesempatan melawan yang sebelumnya tidak dimiliki, bukan kepastian menang.
-
-**Simbolisme:** kekuatan yang menyelamatkan hidupnya menjadi alasan hilangnya kehormatan dan dapat merenggut identitasnya.  
-**Manifestasi akhir:** amalgamasi anggota pasukan yang gugur/hilang, dibentuk oleh ingatan dan rasa bersalah Rastra.  
-**TBC:** posisi The Mark (wajah atau punggung tangan), bentuk, apakah menjalar, detail perolehan, seberapa jauh Rastra meragukan dirinya, kebenaran akhir tuduhan, status administratif, bentuk corruption secara visual dan mekanis.
+[Profil Rastra Sewakotma](../02-characters/rastra-sewakotma.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
 
 ### 5.4 Pandung Cora — The Reluctant Thief
 
-> Orang kaya menyebutnya keberanian ketika mereka mempertaruhkan nyawa. Orang miskin menyebutnya pilihan terakhir.
-
-*A stolen livelihood. An inherited hope.*
-
-**Canon internal.** Pandung dibesarkan dalam kemiskinan oleh orang tua yang menolak mencuri atau melakukan kejahatan untuk bertahan hidup. Mereka berusaha bekerja dan memenuhi kebutuhan keluarga; mereka memberikan bagian makanan kepada anaknya. Mereka meninggal karena kelaparan, kemiskinan berkepanjangan dan kondisi hidup yang buruk, bukan sengaja memilih kematian demi prinsip atau mempertahankan benda berharga.
-
-Pandung mewarisi liontin sederhana, pusaka keluarga yang dipercaya memiliki sifat perlindungan. Nilai materialnya rendah dan keluarga tidak memahami nilai supernatural sebenarnya. Liontin setidaknya menyimpan energi positif yang terbentuk dan terakumulasi dari sikap, kasih sayang, dan pengorbanan orang tuanya. Tidak perlu menjadikan keluarga Pandung keturunan praktisi legendaris. Ia selalu mengenakan liontin tersebut. Kasih sayang orang tuanya dan rasa bersalah Pandung merupakan dua sisi konflik batinnya.
-
-Dalam kelaparan setelah kehilangan keluarga, Pandung mulai mencuri; keterpaksaan berubah menjadi penghidupan yang sulit ia tinggalkan. Ia bukan Robin Hood, bukan pencuri artefak terkenal, dan bukan pahlawan tanpa cela. Ia merasa perbuatannya mencederai nilai orang tua yang telah berkorban demi hidupnya, sekaligus mempertanyakan mengapa mereka dulu tidak memilih mencuri agar selamat. Pengalaman hidup tanpa perlindungan menjelaskan kemampuan bertahan dan bertarungnya dengan sepasang belati, bukan pelatihan militer atau kekuatan senjata legendaris.
-
-Ia mendatangi pos sayembara untuk mencari informasi dan kesempatan. Seorang praktisi spiritual mengenali kemampuan liontinnya di sekitar fenomena kabut. Pandung mengetahui benda tersebut dapat menyalurkan energi spiritual **sebelum** memutuskan mendaftar dan memasuki dungeon. Ia tetap mengambil risiko besar, tetapi memiliki alasan untuk percaya bahwa dirinya dapat melawan. Ia menginginkan hadiah yang memungkinkan keluar dari kemiskinan dan berhenti mencuri; permintaan persisnya **TBC**.
-
-**Simbolisme:** liontin adalah kasih sayang nyata yang diwariskan, sedangkan manifestasi orang tua adalah persepsi Pandung tentang dirinya sendiri. Ia menghadapi penghakiman diri dengan kekuatan yang berasal dari cinta keluarganya.  
-**Manifestasi akhir:** kedua orang tua dalam wujud monster yang mempertanyakan kejahatannya; bukan arwah asli yang dipastikan membencinya.  
-**TBC:** desain liontin, asal pusaka lebih jauh, aturan akumulasi energi secara umum, apakah perlindungan tidak bergantung pada moralitas pemakai (usulan), asal/detail belati, bentuk permintaan akhir.
+[Profil Pandung Cora](../02-characters/pandung-cora.md#riwayat-dan-motivasi) memuat biografi, epigraf aktif, dan rincian kekuatan.
 
 ## 6. Antitesis karakter
 
@@ -308,7 +257,7 @@ Catatan: klaim skala kekuatan dalam contoh di atas belum disetujui sebagai fakta
 
 ## 9. Arsip slogan
 
-Slogan aktif ditulis pada profil karakter dan Public Narrative V3. Seluruh slogan original dipertahankan sebagai arsip. Alternatif berikut bukan pengganti otomatis.
+Slogan aktif dirawat di [profil karakter](../02-characters/README.md) dan dipertahankan dalam [Public Narrative V3](public-narrative.md). Seluruh slogan original dipertahankan sebagai arsip. Alternatif berikut bukan pengganti otomatis.
 
 ### Original (historis; Indrayani dan Pandung tetap aktif)
 
@@ -349,7 +298,7 @@ Slogan aktif ditulis pada profil karakter dan Public Narrative V3. Seluruh sloga
 
 ## 10. Gameplay boundary dan legacy
 
-Gameplay belum ditetapkan. Ide yang pernah dibahas dan sengaja disimpan untuk tahap berikutnya: inspirasi Slay the Spire 2 Blitz, senjata sebagai pengganti kartu, arsenal building, weapon swap dengan efek, passive karakter, cahaya Raden, kegelapan Indrayani, weapon mastery dan corruption Rastra, oportunisme Pandung. Semua aturan AP, jumlah slot, cooldown, skill, angka, resource, rarity, modifikasi, dan desain encounter adalah **TBC**. Dual dagger Pandung merupakan identitas naratif senjata, bukan pembatas gameplay final.
+[G01–G12](../03-arsenal/game-identity.md#g01g12) menetapkan identitas game dan fondasi gameplay. Arsip ide **Exploratory** untuk pembahasan lebih lanjut mencakup inspirasi Slay the Spire 2 Blitz, usulan awal senjata sebagai pengganti kartu sebelum fondasi arsenal-building disetujui, weapon swap dengan efek, passive karakter, cahaya Raden dan kegelapan Indrayani sebagai mekanik, weapon mastery dan corruption Rastra, serta oportunisme Pandung. Semua aturan AP, jumlah slot, cooldown, skill, angka, resource, rarity, modifikasi, dan desain encounter adalah **TBC**. Dual dagger Pandung merupakan identitas naratif senjata, bukan pembatas gameplay final.
 
 Konsep lama yang diganti: Raden sebagai raja benevolen yang sudah diakui; Pandung sebagai pencuri artefak terkenal; Indrayani sekadar mencari kekuatan tanpa konsekuensi moral; Rastra pengusul sayembara; inti meteor yang sudah diketahui sejak awal; hadiah sekadar uang; daftar musuh lintas daerah tanpa dasar manifestasi. Konsep pandemi lama tidak dimasukkan ke naskah baru karena tidak memiliki fungsi yang ditetapkan; bukan canon aktif. Artefak curian Pandung digantikan oleh liontin warisan keluarga. Usulan penahanan/pengawasan intensif Rastra digantikan keputusan bahwa ia tidak ditahan.
 
@@ -366,4 +315,8 @@ Sebelum mengesahkan perubahan lore atau desain gameplay, periksa:
 - Apakah perubahan diperlukan pemain, atau cukup disimpan sebagai internal lore?
 - Apakah detail yang belum disetujui tetap berstatus TBC?
 
-Lihat [Narrative TBC Register](03-narrative-tbc-register.md) untuk backlog keputusan dan ilustrasi.
+Lihat [Narrative TBC Register](../handbook/open-decisions.md) untuk backlog keputusan dan ilustrasi.
+
+---
+
+[Public Narrative V3](public-narrative.md) · [Indeks Volume I](README.md) · [Volume II · The Four Desires](../02-characters/README.md)

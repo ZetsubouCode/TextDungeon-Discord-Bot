@@ -1,6 +1,10 @@
+[Compendium](../README.md) · [Volume I](README.md)
+
+*Volume I · The World Beyond the Fog*
+
 # Nusantara Dungeon
 
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+<p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
 
 *The Price of Desire*
 
@@ -169,7 +173,7 @@ Sebuah kesempatan.
 
 ---
 
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+<p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
 
 ## The Price of Desire
 
@@ -187,4 +191,8 @@ Seorang pencuri yang mendambakan kebebasan.
 
 **Namun, semuanya memiliki harga yang harus dibayar.**
 
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+<p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
+
+---
+
+[Indeks Volume I](README.md) · [Profil keempat karakter](../02-characters/README.md)

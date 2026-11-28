@@ -1,11 +1,16 @@
-# Narrative TBC Register
+[Compendium](../README.md) · [Developer’s Handbook](README.md)
 
-![Ornamen The Price of Desire](assets/the-price-of-desire.svg)
+*Appendix · Decision backlog*
 
-**Version 1.0 · Decision backlog**  
-TBC = To Be Discussed / To Be Confirmed. Tidak ada kewajiban menyelesaikan seluruh item sebelum mulai membuat game. Tidak ada ilustrasi karakter atau boss yang dibuat dalam paket ini.
+# Open Decisions
 
-Referensi canon: [Narrative Bible](01-narrative-bible-v1.md). Referensi redaksional: [Public Narrative V3](02-public-narrative-v3.md).
+> **Peringatan spoiler:** Register ini mencakup manifestasi akhir, resolusi karakter, dan detail canon internal.
+
+**Status · TBC**
+
+TBC berarti *To Be Confirmed / Discussed*. ID, pertanyaan, dan checklist naratif dari Narrative TBC Register v1.0 dipertahankan. Kebutuhan prototipe membantu menentukan prioritas penyelesaian. Empat papan konsep karakter tersedia sebagai Draft. Ilustrasi produksi dan rancangan boss masih terbuka.
+
+Referensi canon: [Narrative Bible](../01-world/narrative-bible.md). Referensi redaksional: [Public Narrative V3](../01-world/public-narrative.md).
 
 ## 1. World dan supernatural
 
@@ -21,7 +26,7 @@ Referensi canon: [Narrative Bible](01-narrative-bible-v1.md). Referensi redaksio
 
 ## 2. Karakter dan aset visual
 
-Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti Narrative Bible. Jangan menganggap ilustrasi referensi terdahulu sebagai desain final.
+Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti [profil karakter](../02-characters/README.md) dan [Narrative Bible](../01-world/narrative-bible.md) untuk konteks lintas karakter. Ilustrasi referensi dan papan konsep tetap Draft.
 
 | ID | Karakter | Keputusan terbuka | Kapan dibutuhkan |
 |---|---|---|---|
@@ -72,18 +77,42 @@ Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti Narrative 
 | E-03 | Redaksi ending Indrayani | Ia memperoleh kekuatan, menyelamatkan Kalimantan tanpa niat, tidak mengklaim hadiah |
 | E-04 | Hubungan antar-run dan canon universal | Perjalanan independen; tidak ada protagonis tunggal yang telah ditetapkan |
 
-## 5. Gameplay — ditangguhkan
+G10 menetapkan perjalanan independen tanpa time loop. E-04 tetap melacak posisi karakter lain dalam satu rute dan hubungan canon antarrute. Pertanyaan tentang retensi data ada di TBC-G14.
 
-Inspirasi Blitz, weapon actions, weapon swap, arsenal building, passive karakter, mastery, corruption, oportunisme, AP, progression, balancing, dan sistem encounter belum dibahas sampai keputusan final. Tidak ada angka atau mekanisme prototipe lama yang dianggap canon.
+## 5. Gameplay
 
-## 6. Backlog ilustrasi (belum dimulai)
+[G01–G12](../03-arsenal/game-identity.md#g01g12) adalah fondasi **Approved**. Inspirasi Blitz dan detail weapon actions, weapon swap, arsenal building, passive karakter, mastery, corruption, oportunisme, AP, progression, balancing, dan encounter tetap bahan pembahasan. Angka dan mekanik prototipe terdahulu berstatus **Exploratory**.
+
+| ID | Keputusan terbuka | Prioritas |
+|---|---|---|
+| TBC-G01 | Action economy melalui AP, energy, cooldown, atau alternatif | Critical |
+| TBC-G02 | Biaya, batas, efek, dan waktu weapon swap | Critical |
+| TBC-G03 | Kapasitas arsenal dan aturan loadout | Critical |
+| TBC-G04 | Senjata universal atau eksklusif per karakter dan starting loadout | Critical |
+| TBC-G05 | Urutan, struktur giliran, dan aksi yang tersedia | Critical |
+| TBC-G06 | Enemy intent dan transparansi informasi | High |
+| TBC-G07 | Passive, resource, dan mekanik harga per karakter | High |
+| TBC-G08 | Generasi graf Fogbound Paths, visibilitas dan boss visibility, backtracking, scouting, batas dan jaminan resource, interaksi peta, serta strategi seed | High |
+| TBC-G09 | Jenis, jumlah, dan distribusi encounter | High |
+| TBC-G10 | Kategori dan jumlah pilihan hadiah, distribusi, dan fairness | High |
+| TBC-G11 | HP, penyembuhan, mata uang, consumable, dan pengelolaan resource | High |
+| TBC-G12 | Tingkat kesulitan dan challenge modifier | Medium |
+| TBC-G13 | Syarat unlock konten dan pengetahuan | Medium |
+| TBC-G14 | Save/resume, retensi, pemulihan, dan retreat | Medium |
+| TBC-G15 | Penggunaan varian gender sebagai pilihan, kosmetik, alternatif, atau eksplorasi saja | Medium |
+| TBC-G16 | Kamera, produksi sprite/animasi, layout, dan UX platform | High |
+| TBC-G17 | Pemilihan karakter prototipe pertama | High |
+
+## 6. Backlog ilustrasi
+
+Arah seni bersama dicatat di [Art Direction](../06-art-and-design/art-direction.md). Papan konsep karakter sudah ada. Keputusan final tentang objek, detail visual, dan production art masih **TBC**.
 
 Urutan ini merupakan rekomendasi workflow, bukan komitmen jumlah aset. Ilustrasi baru akan dibuat sesuai permintaan dan setelah keputusan visual yang relevan dibahas.
 
 | Prioritas | Kelompok | Referensi isi | Prasyarat |
 |---|---|---|---|
-| 1 | Art direction bersama | Alternate history Nusantara, supernatural, nuansa kelam | Pilih gaya visual, medium, palet dan tingkat detail |
-| 2 | Character concept — Raden, Indrayani, Rastra, Pandung | Profil pada Narrative Bible | Desain pakaian, siluet, usia visual; The Mark dan liontin |
+| 1 | Art direction bersama | Alternate history Nusantara, supernatural, nuansa kelam | Arah gaya disetujui. Medium, palet produksi, dan tingkat detail masih TBC |
+| 2 | Character concept — Raden, Indrayani, Rastra, Pandung | [Profil karakter dan papan konsep Draft](../02-characters/README.md) | Finalisasi desain pakaian, siluet, usia visual, The Mark dan liontin |
 | 3 | Signature objects | Liontin, dual dagger, The Mark, simbol kerajaan, perlengkapan NAYAKALARA | Keputusan bentuk dan material |
 | 4 | Character-specific final boss | Kakak Raden, kekuatan absolut, glob pasukan, orang tua Pandung | Character art dan batas manifestasi |
 | 5 | Environment concept | Kalimantan berkabut, transisi, wilayah personal | Riset budaya, scope produksi |
@@ -103,3 +132,13 @@ Urutan ini merupakan rekomendasi workflow, bukan komitmen jumlah aset. Ilustrasi
 ## 8. Catatan keputusan
 
 Tambahkan keputusan baru dengan ID, tanggal, hasil persetujuan, alasan singkat dan bagian dokumen yang perlu disinkronkan. Jangan mengganti TBC menjadi Approved tanpa persetujuan eksplisit. Tidak perlu memutuskan setiap item sebelum prototipe gameplay.
+
+Untuk format, status, dan sinkronisasi keputusan, gunakan [Documentation Guide](documentation-guide.md#alur-revisi).
+
+## 9. Identitas proyek dan publikasi
+
+**TBC · Peluang mendatang.** Logo, banner, dan sampul volume resmi, kemungkinan perubahan judul atau branding, dan kemungkinan rename repositori menunggu keputusan pemilik. Framework situs Compendium dan format artbook menunggu kematangan materi serta keputusan publikasi.
+
+---
+
+[Sebelumnya · Decision Register](decision-register.md) · [Handbook](README.md) · [Berikutnya · Roadmap](roadmap.md)
