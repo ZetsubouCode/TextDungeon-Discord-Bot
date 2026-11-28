@@ -49,7 +49,7 @@ Profil memuat cerita lengkap, riwayat, dan catatan desain tiap tokoh. Pengungkap
 | Rute | Fogbound Paths, jalur bercabang dengan informasi yang terungkap bertahap |
 | Durasi | Target 40–60 menit untuk satu run sukses lengkap |
 | Progresi dalam run | Hybrid dengan penekanan horizontal dan selective rewards |
-| Progresi antar-run | Content & knowledge unlock |
+| Progresi antar-run | Content & knowledge unlock; [Echo System](docs/03-arsenal/echo-system.md) |
 | Engine | Godot 4.x direncanakan |
 
 ## Explore the Compendium
@@ -62,7 +62,7 @@ Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung k
 |---|---|
 | I · [The World Beyond the Fog](docs/01-world/README.md) | Malapetaka, kerajaan, dan hukum spiritual. |
 | II · [The Four Desires](docs/02-characters/README.md) | Empat profil, konflik, dan papan konsep. |
-| III · [The Arsenal](docs/03-arsenal/README.md) | Identitas dan core gameplay. Detail combat masih terbuka. |
+| III · [The Arsenal](docs/03-arsenal/README.md) | Identitas, core gameplay, dan Echo System. Detail combat masih terbuka. |
 | IV · [The Manifestations](docs/04-manifestations/README.md) | Ancaman kolektif dan personal. Bestiary dan desain boss menyusul. |
 | V · [Into the Fog](docs/05-dungeon/README.md) | Fogbound Paths dan arah tiga stage. |
 | VI · [Art & Design Works](docs/06-art-and-design/README.md) | Arah seni game dan identitas editorial. |
