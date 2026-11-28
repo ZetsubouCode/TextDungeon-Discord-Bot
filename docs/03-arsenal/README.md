@@ -9,6 +9,8 @@ Setiap senjata membuka tindakan yang dapat dipelajari. Pilihan rute, hadiah, dan
 - [Game Identity](game-identity.md) memuat fondasi **Approved** G01–G12 dan empat pilar desain.
 - [Core Gameplay](core-gameplay.md) menguraikan giliran, encounter, run, senjata aktif, progresi, dan ruang lingkup prototipe pertama.
 
+- [Echo System](echo-system.md) memuat desain **Approved** Influence, Remnants, Discovery, matriks antitesis terarah dan aturan antar-run. Detail efek dan balancing tetap TBC.
+
 Combat System & Arsenal Building menjadi pembahasan desain berikutnya. Action economy, aturan senjata, dan balancing masih **TBC**. [Lihat backlog gameplay](../handbook/open-decisions.md#5-gameplay).
 
 ---
