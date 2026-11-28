@@ -1,0 +1,395 @@
+"""Compile the reader edition from the reviewed Markdown selections."""
+
+import argparse
+import json
+import os
+import posixpath
+import re
+import sys
+from functools import lru_cache
+from html import escape
+from pathlib import Path
+from string import Template
+from tempfile import NamedTemporaryFile
+from urllib.parse import unquote, urlsplit
+from xml.etree.ElementTree import tostring
+
+from markdown_it import MarkdownIt
+from tinyhtml5.parser import HTMLParser
+from weasyprint import HTML
+from weasyprint.urls import FatalURLFetchingError, URLFetcher
+
+
+TOOL = Path(__file__).resolve().parent
+ROOT = TOOL.parents[1]
+OUTPUT = ROOT / "exports/Nusantara_Dungeon_Official_Compendium.pdf"
+EDITORIAL = "assets/documentation/compendium"
+SOURCE_DIRS = (
+    "01-world", "02-characters", "03-arsenal", "04-manifestations",
+    "05-dungeon", "06-art-and-design",
+)
+MARKDOWN = MarkdownIt("commonmark").enable("table")
+TAGS = {
+    "a": {"href", "title"}, "p": {"align"}, "img": {"src", "alt", "title", "width"},
+    "br": set(), "em": set(), "strong": set(), "blockquote": set(), "hr": set(),
+    "ol": {"start"}, "ul": set(), "li": set(), "table": set(), "thead": set(),
+    "tbody": set(), "tr": set(), "th": set(), "td": set(),
+}
+
+
+@lru_cache
+def repository_file(relative):
+    """Resolve with exact spelling, including on Windows."""
+    path = ROOT
+    for component in relative.split("/"):
+        if component in ("", ".", "..") or component not in {p.name for p in path.iterdir()}:
+            raise ValueError(f"Missing or incorrectly cased file: {relative}")
+        path = path / component
+    if path.resolve() != path or not path.is_file():
+        raise ValueError(f"Expected a repository file without symlinks: {relative}")
+    return path
+
+
+def relative_url(current, url):
+    parts = urlsplit(url)
+    path = unquote(parts.path)
+    if parts.scheme or parts.netloc or parts.query or path.startswith("/") or "\\" in path:
+        raise ValueError(f"Expected a relative reference in {current}: {url}")
+    return posixpath.normpath(posixpath.join(posixpath.dirname(current), path)) if path else current
+
+
+def slug(title):
+    return re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+
+
+class MarkdownSource:
+    def __init__(self, relative):
+        parts = relative.split("/")
+        if len(parts) != 3 or parts[0] != "docs" or parts[1] not in SOURCE_DIRS or not relative.endswith(".md"):
+            raise ValueError(f"Source is outside the six volumes: {relative}")
+        self.path = relative
+        lines = repository_file(relative).read_text(encoding="utf-8").splitlines()
+        self.sections = {}
+        blocks = None
+        tokens = MARKDOWN.parse("\n".join(lines))
+        for index, token in enumerate(tokens):
+            if token.type == "heading_open":
+                title = tokens[index + 1].content
+                if title in self.sections:
+                    raise ValueError(f"Duplicate heading in {relative}: {title}")
+                blocks = self.sections[title] = []
+            elif blocks is not None and token.level == 0 and token.map:
+                start, end = token.map
+                blocks.append("\n".join(lines[start:end]).strip())
+
+    def select(self, section, take=None, omit=(), replace=None):
+        if section not in self.sections:
+            raise ValueError(f"Missing heading in {self.path}: {section}")
+        blocks = self.sections[section]
+
+        def unique(prefix):
+            matches = [index for index, block in enumerate(blocks) if block.startswith(prefix)]
+            if len(matches) != 1:
+                raise ValueError(f"Expected one block for {prefix!r} in {self.path} / {section}")
+            return matches[0]
+
+        keep = {unique(prefix) for prefix in take} if take is not None else set(range(len(blocks)))
+        keep.difference_update(unique(prefix) for prefix in omit)
+        content = "\n\n".join(block for index, block in enumerate(blocks) if index in keep)
+        for before, after in (replace or {}).items():
+            if content.count(before) != 1:
+                raise ValueError(f"Expected one match for {before!r} in {self.path} / {section}")
+            content = content.replace(before, after)
+        return content
+
+
+def link(target, label, css_class=""):
+    return f'<a class="{css_class}" href="#{target}">{escape(label)}</a>'
+
+
+def navigation(previous, following, plate=None):
+    neighbors = []
+    for item, prefix, suffix in ((previous, "‹ ", ""), (following, "", " ›")):
+        neighbors.append(link(item["id"], prefix + item["title"] + suffix) if item else "<span></span>")
+    art = link(plate, "Papan konsep ›", "nav-plate") if plate else ""
+    return f'<nav class="nav">{neighbors[0]}{link("contents", "Daftar isi")}{art}{neighbors[1]}</nav>'
+
+
+class Publication:
+    def __init__(self, manifest):
+        self.manifest = manifest
+        self.sources = {name: MarkdownSource(path) for name, path in manifest["sources"].items()}
+        self.assets = {}
+        self.references = {}
+        chapters = [chapter for volume in manifest["volumes"] for chapter in volume["chapters"]]
+        self.reading_order = [
+            *chapters, {"id": "beyond", "title": "Beyond the Veil"},
+            *manifest["bonus"], {"id": "closing", "title": "Penutup"},
+        ]
+        for chapter in chapters + manifest["bonus"]:
+            chapter_id = chapter["id"]
+            if profile := chapter.get("profile"):
+                source = self.sources[profile]
+                self.references[source.path, ""] = chapter_id
+            for part in chapter["parts"] + chapter.get("profileNotes", []):
+                if "source" not in part:
+                    continue
+                source = self.sources[part["source"]]
+                section = part["section"]
+                if chapter_id.startswith("beyond-"):
+                    # Source cross-links to deeper material always go through the warning.
+                    self.references[source.path, slug(section)] = "beyond"
+                else:
+                    self.references[source.path, slug(section)] = self.part_id(chapter_id, part)
+                    if section == chapter["title"]:
+                        self.references[source.path, ""] = chapter_id
+
+    @staticmethod
+    def part_id(chapter_id, part):
+        return f'{chapter_id}--{slug(part["heading"])}' if "heading" in part else chapter_id
+
+    def asset(self, relative):
+        if not relative.startswith(("assets/branding/", "assets/concept/characters/", "assets/documentation/")):
+            raise ValueError(f"Unapproved asset directory: {relative}")
+        path = repository_file(relative)
+        if path.suffix not in {".svg", ".png"}:
+            raise ValueError(f"Unapproved asset type: {relative}")
+        uri = path.as_uri()
+        if uri not in self.assets:
+            self.assets[uri] = path
+        return uri
+
+    def image(self, relative, alt="", css_class=""):
+        return f'<img class="{css_class}" src="{escape(self.asset(relative))}" alt="{escape(alt)}">'
+
+    def ornament(self, name, css_class="rule"):
+        return self.image(f"{EDITORIAL}/ornaments/{name}.svg", css_class=css_class)
+
+    def fragment(self, markdown, relative=None, quote_id=None):
+        if relative is not None:
+            # Reject raw HTML before the HTML parser can repair or discard an element.
+            tokens = MARKDOWN.parse(markdown)
+            for token in tokens + [child for token in tokens for child in token.children or []]:
+                if token.type in {"html_block", "html_inline"}:
+                    raw_tags = re.findall(r"<\s*/?\s*([\w:-]+)|<(!--|!)", token.content)
+                    if any(declaration or tag.lower() not in {"p", "br", "img", "a", "em", "strong"}
+                           for tag, declaration in raw_tags):
+                        raise ValueError(f"Unsupported raw HTML in {relative}")
+        fragment = HTMLParser(namespace_html_elements=False).parse_fragment(MARKDOWN.render(markdown))
+        for node in fragment.iter():
+            if node is fragment:
+                continue
+            if node.tag not in TAGS or not set(node.attrib) <= TAGS[node.tag]:
+                raise ValueError(f"Unsupported HTML in {relative or 'manifest'}: {node.tag}, {node.attrib}")
+            if node.tag == "img":
+                node.set("src", self.asset(relative_url(relative or "", node.attrib["src"])))
+                node.attrib.pop("width", None)
+            if node.tag != "a":
+                continue
+            url = node.attrib.get("href", "")
+            parts = urlsplit(url)
+            if url.startswith("#") and (not relative or (relative, slug(unquote(parts.fragment))) not in self.references):
+                target = unquote(parts.fragment)
+            elif relative and not (parts.scheme or parts.netloc or parts.query):
+                path = relative_url(relative, url)
+                target = self.references.get((path, unquote(parts.fragment)))
+            else:
+                target = None
+            if target:
+                node.set("href", f"#{target}")
+            else:
+                node.tag = "span"
+                node.attrib.clear()
+        if quote_id:
+            quotes = list(fragment.iter("blockquote"))
+            if len(quotes) != 1:
+                raise ValueError(f"Expected one quotation for {quote_id}")
+            quotes[0].set("id", quote_id)
+        return escape(fragment.text or "") + "".join(
+            tostring(node, encoding="unicode", method="html") for node in fragment
+        )
+
+    def from_source(self, part, **options):
+        source = self.sources[part["source"]]
+        markdown = source.select(part["section"], part.get("take"), part.get("omit", ()), part.get("replace"))
+        return self.fragment(markdown, source.path, **options)
+
+    def part(self, chapter, part):
+        heading = ""
+        if title := part.get("heading"):
+            level = part.get("level", 3)
+            heading = f'<h{level} id="{self.part_id(chapter["id"], part)}">{escape(title)}</h{level}>'
+        if "source" in part:
+            label = f'<p class="eyebrow passage-label">{escape(part["label"])}</p>' if "label" in part else ""
+            return heading + label + self.from_source(part, quote_id=part.get("quoteAnchor"))
+        if relative := part.get("figure"):
+            image = self.image(relative, part["alt"])
+            return f'<figure class="schematic">{image}<figcaption>{escape(part["caption"])}</figcaption></figure>'
+        if "note" in part:
+            return f'<aside class="notes">{self.fragment(part["note"])}</aside>'
+        if "palette" in part:
+            swatches = "".join(f'<li><span></span>{escape(color)}</li>' for color in part["palette"])
+            return (
+                f'<figure class="palette"><ul>{swatches}</ul>'
+                '<figcaption>Palet editorial Nusantara Dark Antiquarian untuk Compendium.</figcaption></figure>'
+            )
+        return heading + self.fragment(part["markdown"])
+
+    def profile(self, chapter):
+        source = self.sources[chapter["profile"]]
+        title = chapter["title"]
+        blocks = source.sections[title]
+        italic = [block for block in blocks if block.startswith("*") and block.endswith("*")]
+        if len(italic) != 2:
+            raise ValueError(f"Expected a subtitle and motto in {source.path}")
+        subtitle, motto = (self.fragment(block, source.path) for block in italic)
+        quote = self.fragment(source.select(title, take=["> "]), source.path)
+        facts = self.fragment(
+            source.select(title, take=["| Latar |"], replace=chapter.get("profileFacts")), source.path
+        )
+        artwork = HTMLParser(namespace_html_elements=False).parse_fragment(
+            source.select(title, take=["<p align="])
+        )
+        images = list(artwork.iter("img"))
+        if len(images) != 1:
+            raise ValueError(f"Expected one concept sheet in {source.path}")
+        board = images[0]
+        image_path = relative_url(source.path, board.attrib["src"])
+        if image_path != f'assets/concept/characters/{chapter["id"]}-concept-sheet.png':
+            raise ValueError(f'Unexpected concept sheet in {source.path}: {image_path}')
+        plate_id = f'plate-{chapter["id"]}'
+        picture = self.image(image_path, board.attrib["alt"], "art")
+        following = self.reading_order[self.reading_order.index(chapter) + 1]
+        plate = (
+            f'<section class="plate" id="{plate_id}" style="--character-accent:{chapter["accent"]}">'
+            f'<header><p class="eyebrow">Volume II · Papan konsep</p>'
+            f'<h3>{escape(title)} · Papan konsep</h3></header>'
+            f'<figure>{picture}<figcaption><strong>Concept draft — bukan aset produksi final.</strong> '
+            f'{escape(chapter["plate"])}</figcaption></figure>'
+            f'<nav class="nav">{link(chapter["id"], "‹ Profil karakter")}{link("contents", "Daftar isi")}'
+            f'{link(following["id"], following["title"] + " ›")}</nav>'
+            '</section>'
+        )
+        intro = f'<div class="subtitle">{subtitle}</div>{quote}<div class="motto">{motto}</div>{facts}'
+        return intro, plate
+
+    def chapter(self, chapter):
+        index = self.reading_order.index(chapter)
+        chapter_id = chapter["id"]
+        profile_html, plate = self.profile(chapter) if "profile" in chapter else ("", "")
+        accent = f' style="--character-accent:{chapter["accent"]}"' if plate else ""
+        classes = "chapter character" if plate else "chapter"
+        if chapter.get("newPage"):
+            classes += " new-page"
+        body = "".join(self.part(chapter, part) for part in chapter["parts"])
+        if notes := chapter.get("profileNotes"):
+            columns = "".join(f'<div>{self.part(chapter, part)}</div>' for part in notes)
+            body += f'<div class="profile-notes">{columns}</div>'
+        nav = navigation(
+            self.reading_order[index - 1] if index else None,
+            self.reading_order[index + 1],
+            f"plate-{chapter_id}" if plate else None,
+        )
+        return (
+            f'<section class="{classes}" id="{chapter_id}"{accent}>'
+            f'<h2 class="chapter-title">{escape(chapter["title"])}</h2>{profile_html}{body}{nav}'
+            f'</section>{plate}'
+        )
+
+    def volume(self, volume):
+        numeral, title = volume["numeral"], volume["title"]
+        lines = "<br>".join(escape(line) for line in volume.get("bandLines", [title]))
+        band = self.image(f'{EDITORIAL}/volumes/{volume["asset"]}-band.svg')
+        chapters = "".join(self.chapter(chapter) for chapter in volume["chapters"])
+        return (
+            f'<section class="volume new-page" id="{volume["id"]}">'
+            f'<div class="volume-band">{band}<div class="band-text">'
+            f'<p class="eyebrow volume-label">Volume {numeral}</p>'
+            f'<h1 aria-label="{escape(title)}">{lines}</h1></div></div>{chapters}</section>'
+        )
+
+    def contents(self):
+        rows = []
+        for volume in self.manifest["volumes"]:
+            rows.append(
+                f'<a class="toc-entry toc-volume" href="#{volume["id"]}">'
+                f'<span class="numeral">{volume["numeral"]}</span><span>{escape(volume["title"])}</span></a>'
+            )
+            rows.extend(link(chapter["id"], chapter["title"], "toc-entry toc-chapter")
+                        for chapter in volume["chapters"])
+        rows.extend([
+            link("beyond", "Beyond the Veil · Bagian opsional", "toc-entry toc-bonus"),
+            link("closing", "Penutup", "toc-entry toc-bonus"),
+        ])
+        return "".join(rows)
+
+    def render_html(self):
+        original = self.image("assets/branding/the-price-of-desire.svg", css_class="original-rule")
+        return Template((TOOL / "template.html").read_text(encoding="utf-8")).substitute(
+            css=(TOOL / "print.css").read_text(encoding="utf-8"),
+            frame=self.ornament("cover-frame", "frame"),
+            seal=self.ornament("cover-seal", "seal"),
+            dark_rule=self.ornament("chapter-rule-dark"),
+            light_rule=self.ornament("chapter-rule-light"),
+            original_rule=original,
+            epigraph=self.from_source(self.manifest["epigraph"]),
+            contents=self.contents(),
+            volumes="".join(self.volume(volume) for volume in self.manifest["volumes"]),
+            bonus_index="".join(f'<li>{link(chapter["id"], chapter["title"])}</li>'
+                                for chapter in self.manifest["bonus"]),
+            bonus="".join(self.chapter(chapter) for chapter in self.manifest["bonus"]),
+        )
+
+
+class LocalAssets(URLFetcher):
+    def __init__(self, assets):
+        super().__init__(allowed_protocols=("file",), allow_redirects=False, fail_on_errors=True)
+        self.assets = assets
+
+    def fetch(self, url, headers=None):
+        if url not in self.assets:
+            raise FatalURLFetchingError(f"Blocked resource outside the publication assets: {url}")
+        return super().fetch(url, headers)
+
+
+def build(output):
+    if output.suffix.lower() != ".pdf":
+        raise ValueError(f"Output must be a PDF: {output}")
+    manifest = json.loads((TOOL / "publication.json").read_text(encoding="utf-8"))
+    publication = Publication(manifest)
+    html = publication.render_html()
+    tree = HTMLParser(namespace_html_elements=False).parse(html)
+    ids = [node.get("id") for node in tree.iter() if "id" in node.attrib]
+    if len(set(ids)) != len(ids):
+        raise ValueError("Duplicate publication IDs")
+    document = HTML(string=html, url_fetcher=LocalAssets(publication.assets)).render()
+    anchors = {target for page in document.pages for target in page.anchors}
+    for page in document.pages:
+        for kind, target, *_ in page.links:
+            if kind != "internal" or target not in anchors:
+                raise ValueError(f"Invalid publication link: {kind} {target}")
+
+    output.parent.mkdir(parents=True, exist_ok=True)
+    # Stage on the same filesystem so the existing edition survives a failed build.
+    with NamedTemporaryFile(dir=output.parent, prefix=f".{output.stem}-", suffix=".tmp", delete=False) as handle:
+        staged = Path(handle.name)
+    try:
+        document.write_pdf(staged, optimize_images=True, pdf_tags=True)
+        os.replace(staged, output)
+    finally:
+        staged.unlink(missing_ok=True)
+    print(f"{output} ({len(document.pages)} pages, {output.stat().st_size:,} bytes)")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    args = parser.parse_args()
+    try:
+        build(args.output.resolve())
+    except (OSError, ValueError, FatalURLFetchingError) as error:
+        sys.exit(f"Compendium: {error}")
+
+
+if __name__ == "__main__":
+    main()

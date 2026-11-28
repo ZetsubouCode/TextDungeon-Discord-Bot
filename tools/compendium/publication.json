@@ -1,0 +1,300 @@
+{
+  "sources": {
+    "bible": "docs/01-world/narrative-bible.md",
+    "narrative": "docs/01-world/public-narrative.md",
+    "raden": "docs/02-characters/raden-mandala.md",
+    "indrayani": "docs/02-characters/indrayani.md",
+    "rastra": "docs/02-characters/rastra-sewakotma.md",
+    "pandung": "docs/02-characters/pandung-cora.md",
+    "identity": "docs/03-arsenal/game-identity.md",
+    "gameplay": "docs/03-arsenal/core-gameplay.md",
+    "fog": "docs/05-dungeon/fogbound-paths.md",
+    "stages": "docs/05-dungeon/stage-design.md",
+    "art": "docs/06-art-and-design/art-direction.md",
+    "visual": "docs/06-art-and-design/visual-identity.md"
+  },
+  "epigraph": {
+    "source": "bible",
+    "section": "Narasi tematik yang dipertahankan",
+    "omit": ["<p align=", "**The Price of Desire**"]
+  },
+  "volumes": [
+    {
+      "id": "world", "numeral": "I", "asset": "01-world", "title": "The World Beyond the Fog", "bandLines": ["The World", "Beyond the Fog"],
+      "chapters": [
+        {
+          "id": "calamity", "title": "The Calamity of Kalimantan",
+          "parts": [
+            {"note": "Draf narasi · Cuplikan ini mempertahankan prosa Public Narrative V3, yang masih menunggu persetujuan redaksional."},
+            {"source": "narrative", "section": "The Calamity of Kalimantan", "omit": ["---"], "quoteAnchor": "royal-decree"}
+          ]
+        },
+        {
+          "id": "kingdoms", "title": "Kerajaan dan dunia spiritual",
+          "parts": [
+            {"source": "bible", "section": "2. Identitas naratif", "take": ["**Setting:**"]},
+            {"source": "bible", "section": "3.1 Persekutuan kerajaan Nusantara (Approved)", "heading": "Persekutuan dan Mandala Raya", "replace": {
+              " Wilayah persis, kerajaan lain, nama resmi persekutuan, detail yurisdiksi, dan struktur konstitusi: **TBC**, hanya jika dibutuhkan.": ""
+            }},
+            {"source": "bible", "section": "3.2 Keberadaan dunia supernatural (Approved)", "heading": "Sebelum malapetaka", "replace": {
+              " Jangan menyatakan objek itu pasti meteorit, inti energi, alien, atau entitas tertentu.": ""
+            }},
+            {"source": "bible", "section": "3.3 Hukum interaksi spiritual (Approved)", "heading": "Hukum interaksi spiritual", "omit": ["*Spiritual Resonance*"], "replace": {
+              "Hukum umum tentang akumulasi energi dari emosi, niat, dan tindakan: **TBC**. Kasus minimum liontin Pandung yang mengakumulasi energi positif dari sikap orang tuanya sudah disetujui; jangan menyimpulkan semua benda otomatis memperoleh kekuatan dari emosi.": "Liontin Pandung menyimpan energi positif dari sikap orang tuanya. Hukum umum tentang akumulasi energi dari emosi, niat, dan tindakan masih terbuka."
+            }}
+          ]
+        },
+        {
+          "id": "decree", "title": "Respons kerajaan dan sayembara",
+          "parts": [
+            {"source": "bible", "section": "3.4 Respons kerajaan dan sayembara (Approved)", "replace": {
+              " Detail seleksi dan pengawasan dapat ditetapkan hanya jika dibutuhkan (**TBC**).": ""
+            }},
+            {"source": "bible", "section": "Pengumuman resmi sayembara", "omit": ["> Kepada siapa pun"], "replace": {
+              "Hadiah bersifat politis/material dan administratif, bukan pengabulan keinginan secara magis. Contoh: kekayaan, tanah, pengampunan, gelar, perlindungan atau akses sumber daya yang dapat diberikan takhta.": "Janji takhta mencakup hal-hal dalam kuasa kerajaan, seperti kekayaan, tanah, pengampunan, gelar, perlindungan, atau akses ke sumber daya.",
+              "Tujuan resmi: menghentikan malapetaka, bukan menghancurkan inti meteor yang keberadaannya belum diketahui.": "Tujuan resmi sayembara adalah menghentikan malapetaka.",
+              "Identitas pemenang dapat diverifikasi melalui bukti dan kesaksian; mekanisme administratif rinci bukan prioritas.": "Bukti dan kesaksian dapat membantu memastikan identitas pemenang."
+            }},
+            {"markdown": "Baca kembali [titah takhta](#royal-decree) di kisah pembuka."},
+            {"source": "bible", "section": "4. Kronologi internal (Approved)", "heading": "Urutan malapetaka", "take": ["| Fase |"], "replace": {
+              "Raden hidup dalam bayang-bayang kakaknya dan kakaknya ditetapkan sebagai putra mahkota; Indrayani menjadi buronan setelah ritual terlarang dan bersembunyi di Kalimantan; Rastra bertugas sebagai komandan; Pandung kehilangan orang tuanya dan hidup sebagai pencuri.": "Fenomena spiritual telah dikenal sejak sebelum kabut muncul, meski jarang dan terbatas skalanya.",
+              "NAYAKALARA gagal; Rastra memperoleh The Mark pada tahap akhir dan kembali seorang diri dalam kondisi terguncang.": "Ekspedisi NAYAKALARA gagal. Rastra diketahui kembali seorang diri.",
+              "| The Disgrace | Rastra dipersalahkan, dituduh kehilangan kendali akibat kutukan, dicopot dan disingkirkan; tidak ditahan. |": "| The Disgrace | Rastra kehilangan pangkat dan kedudukannya di NAYAKALARA. |",
+              "Raden ditolak dan menyelinap masuk; Indrayani mengejar kemungkinan kekuatan tanpa mendaftar; Rastra kembali atas kehendak sendiri; Pandung mengetahui kemampuan liontinnya di pos sebelum memutuskan ikut sayembara.": "Empat orang memasuki kabut dengan alasan masing-masing. Mereka dapat menempuh perjalanan yang berbeda tanpa harus bertemu.",
+              "Perjalanan playable character dimulai selama malapetaka belum berakhir.": "Perjalanan ke dalam dungeon dimulai saat malapetaka masih berlangsung."
+            }}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "characters", "numeral": "II", "asset": "02-characters", "title": "The Four Desires",
+      "chapters": [
+        {
+          "id": "raden-mandala", "title": "Raden Mandala", "profile": "raden", "accent": "#B99558",
+          "plate": "Potret bersulam, studi ekspresi, siluet busana istana, aksesori, dan studi senjata.",
+          "parts": [
+            {"source": "narrative", "section": "Raden Mandala", "take": ["Ketika kakaknya", "Tanpa restu keluarga", "Ia hanya perlu"], "label": "Cuplikan narasi · Draf"}
+          ],
+          "profileNotes": [
+            {"source": "raden", "section": "Catatan visual", "heading": "Catatan visual", "take": ["Papan menempatkan"]},
+            {"source": "raden", "section": "Gameplay fantasy", "heading": "Gameplay fantasy", "replace": {"**Proposed.**": "**Concept exploration.**", " Fondasi harga per karakter mengikuti [G08](../03-arsenal/game-identity.md#g01g12).": ""}}
+          ]
+        },
+        {
+          "id": "indrayani", "title": "Indrayani", "profile": "indrayani", "accent": "#8770A2",
+          "plate": "Desain Opsi 3 dengan lapisan kain ritual, studi ekspresi, aksesori, dan studi senjata.",
+          "parts": [
+            {"source": "narrative", "section": "Indrayani", "take": ["Di antara pegunungan", "Kini, nama yang sama", "Kalimantan semula", "Di perbatasan kabut", "Ketika orang-orang", "Kerajaan menginginkan", "Indrayani menginginkan"], "label": "Cuplikan narasi · Draf"}
+          ],
+          "profileNotes": [
+            {"source": "indrayani", "section": "Catatan visual", "heading": "Catatan visual", "take": ["Papan Desain Opsi 3"]},
+            {"source": "indrayani", "section": "Gameplay fantasy", "heading": "Gameplay fantasy", "replace": {"**Proposed.**": "**Concept exploration.**", " Fondasi harga per karakter mengikuti [G08](../03-arsenal/game-identity.md#g01g12).": ""}}
+          ]
+        },
+        {
+          "id": "rastra-sewakotma", "title": "Rastra Sewakotma", "profile": "rastra", "accent": "#9B484D",
+          "profileFacts": {" Status registrasi masih TBC.": ""},
+          "plate": "Perlengkapan lapangan, tanda pengenal, studi ekspresi, dan satu eksplorasi visual The Mark.",
+          "parts": [
+            {"source": "narrative", "section": "Rastra Sewakotma", "take": ["Tidak pernah sekalipun", "Sebagai komandan", "Tak lama kemudian", "Rastra kembali mempersiapkan", "Ia tidak lagi", "Namun, masih ada"], "label": "Cuplikan narasi · Draf"},
+            {"source": "rastra", "section": "Simbol dan kekuatan", "take": ["The Mark membuat"], "replace": {" Posisi, asal persis, dan penerjemahannya ke combat masih TBC.": ""}}
+          ],
+          "profileNotes": [
+            {"source": "rastra", "section": "Catatan visual", "heading": "Catatan visual", "take": ["Papan mempertemukan"], "replace": {"tetap TBC.": "masih terbuka."}},
+            {"source": "rastra", "section": "Gameplay fantasy", "heading": "Gameplay fantasy", "replace": {"**Proposed.**": "**Concept exploration.**", " Fondasi harga per karakter mengikuti [G08](../03-arsenal/game-identity.md#g01g12).": ""}}
+          ]
+        },
+        {
+          "id": "pandung-cora", "title": "Pandung Cora", "profile": "pandung", "accent": "#578A79",
+          "plate": "Busana berlapis, studi ekspresi, liontin keluarga, dan sepasang belati.",
+          "parts": [
+            {"source": "narrative", "section": "Pandung Cora", "take": ["Bertahun-tahun kemudian", "Namun, dari segala", "Kabar tentang sayembara", "Kini ada kemungkinan", "Pandung mendaftarkan"], "label": "Cuplikan narasi · Draf"}
+          ],
+          "profileNotes": [
+            {"source": "pandung", "section": "Catatan visual", "heading": "Catatan visual", "take": ["Papan menonjolkan"], "replace": {"masih TBC.": "masih terbuka."}},
+            {"source": "pandung", "section": "Gameplay fantasy", "heading": "Gameplay fantasy", "replace": {"**Proposed.**": "**Concept exploration.**", " Fondasi harga per karakter mengikuti [G08](../03-arsenal/game-identity.md#g01g12).": ""}}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arsenal", "numeral": "III", "asset": "03-arsenal", "title": "The Arsenal",
+      "chapters": [
+        {
+          "id": "game-identity", "title": "Game Identity",
+          "parts": [
+            {"source": "identity", "section": "Game Identity", "omit": ["<p align="]},
+            {"source": "identity", "section": "Empat pilar", "heading": "Empat pilar gameplay"},
+            {"source": "identity", "section": "Master Your Arsenal", "heading": "Master Your Arsenal", "level": 4},
+            {"source": "identity", "section": "Every Power Has a Price", "heading": "Every Power Has a Price", "level": 4},
+            {"source": "identity", "section": "The Dungeon Knows You", "heading": "The Dungeon Knows You", "level": 4},
+            {"source": "identity", "section": "Decisions Over Repetition", "heading": "Decisions Over Repetition", "level": 4},
+            {"source": "identity", "section": "Mengapa format ini", "heading": "Mengapa format ini", "take": ["Dungeon RPG persisten"], "replace": {"dalam beberapa run, dan memulai produksi solo dari satu karakter serta lingkup combat yang terbatas.": "dalam beberapa run, dan menyesuaikan pilihan saat kondisi berubah."}}
+          ]
+        },
+        {
+          "id": "core-gameplay", "title": "Core Gameplay",
+          "parts": [
+            {"source": "gameplay", "section": "Tiga skala keputusan", "heading": "Tiga skala keputusan", "omit": ["<p align="], "replace": {
+              " Pada jalur sukses, mengalahkan manifestasi personal terakhir membuka akses ke sumber bersama. Interaksi dengan sumber memberi resolusi.": " Perjalanan yang berhasil berlanjut dari ancaman regional menuju resolusi yang terkait dengan karakter pilihan."
+            }},
+            {"figure": "assets/documentation/diagrams/core-loop.svg", "alt": "Giliran, encounter, dan run sebagai tiga skala keputusan yang saling terkait.", "caption": "Alur konseptual dari giliran ke encounter dan run. Bagan ini menggambarkan keputusan pemain dalam tiga skala."},
+            {"source": "gameplay", "section": "Senjata aktif dan pertumbuhan arsenal", "heading": "Senjata aktif dan pertumbuhan arsenal", "replace": {
+              "Waktu, biaya, efek, dan batasnya masih [TBC-G01–G05](../handbook/open-decisions.md#5-gameplay).": "Waktu, biaya, efek, dan batas swap masih terbuka.",
+              "Menjaga senjata awal relevan pada situasi tertentu adalah sasaran balancing, dengan hasil yang baru bisa dinilai setelah combat dicoba.": "Sasaran desainnya adalah menjaga senjata awal tetap relevan pada situasi tertentu."
+            }},
+            {"source": "gameplay", "section": "Hadiah dan perkembangan antar-run", "heading": "Hadiah dan perkembangan antar-run", "replace": {"**Contoh ilustratif:**": "**Concept exploration.**", "tetap TBC.": "masih terbuka."}},
+            {"source": "gameplay", "section": "Harga yang berbeda untuk setiap karakter", "heading": "Harga yang berbeda untuk setiap karakter", "replace": {"**Approved.**": "**Design direction.**", "**Proposed**:": "**Concept exploration**.", "Passive dan resource per karakter masih TBC, dan tidak ada meter corruption universal yang diwajibkan.": "Passive dan resource per karakter masih terbuka."}},
+            {"source": "gameplay", "section": "Replay, ketidakpastian, dan durasi", "heading": "Replay, ketidakpastian, dan durasi", "replace": {
+              " Data yang hilang atau tersimpan, pemulihan, serta kemungkinan retreat masih TBC.": "",
+              " **Proposed untuk pembahasan combat:** damage dan ketersediaan aksi deterministik secara default, disertai enemy intent yang diberi petunjuk. Variasi damage, tampilan intent, dan seed belum ditetapkan.": "",
+              " Save/resume layak dibahas untuk memberi ruang jeda. Aturan penyimpanan dan pacing baru dapat ditetapkan setelah pembahasan dan prototipe. Perkiraan lama 20–35 menit, termasuk contoh sekitar 30 menit, telah digantikan G04.": ""
+            }}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manifestations", "numeral": "IV", "asset": "04-manifestations", "title": "The Manifestations",
+      "chapters": [
+        {
+          "id": "manifestation-rules", "title": "Wujud di balik kabut",
+          "parts": [
+            {"source": "bible", "section": "7.1 Aturan (Approved)", "replace": {"Kabut mampu memanifestasikan": "**Established lore.** Kabut mampu memanifestasikan"}},
+            {"heading": "Dari regional ke personal", "markdown": "Folklor Kalimantan menjadi landasan awal. Pengalaman pribadi mulai terasa di bagian peralihan. Lebih dalam lagi, ingatan dan hasrat tokoh semakin menentukan wujud yang dihadapinya."},
+            {"figure": "assets/documentation/compendium/diagrams/manifestation-progression.svg", "alt": "Tiga pendekatan naratif. Kolektif dan regional, campuran, lalu personal.", "caption": "Skema konseptual perkembangan naratif. Pembagian encounter dan susunan stage masih terbuka."},
+            {"markdown": "Bestiary masih dalam pengembangan. Lihat [Stage Design](#stages) untuk arah perjalanan dan [Beyond the Veil](#beyond) untuk bacaan opsional tentang wujud terakhir tiap tokoh."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeon", "numeral": "V", "asset": "05-dungeon", "title": "Into the Fog",
+      "chapters": [
+        {
+          "id": "fogbound-paths", "title": "Fogbound Paths",
+          "parts": [
+            {"source": "fog", "section": "Fogbound Paths", "replace": {"**Approved · G03.**": "**Design direction.**"}},
+            {"source": "fog", "section": "Membaca rute di tepi kabut", "heading": "Membaca rute di tepi kabut", "replace": {
+              "masih **TBC**.": "masih terbuka.",
+              "Menambah kebutuhan layout, navigasi, serta produksi lingkungan.": "Perhatian pemain terbagi antara memilih encounter dan mencari jalan."
+            }},
+            {"figure": "assets/documentation/compendium/diagrams/fogbound-paths-concept.svg", "alt": "Percabangan rute dengan petunjuk yang lebih jelas di sekitar posisi pemain dan kian samar di kejauhan.", "caption": "Skema konseptual rute bercabang. Jumlah node, susunan rute, dan jangkauan informasi masih terbuka."},
+            {"markdown": "**Concept exploration.** Ketika petunjuk rute terbuka, pemain dapat menimbang apakah perlu memperluas fungsi arsenal atau memulihkan diri sebelum mengambil jalur yang tampak berisiko. Contoh ini menghubungkan [selective rewards](#core-gameplay--hadiah-dan-perkembangan-antar-run) dengan informasi yang terungkap bertahap."}
+          ]
+        },
+        {
+          "id": "stages", "title": "Stage Design",
+          "parts": [
+            {"source": "stages", "section": "Stage Design", "take": ["| Stage |"], "replace": {"Bentuk transisinya masih TBC.": "Bentuk transisinya masih terbuka."}},
+            {"source": "bible", "section": "7.2 Perkembangan tiga stage (arah naratif disetujui)", "take": ["Contoh tema transisi"], "replace": {
+              "Contoh tema transisi (eksplorasi, **TBC**): Raden—hierarki kerajaan dan bayang-bayang; Indrayani—ritual dan obsesi; Rastra—jejak ekspedisi; Pandung—kemiskinan, keluarga, dan penghakiman diri.": "**Concept exploration.** Tema peralihan yang dijajaki mencakup hierarki kerajaan dan bayang-bayang bagi Raden, ritual dan obsesi bagi Indrayani, jejak ekspedisi bagi Rastra, serta kemiskinan, keluarga, dan penghakiman diri bagi Pandung."
+            }}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-and-design", "numeral": "VI", "asset": "06-art-and-design", "title": "Art & Design Works",
+      "chapters": [
+        {
+          "id": "art-direction", "title": "Art Direction",
+          "parts": [
+            {"source": "art", "section": "Art Direction", "replace": {"**Approved · Arah bersama.**": "**Design direction.**"}},
+            {"source": "art", "section": "Sasaran visual"},
+            {"source": "art", "section": "Papan konsep yang tersedia", "heading": "Empat papan konsep", "take": ["| Papan |"], "replace": {
+              "../02-characters/raden-mandala.md#catatan-visual": "#plate-raden-mandala",
+              "../02-characters/indrayani.md#catatan-visual": "#plate-indrayani",
+              "../02-characters/rastra-sewakotma.md#catatan-visual": "#plate-rastra-sewakotma",
+              "../02-characters/pandung-cora.md#catatan-visual": "#plate-pandung-cora"
+            }},
+            {"note": "Concept draft · Rupa, palet, pakaian, dan perlengkapan pada papan masih berupa eksplorasi."}
+          ]
+        },
+        {
+          "id": "visual-identity", "title": "Visual Identity", "newPage": true,
+          "parts": [
+            {"source": "visual", "section": "Identitas proyek", "replace": {
+              "[Ornamen SVG](../../assets/branding/the-price-of-desire.svg) dan [padanan PNG](../../assets/branding/the-price-of-desire.png) merupakan aset identitas yang tersedia. Logo, banner resmi, sampul volume, dan perubahan nama atau branding masih **TBC**.": "Ornamen garis emas dengan wajik yang membuka dan menutup buku ini berasal dari identitas visual proyek."
+            }},
+            {"source": "visual", "section": "Identitas editorial", "omit": ["---", "[Sebelumnya"], "replace": {
+              " [Documentation Guide](../handbook/documentation-guide.md#nusantara-dark-antiquarian) menetapkan palet, tipografi, penggunaan ornamen, dan standar gambar.": "",
+              "Contoh logo yang tercetak di papan konsep termasuk materi **Draft**.": "Contoh logo yang tercetak di papan konsep masih berupa draf."
+            }},
+            {"palette": ["Obsidian", "Earth", "Antique Gold", "Parchment", "Crimson"]}
+          ]
+        }
+      ]
+    }
+  ],
+  "bonus": [
+    {
+      "id": "beyond-raden", "title": "Raden Mandala",
+      "parts": [
+        {"source": "raden", "section": "Riwayat dan motivasi", "replace": {"**Canon internal.** ": ""}},
+        {"source": "raden", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "take": ["cahaya dan mahkota"], "replace": {"cahaya dan mahkota": "Cahaya dan mahkota"}},
+        {"source": "raden", "section": "Manifestasi akhir", "heading": "Manifestasi akhir", "take": ["gambaran kakak"], "replace": {"gambaran kakak": "Kabut membentuk gambaran kakak"}}
+      ]
+    },
+    {
+      "id": "beyond-indrayani", "title": "Indrayani",
+      "parts": [
+        {"source": "indrayani", "section": "Riwayat dan motivasi", "replace": {"**Canon internal.** ": "", "Detail korban dan ritual tetap **TBC**.": "Rincian tentang para korban dan ritual masih terbuka."}},
+        {"source": "indrayani", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "replace": {"ilmu yang kehilangan batas moral; ia mengorbankan orang lain demi kekuatan.": "Pencarian ilmunya telah kehilangan batas moral. Ia mengorbankan orang lain demi kekuatan.", "masih TBC.": "masih terbuka."}},
+        {"source": "indrayani", "section": "Manifestasi akhir", "heading": "Manifestasi akhir", "take": ["representasi kekuatan"], "replace": {"representasi kekuatan absolut yang ia dambakan, bukan entitas yang benar-benar mahakuasa.": "Wujud terakhir merepresentasikan kekuatan absolut yang ia dambakan. Kekuatannya tetap tunduk pada batas fenomena kabut."}}
+      ]
+    },
+    {
+      "id": "beyond-rastra", "title": "Rastra Sewakotma",
+      "parts": [
+        {"source": "rastra", "section": "Riwayat dan motivasi", "replace": {
+          "**Canon internal.** ": "",
+          "Tuduhan itu **bukan fakta objektif yang telah terbukti**. Ia kehilangan pangkat, kedudukan dan kehormatan; ia tidak ditahan. Usulan bahwa tuduhan merupakan stigma/alasan pemberhentian tanpa pembuktian pidana cukup untuk menutup celah logika, tetapi status hukum dan redaksi resmi tuduhan masih **TBC**. Jangan menambahkan penahanan atau pengawasan intensif sebagai canon.": "Tuduhan itu belum terbukti. Rastra kehilangan pangkat, kedudukan, dan kehormatannya. Ia tetap bebas setelah disingkirkan.",
+          "Ironi: Rastra kehilangan": "Rastra kehilangan",
+          " Ia mempunyai kesempatan melawan yang sebelumnya tidak dimiliki, bukan kepastian menang.": ""
+        }},
+        {"source": "rastra", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "take": ["kekuatan yang menyelamatkan"], "replace": {"kekuatan yang menyelamatkan": "Kekuatan yang menyelamatkan"}},
+        {"source": "rastra", "section": "Manifestasi akhir", "heading": "Manifestasi akhir", "take": ["amalgamasi anggota"], "replace": {"amalgamasi anggota pasukan yang gugur/hilang, dibentuk oleh ingatan dan rasa bersalah Rastra.": "Ingatan dan rasa bersalah Rastra membentuk amalgamasi anggota pasukan yang gugur atau hilang. Wujud itu lahir dari persepsinya sendiri."}}
+      ]
+    },
+    {
+      "id": "beyond-pandung", "title": "Pandung Cora",
+      "parts": [
+        {"source": "pandung", "section": "Riwayat dan motivasi", "replace": {
+          "**Canon internal.** ": "",
+          " Mereka meninggal karena kelaparan, kemiskinan berkepanjangan dan kondisi hidup yang buruk, bukan sengaja memilih kematian demi prinsip atau mempertahankan benda berharga.": " Mereka meninggal akibat kelaparan dan kondisi hidup yang memburuk setelah lama hidup dalam kemiskinan.",
+          " Tidak perlu menjadikan keluarga Pandung keturunan praktisi legendaris.": "",
+          " Ia bukan Robin Hood, bukan pencuri artefak terkenal, dan bukan pahlawan tanpa cela.": "",
+          "Pengalaman hidup tanpa perlindungan menjelaskan kemampuan bertahan dan bertarungnya dengan sepasang belati, bukan pelatihan militer atau kekuatan senjata legendaris.": "Dari pengalaman hidup tanpa perlindungan, ia belajar bertahan dan bertarung dengan sepasang belati.",
+          "; permintaan persisnya **TBC**.": ". Permintaan persisnya masih terbuka."
+        }},
+        {"source": "pandung", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "take": ["liontin adalah"], "replace": {"liontin adalah kasih sayang nyata yang diwariskan, sedangkan manifestasi orang tua adalah persepsi Pandung tentang dirinya sendiri.": "Liontin menyimpan kasih sayang yang diwariskan keluarganya. Manifestasi orang tuanya lahir dari cara Pandung melihat dirinya sendiri."}},
+        {"source": "pandung", "section": "Manifestasi akhir", "heading": "Manifestasi akhir", "take": ["kedua orang tua"], "replace": {"kedua orang tua dalam wujud monster yang mempertanyakan kejahatannya; bukan arwah asli yang dipastikan membencinya.": "Kedua orang tua hadir dalam wujud monster yang mempertanyakan perbuatannya. Wujud itu menyuarakan penghakiman diri Pandung."}}
+      ]
+    },
+    {
+      "id": "beyond-antitheses", "title": "Antitesis karakter",
+      "parts": [
+        {"source": "bible", "section": "6. Antitesis karakter"},
+        {"source": "bible", "section": "Raden × Pandung — Privilege and Poverty", "heading": "Privilege and Poverty"},
+        {"source": "bible", "section": "Indrayani × Rastra — Obsession and Sacrifice", "heading": "Obsession and Sacrifice"},
+        {"source": "bible", "section": "Antitesis tambahan", "heading": "Empat cermin lain"},
+        {"source": "bible", "section": "Hubungan dengan masa lalu (dipertahankan verbatim)", "heading": "Hubungan dengan masa lalu"}
+      ]
+    },
+    {
+      "id": "beyond-resolution", "title": "Resolusi perjalanan",
+      "parts": [
+        {"source": "bible", "section": "8.1 Struktur yang disetujui", "replace": {
+          "Interaksi dengan sumber merupakan resolusi naratif; tidak wajib ada boss tambahan atau sistem gameplay baru. Ending dapat sangat singkat dan tidak memerlukan percabangan moral atau cutscene kompleks.": "Interaksi karakter dengan sumber menjadi resolusi perjalanannya.",
+          "TBC; kemenangan tidak otomatis menjadikannya raja.": "Hasilnya masih terbuka. Kemenangan di dungeon tidak otomatis memberinya takhta.",
+          "Disetujui: memperoleh kekuatan dan secara tidak langsung menyelamatkan Kalimantan; tidak ada pemenang resmi sayembara karena tidak mengklaim hadiah.": "Memperoleh kekuatan dan secara tidak langsung menyelamatkan Kalimantan. Karena ia tidak mengklaim hadiah, sayembara berakhir tanpa pemenang resmi.",
+          "TBC; nasib pasukan dan The Mark belum dipastikan.": "Nasib pasukan, The Mark, dan akhir rutenya masih terbuka.",
+          "TBC; bentuk permintaan dan kehidupan setelahnya belum ditetapkan.": "Bentuk permintaan dan kehidupan setelahnya masih terbuka.",
+          "Identitas sumber, cara menonaktifkannya, bukti yang dibawa karakter, dan naskah ending tetap TBC. Ending Indrayani tidak perlu digunakan untuk menetapkan bahwa rute lainnya tidak pernah terjadi; tidak ada satu ending universal yang ditetapkan.": "Identitas sumber anomali tetap menjadi misteri. Cara masing-masing tokoh berinteraksi dengannya masih terbuka. Rute Indrayani berdiri sebagai satu kemungkinan perjalanan di antara keempat tokoh."
+        }}
+      ]
+    }
+  ]
+}

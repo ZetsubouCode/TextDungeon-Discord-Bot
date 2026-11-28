@@ -1,0 +1,4 @@
+WeasyPrint==68.0
+pydyf==0.13.0
+markdown-it-py==4.2.0
+tinyhtml5==2.1.0

@@ -1,0 +1,196 @@
+/* Paged adaptation of the supplied Nusantara Dark Antiquarian reference. */
+:root {
+  --obsidian:#191b1b; --earth:#302c27; --gold:#b8a078; --parchment:#e9ddc4;
+  --crimson:#763f3e; --paper:#f8f3e8; --ink:#27231e; --darkgold:#755b35;
+  --line:#cdbb9e;
+  --serif:"Noto Serif", Georgia, serif;
+  --sans:"Noto Sans", Arial, sans-serif;
+}
+@page {
+  size:A4; margin:20mm 21mm 21mm; background:#f8f3e8;
+  @top-left { content:string(volume); font:8.5pt "Noto Sans",Arial,sans-serif; color:#755b35; letter-spacing:1pt; }
+  @top-right { content:"THE PRICE OF DESIRE"; font:8.5pt "Noto Sans",Arial,sans-serif; color:#755b35; letter-spacing:1pt; }
+  @bottom-left { content:"NUSANTARA DUNGEON  /  COMPENDIUM"; font:8.5pt "Noto Sans",Arial,sans-serif; color:#755b35; letter-spacing:.5pt; }
+  @bottom-right { content:counter(page); font:9pt "Noto Serif",Georgia,serif; color:#755b35; }
+}
+@page cover {
+  margin:0; background:#191b1b;
+  @top-left { content:none } @top-right { content:none }
+  @bottom-left { content:none } @bottom-right { content:none }
+}
+@page plate {
+  size:A4 landscape; margin:9mm 13mm 10mm; background:#191b1b;
+  @top-left { content:none } @top-right { content:none } @bottom-left { content:none }
+  @bottom-right { color:#b8a078; vertical-align:middle }
+}
+* { box-sizing:border-box; }
+html { font:11.3pt/1.47 var(--serif); color:var(--ink); }
+body { margin:0; }
+a { color:var(--darkgold); text-decoration:underline; }
+img { max-width:100%; height:auto; }
+p { margin:0 0 3.2mm; }
+p, li, dd { orphans:3; widows:3; }
+ul, ol { margin:2mm 0 4mm; padding-left:6mm; }
+li { padding-left:1mm; margin:0 0 2mm; }
+li::marker { color:var(--darkgold); }
+h1, h2, h3, h4 {
+  font-weight:bold; line-height:1.17; margin:0 0 3mm;
+  break-after:avoid; bookmark-label:content(text);
+}
+h1 { font-size:29pt; bookmark-level:1; }
+h2 { font-size:24pt; bookmark-level:2; }
+h3 { font-size:16pt; margin-top:5mm; bookmark-level:3; bookmark-state:closed; }
+h4 { font-size:13pt; margin-top:3.6mm; bookmark-level:none; }
+.new-page { break-before:page; }
+.eyebrow {
+  font:8.7pt/1.4 var(--sans); text-transform:uppercase; letter-spacing:1.45pt;
+  color:var(--darkgold); margin:0 0 3mm;
+}
+.opening h1 { string-set:volume "Pembuka"; }
+.contents h1 { string-set:volume "Daftar isi"; }
+.bonus h1 { string-set:volume "Beyond the Veil"; }
+.closing h1 { string-set:volume "Penutup"; }
+.volume-label { string-set:volume content(); }
+.subtitle { color:var(--darkgold); font-size:13pt; font-style:italic; }
+.rule { width:106mm; display:block; margin:4mm auto; }
+.original-rule { width:85mm; display:block; margin:4mm auto 6mm; }
+.edition { font:9pt/1.35 var(--sans); letter-spacing:1.8pt; text-transform:uppercase; color:var(--darkgold); }
+
+.cover {
+  page:cover; width:210mm; height:297mm; position:relative; padding:27mm 20mm 16mm;
+  color:var(--parchment); background:var(--obsidian); text-align:center;
+}
+.cover .frame { position:absolute; top:0; left:0; width:210mm; height:297mm; }
+.cover-inner { position:relative; }
+.cover .eyebrow { color:var(--gold); letter-spacing:3pt; margin-bottom:14mm; }
+.cover h1 { font-size:44pt; line-height:1.02; letter-spacing:1.2pt; text-transform:uppercase; bookmark-level:none; }
+.cover .seal { width:94mm; display:block; margin:7mm auto 8mm; }
+.cover .subtitle { color:var(--gold); font-size:23pt; margin:0 0 4mm; }
+.cover .rule { width:100mm; }
+.cover .edition { color:var(--gold); margin:10mm auto 4mm; }
+.cover a { color:var(--parchment); font:10pt var(--sans); }
+
+.epigraph { text-align:center; margin:15mm auto 12mm; }
+.epigraph p { margin-bottom:2.6mm; }
+.epigraph p:nth-of-type(1) { font-size:15pt; margin-bottom:5mm; }
+.epigraph p:nth-last-of-type(2) { margin-top:5mm; }
+.reader-guide { border-top:.6pt solid var(--line); padding-top:5mm; }
+.reader-guide h2 { font-size:17pt; bookmark-level:none; }
+.status-legend {
+  margin:4mm 0; display:grid; grid-template-columns:44mm auto;
+  gap:2mm 2mm; font:10pt/1.4 var(--sans);
+}
+.status-legend dt { font-weight:bold; color:var(--darkgold); }
+.status-legend dd { margin:0; }
+
+.contents h1 { margin:3mm 0 0; }
+.contents .rule { margin:2mm 0 3mm; width:91mm; }
+.toc-entry {
+  display:flex; align-items:baseline; gap:2mm; color:var(--ink);
+  text-decoration:none; break-inside:avoid; line-height:1.25;
+}
+.toc-entry::after {
+  content:target-counter(attr(href),page); color:var(--darkgold); margin-left:auto;
+  font:9.5pt var(--sans); font-variant-numeric:tabular-nums;
+}
+.toc-volume { font-size:14pt; padding:2.15mm 0 1mm; border-top:.55pt solid var(--line); }
+.toc-volume .numeral { width:10mm; color:var(--darkgold); font:10pt var(--sans); }
+.toc-chapter { font-size:11pt; padding:1.25mm 0 1.25mm 12mm; }
+.toc-bonus { padding:2.15mm 0; border-top:.55pt solid var(--line); }
+
+.volume-band {
+  width:168mm; height:42mm; position:relative; background:var(--obsidian); color:var(--parchment);
+  margin:0 0 6mm; break-inside:avoid; break-after:avoid;
+}
+.volume-band img { position:absolute; top:0; left:0; width:168mm; height:42mm; }
+.band-text { position:relative; width:64%; height:42mm; display:flex; flex-direction:column; justify-content:center; padding:0 7mm; }
+.band-text .eyebrow { color:var(--gold); margin:0 0 2.6mm; }
+.band-text h1 { font-size:25pt; color:var(--parchment); margin:0; bookmark-label:attr(aria-label); bookmark-state:closed; }
+.chapter + .chapter { margin-top:7mm; }
+.chapter-title { margin-top:0; }
+.character .chapter-title { border-top:1.8pt solid var(--character-accent); padding-top:3.6mm; margin-bottom:1.5mm; }
+.character { line-height:1.37; }
+.character p { margin-bottom:2.25mm; }
+.character .subtitle p { margin-bottom:1.6mm; }
+.character blockquote { margin:2.2mm 0; padding-block:2mm; }
+.character blockquote p:last-child { margin:0; }
+.character table { margin:2.4mm 0; }
+.character th, .character td { padding-block:1.7mm; }
+.character .motto { color:var(--darkgold); }
+.character h3 { font-size:15pt; margin:3.2mm 0 1.8mm; }
+.character .nav { margin-top:2.8mm; }
+.profile-notes {
+  display:grid; grid-template-columns:1fr 1fr; gap:5mm; break-inside:avoid;
+  border-top:.55pt solid var(--line); margin-top:3mm; font-size:10.45pt;
+}
+.passage-label { margin:4mm 0 2.2mm; break-after:avoid; }
+blockquote {
+  margin:4mm 0; padding:2.6mm 4mm; border-left:1.5pt solid var(--gold);
+  font-style:italic; background:#e9ddc44d; break-inside:avoid;
+}
+blockquote p:last-child { margin:0; }
+.notes {
+  border-top:.65pt solid var(--line); padding:2.7mm 0 0; margin:3.5mm 0 4mm;
+  font:9.7pt/1.46 var(--sans); color:var(--darkgold); break-inside:avoid;
+}
+.notes p:last-child { margin:0; }
+
+table { width:100%; border-collapse:collapse; margin:3.6mm 0; font-size:10.3pt; line-height:1.39; }
+thead { display:table-header-group; }
+th { text-align:left; font-family:var(--sans); color:var(--darkgold); background:#e9ddc466; }
+th, td { padding:2.1mm 2.35mm; border-bottom:.55pt solid var(--line); vertical-align:top; }
+tr { break-inside:avoid; }
+figure { break-inside:avoid; margin:4mm 0; }
+.schematic img { display:block; width:auto; max-width:100%; max-height:73mm; margin:0 auto; }
+figcaption { font:9.3pt/1.4 var(--sans); color:var(--darkgold); margin-top:2mm; }
+.nav {
+  border-top:.55pt solid var(--line); display:flex; gap:2.5mm; align-items:baseline;
+  margin-top:4mm; padding-top:2.3mm; font:9.3pt/1.35 var(--sans); break-inside:avoid;
+}
+.nav > * { flex:1; }
+.nav > :nth-child(2), .nav .nav-plate { text-align:center; }
+.nav > :last-child { text-align:right; }
+
+.plate { page:plate; break-before:page; break-after:page; color:var(--parchment); }
+.plate header { border-bottom:1pt solid var(--character-accent); padding-bottom:2mm; }
+.plate .eyebrow { color:var(--gold); margin-bottom:1.2mm; }
+.plate h3 { font-size:21pt; margin:0; }
+.plate figure { margin:3mm 0 0; }
+.plate .art { display:block; width:100%; height:150mm; object-fit:contain; margin:0 auto; }
+.plate figcaption { color:var(--parchment); }
+.plate figcaption strong { color:var(--gold); }
+.plate .nav { margin-top:2.5mm; padding-top:1.9mm; border-color:#b8a07870; }
+.plate .nav a { color:var(--parchment); }
+
+.spoiler-gate { padding-top:16mm; }
+.spoiler-gate .rule { margin-bottom:8mm; }
+.spoiler-warning { border-block:1pt solid var(--crimson); padding:4mm 0; margin:7mm 0; }
+.spoiler-warning .eyebrow { color:var(--crimson); }
+.spoiler-warning p:last-child { margin:0; }
+.spoiler-gate ul { columns:2; margin-bottom:7mm; }
+.bonus-chapters { line-height:1.43; }
+.bonus-chapters p { margin-bottom:2.85mm; }
+.bonus-chapters h3 { margin-top:4mm; }
+#manifestations p, #art-and-design p { margin-bottom:2.55mm; }
+#manifestations .eyebrow, #art-and-design .eyebrow { margin-bottom:2.6mm; }
+#manifestations li { margin-bottom:1.2mm; }
+#manifestations .schematic img { height:33mm; }
+#manifestations .nav { margin-top:2.4mm; }
+#art-and-design .chapter + .chapter { margin-top:5mm; }
+#art-and-design th, #art-and-design td { padding-block:1.65mm; }
+.palette { margin:7mm 0 9mm; }
+.palette ul {
+  display:grid; grid-template-columns:repeat(5, 1fr); gap:2mm;
+  list-style:none; padding:0; margin:0;
+}
+.palette li { padding:0; margin:0; font:8.7pt/1.4 var(--sans); color:var(--darkgold); }
+.palette li span { display:block; height:18mm; border:.5pt solid var(--line); margin-bottom:1.3mm; }
+.palette li:nth-child(1) span { background:var(--obsidian); }
+.palette li:nth-child(2) span { background:var(--earth); }
+.palette li:nth-child(3) span { background:var(--gold); }
+.palette li:nth-child(4) span { background:var(--parchment); }
+.palette li:nth-child(5) span { background:var(--crimson); }
+.closing { text-align:center; padding-top:34mm; }
+.closing .seal { width:59mm; display:block; margin:0 auto 8mm; }
+.closing .edition { margin:10mm auto 3mm; }
+.closing-note { margin:0 auto 6mm; max-width:105mm; }
