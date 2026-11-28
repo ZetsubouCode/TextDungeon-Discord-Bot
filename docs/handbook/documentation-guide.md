@@ -88,6 +88,7 @@ Keputusan eksplisit terbaru pemilik adalah otoritas tertinggi. Bab pemilik memua
 | Prosa cerita publik, slogan aktif, judul dan motto V3 | [Public Narrative](../01-world/public-narrative.md) | Profil memuat salinan turunan verbatim. PDF mengambil langsung dari V3. README proyek memberi pengantar ringkas. |
 | Identitas game, pilar, G01–G12 | [Game Identity](../03-arsenal/game-identity.md) | Register memberi indeks, alasan, dan riwayat. |
 | Loop, progresi, hadiah, dan kebijakan replay | [Core Gameplay](../03-arsenal/core-gameplay.md) | Game Identity merangkum landasannya. |
+| Echo System, matriks Influence, Remnants, Discovery, lifecycle dan batas lintas run | [Echo System](../03-arsenal/echo-system.md) | Core Gameplay memberi ringkasan; Register mengindeks persetujuan; canon antitesis tetap di Narrative Bible. |
 | Konsep rute | [Fogbound Paths](../05-dungeon/fogbound-paths.md) | Core Gameplay menautkan pembahasan rute. |
 | Canon tiga stage dan implikasi desain | [Narrative Bible](../01-world/narrative-bible.md#72-perkembangan-tiga-stage-arah-naratif-disetujui) untuk canon · [Stage Design](../05-dungeon/stage-design.md) untuk implikasi | Indeks meringkas perkembangan. |
 | Detail papan konsep serta arah seni bersama | [Profil karakter](../02-characters/README.md) dan [Art Direction](../06-art-and-design/art-direction.md) | README dan indeks memberi tautan pratinjau. |
