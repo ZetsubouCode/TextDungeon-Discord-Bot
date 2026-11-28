@@ -4,7 +4,7 @@
 
 # Core Gameplay
 
-Fondasi ini mengikuti [arah desain yang disetujui](game-identity.md). Contoh dan gagasan untuk combat masih berupa eksplorasi. Aturan giliran, kumpulan hadiah, dan data yang bertahan antar-run masih terbuka.
+Fondasi ini mengikuti [arah desain yang disetujui](game-identity.md). Contoh dan gagasan untuk combat masih berupa eksplorasi. Aturan giliran dan kumpulan hadiah masih terbuka. Fondasi retensi antar-run melalui [Echo System](echo-system.md) sudah disetujui; detail penyimpanan tetap TBC.
 
 ## Tiga skala keputusan
 
@@ -28,7 +28,7 @@ Progresi dalam run bersifat hybrid dengan penekanan horizontal. Pemain menambah 
 
 Selective rewards memberi nilai pada apa yang dilepas ketika pemain memilih sesuatu. **Contoh ilustratif:** pemain mungkin mempertimbangkan senjata yang mengisi peran baru, modifikasi yang memperkuat kombinasi saat ini, atau pemulihan sebelum rute berisiko. Ketiganya menggambarkan beda manfaat dan biaya peluang. Kategori, distribusi, jumlah opsi, dan aturan melewati hadiah tetap TBC.
 
-Antar-run, pengetahuan pemain dapat membuka pendekatan baru dan unlock konten dapat memperluas pilihan. Fondasinya menghindari keunggulan statistik permanen yang mendorong grinding. Syarat pembukaan konten, dukungan pemulihan, dan detail resource masih terbuka.
+Antar-run, pengetahuan pemain dapat membuka pendekatan baru dan unlock konten dapat memperluas pilihan. Fondasinya menghindari keunggulan statistik permanen yang mendorong grinding. [Echo System](echo-system.md) menambahkan Influence sementara dari karakter lain, Remnants yang dapat ditemukan lintas run, dan Discovery persisten. Semua karakter harus dapat menyelesaikan run tanpa Echo. Syarat pembukaan konten, dukungan pemulihan, dan detail resource masih terbuka.
 
 ## Harga yang berbeda untuk setiap karakter
 
@@ -36,11 +36,11 @@ Antar-run, pengetahuan pemain dapat membuka pendekatan baru dan unlock konten da
 
 ## Replay, ketidakpastian, dan durasi
 
-Setiap run merupakan kemungkinan perjalanan independen. Kekalahan mengakhiri upaya itu dan replay tidak memerlukan cerita kebangkitan atau time loop. Data yang hilang atau tersimpan, pemulihan, serta kemungkinan retreat masih TBC.
+Setiap run merupakan kemungkinan perjalanan independen. Kekalahan mengakhiri upaya itu dan replay tidak memerlukan cerita kebangkitan atau time loop. Echo tidak mengubah independensi cerita maupun menetapkan time loop. Aturan retensi Echo, snapshot run dan konsumsi tercatat di [Echo System](echo-system.md); detail pemulihan dan retreat masih TBC.
 
 Randomness terutama memberi variasi pada rute, encounter, hadiah, dan build yang terbentuk. Pemain perlu bisa memahami apa yang membuat suatu tindakan berhasil atau gagal. **Proposed untuk pembahasan combat:** damage dan ketersediaan aksi deterministik secara default, disertai enemy intent yang diberi petunjuk. Variasi damage, tampilan intent, dan seed belum ditetapkan.
 
-Target **40–60 menit untuk run sukses lengkap** memberi ruang bagi perubahan build dan pendekatan dari konflik regional ke konflik personal. Durasi itu juga memperbesar biaya kekalahan di akhir dan risiko repetisi jika encounter terlalu serupa. Save/resume masih berupa usulan agar pemain bisa menjeda perjalanan. Aturan penyimpanan dan pacing masih terbuka.
+Target **40–60 menit untuk run sukses lengkap** memberi ruang bagi perubahan build dan pendekatan dari konflik regional ke konflik personal. Durasi itu juga memperbesar biaya kekalahan di akhir dan risiko repetisi jika encounter terlalu serupa. Save/resume harus mempertahankan snapshot Echo dan tidak mengulang konsumsi atau reward; satu active run per profil menjadi fondasi Echo. Detail penyimpanan, pemulihan dan pacing masih terbuka.
 
 ## Prototipe combat-first
 
@@ -50,4 +50,4 @@ Prototipe pertama direncanakan untuk satu karakter. Pertanyaan validasinya adala
 
 ---
 
-[Sebelumnya · Game Identity](game-identity.md) · [Indeks Volume III](README.md) · [Lanjut ke Fogbound Paths](../05-dungeon/fogbound-paths.md)
+[Sebelumnya · Game Identity](game-identity.md) · [Indeks Volume III](README.md) · [Berikutnya · Echo System](echo-system.md)
