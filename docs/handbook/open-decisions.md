@@ -35,7 +35,7 @@ Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti [profil ka
 | R-03 | Raden | Senjata utama dan bentuk visual ilmu cahaya | Saat character/combat design |
 | R-04 | Raden | Hasil klaim takhta setelah kemenangan | Opsional; saat ending |
 | I-01 | Indrayani | Rupa, pakaian, atribut spiritual yang tidak mengklaim tradisi nyata secara keliru | Sebelum ilustrasi utama |
-| I-02 | Indrayani | Bentuk ritual terlarang dan identitas korban | Hanya jika diperlukan konten; tidak wajib dijelaskan |
+| I-02 | Indrayani | Mekanisme spiritual ritual, identitas dan jumlah korban, durasi, serta metode penyelidikan (praktik berulang dan penemuan melalui laporan orang hilang sudah disetujui) | Hanya jika diperlukan konten; tidak wajib dijelaskan |
 | I-03 | Indrayani | Visual ilmu terlarang/kegelapan, senjata dan batas kekuatan | Saat character/combat design |
 | I-04 | Indrayani | Detail penyerapan sumber dan efek jangka panjang | Saat resolusi; hasil dasarnya telah disetujui |
 | S-01 | Rastra | Lokasi The Mark: wajah atau punggung tangan | Sebelum ilustrasi utama; prioritas tinggi |
