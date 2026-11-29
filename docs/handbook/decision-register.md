@@ -76,6 +76,19 @@ Keputusan berikut berstatus **Approved / Canon** dalam Narrative Bible dan profi
 - **Legacy.** [Dokumentasi Discord](../../legacy/discord-bot/README.md) menyimpan cerita dan mekanik terdahulu. [Narrative Bible](../01-world/narrative-bible.md#10-gameplay-boundary-dan-legacy) mencatat konsep yang sudah diganti.
 - **Exploratory.** Gagasan combat terdahulu, termasuk AP, efek swap, passive, atau angka prototipe, menunggu pembahasan dan persetujuan mekanik. [Open Decisions](open-decisions.md#5-gameplay) mencatat rinciannya.
 
+## Combat Foundation — Round 1
+
+**Approved parsial · Keputusan pemilik proyek, 29 November 2026.** [Core Gameplay · Combat Foundation](../03-arsenal/core-gameplay.md#combat-foundation--round-1) adalah sumber aturan. Namespace COMBAT-A mempertahankan nomor pertanyaan pembahasan dan menghindari benturan dengan ID lama.
+
+| ID | Pilihan | Keputusan dan batas |
+|---|---|---|
+| COMBAT-A2 | A | Player–Enemy Phase; detail urutan dan timing tetap TBC. |
+| COMBAT-A3 | B | Hanya aksi senjata aktif; aturan swap dan aksi non-senjata tetap TBC. |
+| COMBAT-A6 | F | Hybrid Defense dengan pertahanan dasar; metode spesifik dan nilainya tetap TBC. |
+| COMBAT-A9 | E | Encounter tunggal/jamak, targeting individual dan AoE; posisi terbatas bila perlu, tanpa menetapkan grid atau kapasitas. |
+
+COMBAT-A1, A4, A5, A7 dan A8 belum dijawab dan tetap TBC. G01–G12 tidak digantikan. Tidak ada approval untuk angka dan contoh kemampuan sandbox. Tidak ada perubahan lore, Echo System atau otorisasi implementasi Godot.
+
 ## Format entri
 
 Catat **ID, judul, status, tanggal jika diketahui, keputusan, alasan, konsekuensi atau dependensi, sumber otoritatif,** dan **keputusan yang digantikan** jika ada. Pertahankan ID lama saat menandai keputusan yang telah digantikan.
