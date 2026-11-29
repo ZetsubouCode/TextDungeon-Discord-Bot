@@ -68,7 +68,9 @@ Prinsip editorial yang ditegaskan pemilik: hindari penjelasan berlebihan dan hub
 
 **Balanced Exposition & Implication · Approved:** pemilik menegaskan keseimbangan penjelasan langsung, deskripsi konkret, gestur, subteks, simbolisme, dan kepercayaan terhadap pembaca. Pertahankan konteks yang bermakna; hilangkan interpretasi yang mendikte penilaian atau mengulang kesimpulan yang sudah tersampaikan. Pedoman permanen ada di [Documentation Guide](documentation-guide.md#literary-character-biography). N34–N43 merupakan rumusan editorial prinsip tersebut, bukan canon peristiwa baru.
 
-Penerapan Rastra dan Pandung menunggu persetujuan naskah masing-masing. Tidak ada perubahan gameplay atau ending.
+**Rastra · Approved (29 November 2026):** Iteration V dengan jembatan penutup terakhir (panggilan pertolongan palsu dan radio yang tidak menyala). The Mark berasal dari manifestasi luapan emosi dalam kabut, memberi kemampuan menyerang esensi spiritual dan regenerasi, dengan corruption yang mengganggu persepsi. Luka tusuk dan kepungan mendorong pelarian; kesaksian yang terganggu dan tanda menjadi dasar tuduhan yang tidak terbukti. Motif kembali adalah penebusan dan sugesti palsu, bukan sayembara atau balas dendam. Nasib objektif anggota yang hilang serta mekanisme persis tanda tetap TBC. [Sumber prosa](../01-world/public-narrative.md#rastra-sewakotma) · [Profil dan fakta internal](../02-characters/rastra-sewakotma.md).
+
+Penerapan Pandung menunggu persetujuan naskahnya. Tidak ada perubahan mekanik gameplay atau ending.
 
 ## Canon naratif yang diwarisi
 
