@@ -32,7 +32,7 @@ Antar-run, pengetahuan pemain dapat membuka pendekatan baru dan unlock konten da
 
 ## Harga yang berbeda untuk setiap karakter
 
-**Arah desain.** Tiap karakter mendapat trade-off yang berkaitan dengan hasratnya. Gagasan **Proposed** dalam profil menggali disiplin dan keunggulan [Raden](../02-characters/raden-mandala.md#gameplay-fantasy), ilmu terlarang [Indrayani](../02-characters/indrayani.md#gameplay-fantasy), mastery dan corruption [Rastra](../02-characters/rastra-sewakotma.md#gameplay-fantasy), serta survival dan oportunisme [Pandung](../02-characters/pandung-cora.md#gameplay-fantasy). The Mark memiliki konsekuensi dalam canon Rastra. Passive dan resource per karakter masih terbuka, dan tidak ada meter corruption universal yang diwajibkan.
+**Arah desain.** Tiap karakter mendapat trade-off yang berkaitan dengan hasratnya. Gagasan **Proposed** dalam profil menggali disiplin dan keunggulan [Raden](../02-characters/raden-mandala.md#gameplay), ilmu terlarang [Indrayani](../02-characters/indrayani.md#gameplay), mastery dan corruption [Rastra](../02-characters/rastra-sewakotma.md#gameplay), serta survival dan oportunisme [Pandung](../02-characters/pandung-cora.md#gameplay-fantasy). The Mark memungkinkan serangan spiritual dan regenerasi dalam canon Rastra dengan konsekuensi corruption; penerjemahan regenerasi dan konsekuensinya ke mekanik combat belum disetujui. Passive dan resource per karakter masih terbuka, dan tidak ada meter corruption universal yang diwajibkan.
 
 ## Replay, ketidakpastian, dan durasi
 

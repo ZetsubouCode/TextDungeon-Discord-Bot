@@ -47,39 +47,33 @@
       "chapters": [
         {
           "id": "raden-mandala", "title": "Raden Mandala", "profile": "raden", "accent": "#B99558", "plate": "Potret bersulam, studi ekspresi, siluet busana istana, aksesori, dan studi senjata.", "protected": "raden-mandala",
-          "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "raden", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
-          ],
+          "integratedNarrative": true,
+          "parts": [],
+          "inlineSpoiler": {"source": "raden", "section": "Manifestasi akhir", "id": "beyond-raden"},
           "profileEnd": [
-            {"source": "raden", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "raden", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
+            {"source": "raden", "section": "Gameplay", "heading": "Gameplay"},
             {"heading": "Art & Character Design", "markdown": ""},
             {"source": "raden", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
           ]
         },
         {
           "id": "indrayani", "title": "Indrayani", "profile": "indrayani", "accent": "#8770A2", "plate": "Desain Opsi 3 dengan lapisan kain ritual, studi ekspresi, aksesori, dan studi senjata.", "protected": "indrayani",
-          "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "indrayani", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
-          ],
+          "integratedNarrative": true,
+          "parts": [],
+          "inlineSpoiler": {"source": "indrayani", "section": "Manifestasi akhir", "id": "beyond-indrayani"},
           "profileEnd": [
-            {"source": "indrayani", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "indrayani", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
+            {"source": "indrayani", "section": "Gameplay", "heading": "Gameplay"},
             {"heading": "Art & Character Design", "markdown": ""},
             {"source": "indrayani", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
           ]
         },
         {
           "id": "rastra-sewakotma", "title": "Rastra Sewakotma", "profile": "rastra", "accent": "#9B484D", "plate": "Perlengkapan lapangan, tanda pengenal, studi ekspresi, dan satu eksplorasi visual The Mark.", "protected": "rastra-sewakotma",
-          "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "rastra", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
-          ],
+          "integratedNarrative": true,
+          "parts": [],
+          "inlineSpoiler": {"source": "rastra", "section": "Manifestasi akhir", "id": "beyond-rastra"},
           "profileEnd": [
-            {"source": "rastra", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "rastra", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
+            {"source": "rastra", "section": "Gameplay", "heading": "Gameplay"},
             {"heading": "Art & Character Design", "markdown": ""},
             {"source": "rastra", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
           ]
@@ -203,24 +197,6 @@
     }
   ],
   "bonus": [
-    {
-      "id": "beyond-raden", "title": "Raden Mandala",
-      "parts": [
-        {"source": "raden", "section": "Manifestasi akhir"}
-      ]
-    },
-    {
-      "id": "beyond-indrayani", "title": "Indrayani",
-      "parts": [
-        {"source": "indrayani", "section": "Manifestasi akhir"}
-      ]
-    },
-    {
-      "id": "beyond-rastra", "title": "Rastra Sewakotma",
-      "parts": [
-        {"source": "rastra", "section": "Manifestasi akhir"}
-      ]
-    },
     {
       "id": "beyond-pandung", "title": "Pandung Cora",
       "parts": [

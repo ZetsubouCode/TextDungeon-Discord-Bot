@@ -13,7 +13,7 @@ Satu malapetaka mempertemukan empat hasrat dengan harga yang berbeda. Setiap tok
 | [Rastra Sewakotma](rastra-sewakotma.md) | The Cursed Survivor | Redemption | Menuntaskan misi yang masih ia anggap tanggung jawabnya. |
 | [Pandung Cora](pandung-cora.md) | The Reluctant Thief | Freedom | Mencari kesempatan untuk hidup tanpa mencuri. |
 
-Setiap profil memuat cerita lengkap dari [Public Narrative V3](../01-world/public-narrative.md), biografi **Approved / Canon**, interpretasi gameplay **Proposed**, dan papan konsep **Draft** dengan tautan resolusi asli. Naskah V3 masih menunggu persetujuan redaksional. Bagian *Beyond the Veil* pada tiap profil diberi peringatan sebelum mengungkap identitas manifestasi akhir atau hasil perjalanan.
+Profil [Raden Mandala](raden-mandala.md), [Indrayani](indrayani.md), dan [Rastra Sewakotma](rastra-sewakotma.md) telah menggunakan Narrative terpadu yang disetujui, Beyond the Veil opsional di penghujung Narrative, Gameplay, dan papan konsep Draft. Profil lain masih menggunakan cerita [Public Narrative V3](../01-world/public-narrative.md) kandidat dan biografi terpisah hingga redaksinya disetujui. Interpretasi gameplay tetap Proposed. Semua pengungkapan manifestasi akhir dan hasil perjalanan diberi peringatan spoiler.
 
 [Character Foundation](../01-world/narrative-bible.md#5-character-foundation) memperbandingkan hasrat dan harga bagi keempat tokoh. [Antitesis karakter](../01-world/narrative-bible.md#6-antitesis-karakter) membahas enam kontras tematik dan hubungan masing-masing dengan masa lalu.
 

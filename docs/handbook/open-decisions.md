@@ -35,15 +35,15 @@ Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti [profil ka
 | R-03 | Raden | Senjata utama dan bentuk visual ilmu cahaya | Saat character/combat design |
 | R-04 | Raden | Hasil klaim takhta setelah kemenangan | Opsional; saat ending |
 | I-01 | Indrayani | Rupa, pakaian, atribut spiritual yang tidak mengklaim tradisi nyata secara keliru | Sebelum ilustrasi utama |
-| I-02 | Indrayani | Bentuk ritual terlarang dan identitas korban | Hanya jika diperlukan konten; tidak wajib dijelaskan |
+| I-02 | Indrayani | Mekanisme spiritual ritual, identitas dan jumlah korban, durasi, serta metode penyelidikan (praktik berulang dan penemuan melalui laporan orang hilang sudah disetujui) | Hanya jika diperlukan konten; tidak wajib dijelaskan |
 | I-03 | Indrayani | Visual ilmu terlarang/kegelapan, senjata dan batas kekuatan | Saat character/combat design |
 | I-04 | Indrayani | Detail penyerapan sumber dan efek jangka panjang | Saat resolusi; hasil dasarnya telah disetujui |
 | S-01 | Rastra | Lokasi The Mark: wajah atau punggung tangan | Sebelum ilustrasi utama; prioritas tinggi |
 | S-02 | Rastra | Bentuk, warna, motif, kemungkinan menjalar dari tangan ke wajah | Sebelum concept art/efek; penyebaran belum canon |
 | S-03 | Rastra | Seragam/perlengkapan NAYAKALARA dan pakaian setelah diberhentikan | Sebelum ilustrasi utama |
-| S-04 | Rastra | Asal persis The Mark, celah ingatan dan kebenaran tuduhan | Dapat tetap menjadi misteri; tuduhan tidak boleh dinyatakan terbukti |
-| S-05 | Rastra | Apakah ia meragukan ingatan sendiri; status hukum formal tuduhan | Bila diperlukan; tidak ditahan adalah keputusan aktif |
-| S-06 | Rastra | Visual corruption dan pengaruhnya terhadap combat | Saat character/combat design |
+| S-04 | Rastra | Mekanisme persis The Mark (asal manifestasi emosi sudah disetujui), celah ingatan dan kebenaran tuduhan | Dapat tetap menjadi misteri; tuduhan tidak boleh dinyatakan terbukti |
+| S-05 | Rastra | Derajat keraguan atas ingatan sendiri; status hukum formal dan motivasi politik spesifik tuduhan | Bila diperlukan; tidak ditahan adalah keputusan aktif |
+| S-06 | Rastra | Batas/laju regenerasi, visual corruption dan penerjemahan kedua efek ke combat | Saat character/combat design |
 | S-07 | Rastra | Nasib anggota yang hilang, akhir kutukan, status registrasi | Opsional; bila relevan dengan ending |
 | P-01 | Pandung | Bentuk, material, motif dan warna liontin | Sebelum ilustrasi utama; prioritas tinggi |
 | P-02 | Pandung | Rupa, pakaian, visual dual dagger | Sebelum ilustrasi utama |
