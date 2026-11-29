@@ -13,57 +13,54 @@
 
 <!-- END GENERATED V3: indrayani identity -->
 
-| Latar | Sumber spiritual | Hubungan dengan sayembara |
+| Latar | Sumber spiritual | Harga |
 |---|---|---|
-| Pegunungan Jayawijaya | Ilmu spiritual terlarang (Forbidden Spiritual Arts) | Menghindari registrasi dan mengejar kemungkinan kekuatan di balik kabut. |
+| Pegunungan Jayawijaya | Ilmu spiritual terlarang (Forbidden Spiritual Arts) | Kemanusiaan |
 
-## The Story
-
-Sumber prosa: [Public Narrative V3](../01-world/public-narrative.md#indrayani) · Draf kandidat yang menunggu persetujuan redaksional.
+## Narrative
 
 <!-- BEGIN GENERATED V3: indrayani story -->
 
 Di antara pegunungan Jayawijaya, nama Indrayani pernah diucapkan dengan penuh harapan oleh mereka yang tidak lagi dapat ditolong dengan cara biasa.
 
-Kini, nama yang sama tercantum dalam daftar buronan.
+Kemahirannya dalam ilmu spiritual memungkinkan Indrayani menangani berbagai fenomena supernatural yang berada di luar kemampuan praktisi lain. Keberhasilannya dalam menolong masyarakat perlahan mengangkat namanya menjadi praktisi spiritual paling dihormati di kawasan tersebut.
 
-Bagi seorang praktisi spiritual yang telah lama melampaui batas ilmu sesamanya, perbedaan antara ilmu suci dan ilmu terlarang tak lebih dari keberanian untuk mempelajarinya. Orang-orang yang mempercayakan hidup mereka kepadanya kelak menjadi bagian dari sebuah ritual yang tak pernah seharusnya dilakukan.
+Pujian yang diterimanya selama bertahun-tahun perlahan mengubah cara Indrayani memandang dirinya. Penghormatan yang semula lahir dari rasa syukur masyarakat mulai dianggapnya sebagai sesuatu yang sudah sepantasnya ia terima. Ia bahkan mulai memandang dirinya sebagai sosok ilahi, meskipun kekuatan yang dimilikinya masih jauh dari kuasa yang ia yakini pantas dimilikinya.
 
-Ketika pihak berwenang menemukan tempat ritual tersebut, Indrayani telah menghilang. Yang tersisa hanyalah para korban dan jejak praktik spiritual yang tak mampu mereka pahami.
+Ketidakpuasan terhadap keterbatasan tersebut mendorong Indrayani mendalami berbagai praktik spiritual terlarang, termasuk ilmu yang memungkinkannya mengambil energi spiritual dari makhluk lain. Baginya, perbedaan antara ilmu suci dan ilmu terlarang tak lebih dari keberanian untuk mempelajarinya.
 
-Kalimantan semula hanyalah tempat persembunyian. Hingga sesuatu jatuh dari langit dan kabut mulai menampakkan fenomena yang membuat seluruh pencapaiannya terasa begitu kecil.
+Dengan memanfaatkan kepercayaan yang telah diperolehnya selama bertahun-tahun, Indrayani menjadikan orang-orang yang datang untuk meminta pertolongan sebagai tumbal dalam ritual peningkatan kekuatan spiritualnya. Namun, seiring meningkatnya ambisi Indrayani, laporan mengenai orang-orang yang tidak pernah kembali setelah mengunjunginya mulai bermunculan. Jumlah laporan yang terus bertambah akhirnya mendorong pihak berwenang untuk melakukan penyelidikan.
 
-Di perbatasan kabut, Indrayani mengenali gejala spiritual yang tak pernah ia saksikan dalam seluruh pencariannya. Kisah-kisah yang selama ini hanya berbisik di telinga manusia kini memperoleh wujud. Jika sesuatu di dalamnya mampu melakukan hal semacam itu, kemungkinan apa lagi yang tersimpan di sana?
+Penyelidikan tersebut membawa mereka ke sebuah tempat ritual. Jasad para korban telah dibaringkan mengelilingi altar dalam pola yang nyaris simetris. Kepala-kepala yang terpisah dari tubuhnya ditempatkan pada setiap sudut altar, membentuk bagian dari susunan ritual. Di rak-rak kayu, bola mata, ruas-ruas jari, dan potongan organ disimpan dalam wadah kaca yang dikelompokkan menurut jenisnya, berdampingan dengan perlengkapan ritual dan catatan penelitian. Tidak jauh dari altar, sesosok jasad terbaring dengan rongga perut terbuka, di samping beberapa wadah kaca yang masih kosong.
 
-Ketika orang-orang berusaha menjauh dari kabut, Indrayani justru mendekatinya. Ia tak pernah menyerahkan namanya kepada petugas sayembara.
+Indrayani sendiri telah melarikan diri ke pedalaman Kalimantan. Luasnya wilayah dan perbedaan yurisdiksi memungkinkannya hidup jauh dari pengejaran pihak berwenang.
 
-Kerajaan menginginkan akhir dari fenomena itu.
+Kemunculan kabut di Kalimantan mempertemukan Indrayani dengan fenomena spiritual yang belum pernah dijumpainya. Makhluk-makhluk yang selama ini hanya hidup dalam cerita rakyat kini memperoleh wujud di hadapannya. Matanya terbelalak, mengamati setiap manifestasi tanpa mampu mengalihkan pandangannya. Perlahan, kedua sudut bibirnya terangkat, hingga senyum lebar menghiasi wajahnya.
 
-Indrayani menginginkan awal dari sesuatu yang jauh lebih besar.
+Dengan senyum yang belum juga sirna dari wajahnya, Indrayani merentangkan kedua tangannya dan melangkah menyongsong kabut, seolah sedang menyambut sebuah anugerah.
 
 *Knowledge without restraint. Ambition without end.*
 
 <!-- END GENERATED V3: indrayani story -->
 
-## Character Deep Dive
+### Beyond the Veil
 
-### Riwayat dan motivasi
+<details>
+<summary>Peringatan spoiler — buka untuk membaca manifestasi akhir dan resolusi Indrayani.</summary>
 
-Berasal dari kawasan pegunungan Jayawijaya, Indrayani pernah dihormati sebagai praktisi spiritual. Keserakahannya mendorong eksperimen dan ritual terlarang, termasuk mengambil energi spiritual dari makhluk lain. Ia melibatkan orang-orang yang mempercayainya, mengetahui risiko kematian, tetap meneruskan ritual, dan menjadi buronan setelah tragedi. Detail korban dan ritual tetap **TBC**.
+#### Manifestasi akhir
 
-Ia melarikan diri ke Kalimantan sebelum objek langit jatuh, karena jauh dari tempat asalnya, pedalamannya luas, dan yurisdiksinya berbeda. Kemunculan kabut bukan sesuatu yang direncanakannya. Ia mampu mengenali gejala spiritual yang melampaui pengalamannya, tetapi tidak mengetahui identitas sumber maupun kepastian dapat menguasainya. Ia mengejar kemungkinan itu karena tidak sanggup melewatkan kesempatan memperoleh kekuatan. Ia menghindari registrasi dan tidak membutuhkan hadiah atau pengampunan kerajaan.
+Manifestasi terakhir Indrayani mengambil wujud dari kuasa absolut sebagaimana ia membayangkan derajat ketuhanan yang selama ini didambakannya.
 
-Indrayani tidak harus memiliki trauma personal untuk menghasilkan manifestasi. Obsesinya dan hasrat akan kekuatan absolut sudah cukup. Keinginan ini tidak memiliki batas kepuasan yang jelas.
+Setelah mengalahkan manifestasi tersebut, Indrayani memperoleh akses menuju sumber anomali dan menyerap kekuatan yang terkandung di dalamnya. Tindakannya secara tidak langsung mengakhiri malapetaka Kalimantan.
 
-### Simbol dan kekuatan
+Tak seorang pun datang untuk menagih janji takhta.
 
-Pencarian ilmu Indrayani kehilangan batas moral ketika ia mengorbankan orang lain demi kekuatan.
+*Sayembara itu telah berakhir. Pencarian Indrayani belum.*
 
-Indrayani ingin melampaui masa lalunya. Harga yang dipertaruhkan dalam pencariannya adalah kemanusiaannya.
+</details>
 
-Indrayani memiliki pengetahuan untuk mengambil energi spiritual dari makhluk lain. Metode ritual, batas ilmu, rupa efek, dan bentuk senjatanya masih TBC.
-
-## Gameplay Fantasy
+## Gameplay
 
 **Proposed.** Pilihan mengambil risiko untuk meraih lebih banyak kekuatan dapat mencerminkan ambisinya yang terus bertambah. Jenis risiko, resource, dan konsekuensinya masih terbuka. Gagasan ini mengikuti [arah harga per karakter](../03-arsenal/core-gameplay.md#harga-yang-berbeda-untuk-setiap-karakter).
 
@@ -77,23 +74,19 @@ Indrayani memiliki pengetahuan untuk mengambil energi spiritual dari makhluk lai
 
 Papan Desain Opsi 3 menggunakan lapisan kain dan rangkaian aksesori untuk memberi bobot pada siluet praktisi. Perubahan ekspresi memperlihatkan rentang dari pengamatan tenang hingga intensitas ritual. Usia, atribut, senjata, dan atribusi budaya yang tertulis pada papan tetap eksplorasi.
 
-## Beyond the Veil
+## Referensi canon internal
 
-> **Peringatan spoiler:** Bagian ini mengungkap identitas manifestasi akhir atau hasil perjalanan.
+**Approved · 29 November 2026.** Indrayani dahulu menolong masyarakat dan menjadi praktisi spiritual paling dihormati di kawasan Jayawijaya, tanpa tandingan di kawasan tersebut; tidak menetapkan peringkat kekuatan di seluruh Nusantara. Pujian membentuk rasa superioritas dan keyakinan akan derajat ilahi, sementara kemampuan aktualnya belum memenuhi ambisinya. Ia secara sadar memanfaatkan kepercayaan masyarakat dalam ritual terlarang berulang untuk memperoleh kekuatan, mengorbankan nyawa tanpa pertimbangan moral. Meningkatnya laporan orang hilang setelah mengunjunginya memicu penyelidikan dan penemuan tempat ritual. Jumlah korban, durasi, dan metode penyelidikan tidak ditetapkan. Deskripsi tempat ritual disetujui; mekanisme spiritual ritual dan identitas korban masih terbuka.
 
-### Manifestasi akhir
+Ia menjadi buronan dan bersembunyi di Kalimantan sebelum objek langit jatuh, karena luasnya pedalaman, jarak dan perbedaan yurisdiksi. Kabut bukan rencananya. Ia mengejar kemungkinan kekuatan, tidak mengetahui identitas sumber atau menjamin dapat menguasainya; tidak mendaftar dan tidak mengejar hadiah maupun pengampunan. Hasratnya tidak memiliki batas kepuasan yang jelas dan tidak membutuhkan trauma personal sebagai dasar manifestasi.
 
-Wujud terakhir merepresentasikan kekuatan absolut yang didambakan Indrayani. Daya wujud itu tetap tunduk pada batas fenomena kabut.
-
-**Resolusi disetujui.** Setelah memperoleh akses ke sumber, Indrayani menyerap kekuatan yang dikejarnya; malapetaka berakhir sebagai konsekuensi tidak langsung. Ia tidak mengklaim hadiah; tidak ada pemenang resmi dalam rutenya. Cara penyerapan dan dampak jangka panjangnya masih terbuka.
-
-Aturan bersama dan hasil perjalanan dibahas pada [resolusi naratif](../01-world/narrative-bible.md#81-struktur-yang-disetujui).
+**Spoiler internal:** manifestasi kuasa absolut merepresentasikan derajat ketuhanan dalam persepsinya, bukan Tuhan yang sesungguhnya; kapasitasnya dibatasi fenomena kabut. Indrayani menyerap kekuatan sumber dan secara tidak langsung mengakhiri malapetaka; tidak ada pemenang resmi dalam rutenya. Tidak menetapkan bahwa ia benar-benar menjadi Tuhan. Cara penyerapan dan dampak jangka panjang masih terbuka. Lihat [resolusi naratif](../01-world/narrative-bible.md#81-struktur-yang-disetujui).
 
 ## Keputusan terbuka
 
 Pilihan varian gender dan penggunaannya dalam game masih [TBC-G15](../handbook/open-decisions.md#5-gameplay).
 
-**TBC:** praktik ritual konkret, bentuk ilmu terlarang/kegelapan, senjata, tampilan manifestasi, cara sumber diserap dan konsekuensinya.
+**TBC:** mekanisme spiritual ritual dan identitas korban, bentuk ilmu terlarang/kegelapan, senjata, tampilan manifestasi, cara sumber diserap dan konsekuensinya.
 
 Lacak [I-01–I-04 dan C-01–C-02](../handbook/open-decisions.md#2-karakter-dan-aset-visual) serta [TBC-G07](../handbook/open-decisions.md#5-gameplay).
 
