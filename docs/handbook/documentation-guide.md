@@ -55,8 +55,8 @@ Letakkan peringatan spoiler sebelum pengungkapan atau tautan yang mengarah langs
 
 [D10–D15](decision-register.md#d10d15) melindungi prosa, kelengkapan bab, klasifikasi spoiler, dan kesinambungan canon.
 
-- Keenam bagian Public Narrative V3 mempertahankan kata, tanda baca, kutipan, penekanan, dan urutan paragraf. Perubahan apa pun pada prosa yang dilindungi memerlukan persetujuan eksplisit. V3 tetap draf kandidat. Catat dugaan konflik untuk peninjauan sebelum menyunting naskah atau canon.
-- Profil mempertahankan salinan turunan identitas dan cerita V3 di antara penanda `GENERATED V3`. Sunting prosa di sumber V3 setelah persetujuan, lalu jalankan sinkronisasi. Ubah bagian biografi dan analisis di profil pemilik topik.
+- Keenam bagian Public Narrative V3 mempertahankan kata, tanda baca, kutipan, penekanan, dan urutan paragraf. Perubahan apa pun pada prosa yang dilindungi memerlukan persetujuan eksplisit. Narasi Raden telah disetujui; bagian V3 lainnya tetap draf kandidat. Catat dugaan konflik untuk peninjauan sebelum menyunting naskah atau canon.
+- Profil mempertahankan salinan turunan identitas dan cerita V3 di antara penanda `GENERATED V3`. Sunting prosa di sumber V3 setelah persetujuan, lalu jalankan sinkronisasi. Pertahankan fakta canon internal di profil pemilik topik, terpisah dari prosa publik; jangan menerbitkan ulang sebagai Deep Dive apabila sudah dilebur.
 - Manifest PDF memilih bagian pembaca secara eksplisit. Bagian terpilih diterbitkan utuh dan paragraf baru ikut terbit. Pisahkan catatan administratif, teknis, historis, dan pengungkapan dari bagian tersebut pada batas heading yang jelas. Pertahankan semua pembatas fakta, usulan, dan perkara yang masih terbuka.
 - Pagination mengikuti naskah. Periksa awal dan lanjutan profil, tabel, kutipan pendek, papan konsep, halaman peringatan, serta tautan internal. Bandingkan bagian naratif di HTML dan PDF dengan sumber, termasuk penekanan, slogan dan motto. Periksa juga kecocokan salinan turunan sebelum publikasi.
 
@@ -68,6 +68,13 @@ python tools/compendium/build.py --sync-mirrors
 ```
 
 `--check-mirrors` hanya membaca. `--sync-mirrors` hanya memperbarui isi daerah bertanda. Build PDF memeriksa drift dan berhenti jika salinan berbeda.
+
+### Literary Character Biography
+
+- Narrative merupakan biografi sastra yang informatif, mengalir, elegan, dan sedikit puitis; bukan cerpen, bukan daftar sifat. Gunakan narrative summary, direct/indirect characterization, hubungan sebab-akibat yang berdasar, serta simbolisme selektif.
+- Fokus pada karakter: jangan mengulang peristiwa dunia yang sudah dijelaskan di Volume I. Percayai pembaca; hindari redundansi semantik, penjelasan kesimpulan yang sudah tersirat, dan pengulangan motivasi. Jangan membuat implikasi canon baru demi transisi atau kalimat dramatis. Simpan fakta implisit di referensi internal.
+- Letakkan Beyond the Veil sebagai bacaan opsional di ujung Narrative, sebelum Gameplay. Markdown menggunakan details; PDF menggunakan tautan buka/lewati ke halaman spoiler terpisah dan kembali ke Gameplay, bukan kontrol collapse yang bergantung PDF reader. Pertahankan desain PDF yang ada. Raden adalah profil pertama; karakter lain tetap pada redaksi dan format sebelumnya hingga disetujui.
+- Gameplay membahas pengalaman bermain dan membedakan arah yang telah disetujui dari gagasan Proposed atau TBC. Art & Character Design tetap tersedia.
 
 ## Struktur dan penamaan
 
