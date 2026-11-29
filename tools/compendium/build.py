@@ -146,6 +146,12 @@ class Publication:
                 source = self.sources[profile]
                 self.references[source.path, ""] = chapter_id
                 self.references[source.path, "the-story"] = f"{chapter_id}--story"
+                if chapter.get("integratedNarrative"):
+                    self.references[source.path, "narrative"] = f"{chapter_id}--story"
+                    self.references[source.path, "gameplay-fantasy"] = f"{chapter_id}--gameplay"
+                if spoiler := chapter.get("inlineSpoiler"):
+                    self.references[source.path, slug(spoiler["section"])] = spoiler["id"]
+                    self.references[source.path, "beyond-the-veil"] = spoiler["id"]
             for part in chapter["parts"] + chapter.get("profileEnd", []):
                 if "source" not in part:
                     continue
@@ -302,11 +308,35 @@ class Publication:
             if key in MOTTOS:
                 identity_html = self.fragment("\n\n".join(blocks[:2]), SOURCE)
                 identity = f'<div class="v3-identity" data-v3-role="identity">{identity_html}</div>'
+                integrated = chapter.get("integratedNarrative", False)
+                label = "Narrative · Approved" if integrated else "Public Narrative V3 · Draf kandidat"
+                heading = "Narrative" if integrated else "The Story"
                 body = (
-                    f'<h3 id="{key}--story">The Story</h3>'
-                    '<p class="eyebrow passage-label">Public Narrative V3 · Draf kandidat</p>'
+                    f'<h3 id="{key}--story">{heading}</h3>'
+                    f'<p class="eyebrow passage-label">{label}</p>'
                     + self.protected_story(key, blocks[2:]) + body
                 )
+                if spoiler := chapter.get("inlineSpoiler"):
+                    source = self.sources[spoiler["source"]]
+                    markdown = source.select(spoiler["section"])
+                    # The GitHub profile has a collapsible details wrapper. Publish
+                    # its complete prose, not the wrapper, on a separately gated page.
+                    suffix = "\n\n</details>"
+                    if not markdown.endswith(suffix):
+                        raise ValueError(f"Missing spoiler details boundary in {source.path}")
+                    spoiler_html = self.fragment(markdown[:-len(suffix)], source.path, spoiler_context=True)
+                    gameplay_id = f"{key}--gameplay"
+                    body += (
+                        '<aside class="spoiler-warning">'
+                        '<h3>Beyond the Veil</h3>'
+                        '<p>Bagian opsional ini mengandung spoiler manifestasi akhir.</p>'
+                        f'<p>{link(spoiler["id"], "Buka spoiler ›")} · {link(gameplay_id, "Lewati ke Gameplay ›")}</p>'
+                        '</aside>'
+                        f'<div class="new-page" id="{spoiler["id"]}">'
+                        '<p class="eyebrow">Peringatan spoiler · Beyond the Veil</p>'
+                        f'<p>{link(gameplay_id, "Lewati ke Gameplay ›")}</p>'
+                        f'{spoiler_html}</div>'
+                    )
             else:
                 body += self.protected_story(key, blocks)
         nav = navigation(
@@ -316,7 +346,8 @@ class Publication:
         )
         if ending := chapter.get("profileEnd"):
             notes = "".join(self.part(chapter, part) for part in ending)
-            body += f'<div class="profile-end">{notes}{nav}</div>'
+            end_classes = "profile-end new-page" if chapter.get("inlineSpoiler") else "profile-end"
+            body += f'<div class="{end_classes}">{notes}{nav}</div>'
             nav = ""
         return (
             f'<section class="{classes}" id="{chapter_id}"{accent}{scope_attr}>'
