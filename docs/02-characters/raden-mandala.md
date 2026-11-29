@@ -13,57 +13,64 @@
 
 <!-- END GENERATED V3: raden-mandala identity -->
 
-| Latar | Sumber spiritual | Hubungan dengan sayembara |
+| Latar | Sumber spiritual | Harga |
 |---|---|---|
-| Mandala Raya | Ilmu cahaya kerajaan (Royal Spiritual Arts) | Masuk diam-diam tanpa registrasi untuk membuktikan kelayakannya. |
+| Mandala Raya | Ilmu cahaya kerajaan (Royal Spiritual Arts) | Kehormatan dan nyawa |
 
-## The Story
-
-Sumber prosa: [Public Narrative V3](../01-world/public-narrative.md#raden-mandala) · Draf kandidat yang menunggu persetujuan redaksional.
+## Narrative
 
 <!-- BEGIN GENERATED V3: raden-mandala story -->
 
 Di istana Mandala Raya, terdapat dua pangeran, tetapi hanya satu nama yang selalu disambut dengan kebanggaan.
 
-Raden Mandala mengenal nama itu lebih baik daripada namanya sendiri.
+Sebagai salah satu pewaris garis keturunan kerajaan, Raden Mandala memperoleh pendidikan dan pelatihan yang tidak dapat diakses oleh sebagian besar rakyatnya, termasuk ilmu cahaya yang diwariskan dalam keluarga kerajaan. Meskipun memiliki kemampuan spiritual yang baik, Raden tumbuh sebagai sosok yang kurang diperhitungkan di lingkungan istana. Setiap pencapaiannya senantiasa dibandingkan dengan pencapaian sang kakak, yang sejak lama dianggap sebagai sosok paling menjanjikan bagi masa depan Mandala Raya.
 
-Dari ruang pendidikan hingga arena latihan, setiap pencapaiannya selalu diukur dengan pencapaian sang kakak. Bahkan kemahirannya dalam ilmu cahaya, warisan spiritual keluarga kerajaan, tak pernah cukup untuk membebaskannya dari perbandingan tersebut.
+Seiring bertambahnya usia, perbandingan tersebut berkembang menjadi ketidakpercayaan terhadap kemampuan Raden. Lingkungan istana telah menaruh hampir seluruh harapan mereka kepada sang kakak, sementara Raden dipandang sebagai seorang pangeran yang tidak memiliki banyak hal untuk ditawarkan selain kedudukannya. Bahkan ketika berhasil mencapai sesuatu dengan kemampuannya sendiri, ia jarang memperoleh penghargaan yang sepadan dengan usahanya.
 
-Ketika kakaknya ditetapkan sebagai putra mahkota, Raden berdiri di antara para bangsawan, bertepuk tangan dengan senyum yang telah ia sempurnakan selama bertahun-tahun. Mahkota itu belum dikenakan, tetapi istana telah memperlakukannya seolah-olah takhta tidak lagi dapat diperebutkan.
+Di antara orang-orang yang telah kehilangan harapan terhadapnya, sang kakak justru menjadi satu-satunya sosok yang masih menunjukkan kepedulian. Namun, inferioritas yang telah lama tumbuh dalam diri Raden membuatnya sulit menerima ketulusan tersebut. Perhatian dianggap sebagai belas kasihan, nasihat dianggap sebagai sikap merendahkan, dan perlindungan dianggap sebagai penegasan bahwa dirinya tidak mampu menjaga diri sendiri.
 
-Sayembara Kalimantan menawarkan kesempatan yang tak pernah diberikan oleh istana. Namun, permohonan Raden untuk terlibat ditolak. Nyawa seorang pangeran bukan sesuatu yang bersedia dipertaruhkan oleh kerajaan. Kakaknya pun memintanya untuk tetap tinggal.
+Alih-alih membenci mereka yang telah meremehkannya, Raden semakin membenci sosok yang menjadi tolok ukur bagi segala kekurangannya.
 
-Sekali lagi, Raden diminta menerima keputusan yang dibuat orang lain atas namanya.
+Kedudukan sebagai raja memiliki arti yang lebih personal bagi Raden daripada sekadar kehormatan dan tanggung jawab seorang penerus takhta. Baginya, mahkota merupakan bentuk pengakuan tertinggi yang dapat diberikan kerajaan kepada dirinya. Keinginannya untuk menjadi raja pun perlahan berkembang menjadi ambisi untuk membuktikan bahwa sang kakak tidak lebih layak darinya.
 
-Kali ini, ia tidak membantah.
+Sistem suksesi Mandala Raya tidak semata-mata didasarkan pada urutan kelahiran, melainkan pada kelayakan para calon dari garis keturunan yang berhak. Meskipun Raden memiliki klaim yang sah atas takhta, keunggulan sang kakak dalam berbagai bidang membuat penetapannya sebagai putra mahkota menjadi keputusan yang hampir tidak dipertentangkan.
 
-Tanpa restu keluarga maupun izin kerajaan, Raden meninggalkan istana. Ia tidak mendaftarkan diri sebagai peserta sayembara; tak ada hadiah yang ingin ia tagih dari takhta.
+Bagi Raden, keputusan tersebut merupakan puncak dari ketidakadilan yang selama ini ia rasakan. Namun, selama penobatan belum dilaksanakan, penetapan seorang putra mahkota masih dapat ditinjau kembali dalam keadaan luar biasa.
 
-Ia hanya perlu kembali membawa sebuah kemenangan yang bahkan kakaknya belum mampu persembahkan.
+Ketika mengetahui adanya sayembara untuk mengakhiri malapetaka Kalimantan, Raden melihat kesempatan untuk memperoleh sebuah pencapaian yang mampu mengubah penilaian istana terhadapnya. Ia meyakini bahwa keberhasilan dalam sayembara tersebut akan cukup untuk membuktikan bahwa dirinya lebih pantas mengenakan mahkota daripada sang kakak.
+
+Permohonannya untuk terlibat segera ditolak. Selain risiko yang ditimbulkan terhadap keselamatan seorang anggota keluarga kerajaan, istana tidak memiliki keyakinan bahwa Raden mampu menghadapi ancaman tersebut. Sang kakak, yang mengkhawatirkan keselamatannya, turut memintanya untuk mengurungkan niat.
+
+Penolakan tersebut justru memperbesar amarah dan tekad Raden untuk membuktikan dirinya. Dengan memanfaatkan akses serta pengetahuannya sebagai seorang bangsawan, ia memasuki kawasan Kalimantan secara diam-diam.
+
+Dengan mempertaruhkan nyawa dan kehormatannya, Raden membawa ilmu cahaya yang diwariskan keluarganya untuk mengejar ambisi yang lahir dari kebenciannya terhadap bayang-bayang keluarga itu sendiri.
 
 *Heir to the light. Prisoner of the shadow.*
 
 <!-- END GENERATED V3: raden-mandala story -->
 
-## Character Deep Dive
+### Beyond the Veil
 
-### Riwayat dan motivasi
+<details>
+<summary>Peringatan spoiler — buka untuk membaca manifestasi akhir Raden.</summary>
 
-Raden adalah pangeran Mandala Raya dengan klaim yang sah atas takhta. Kakaknya lebih berprestasi dan telah dipilih sebagai putra mahkota, tetapi belum dinobatkan. Sistem suksesi menilai kelayakan calon dari garis keturunan yang berhak. Sebelum penobatan, keputusan itu dapat ditinjau dalam keadaan luar biasa. Kemenangan di dungeon tidak otomatis memberinya mahkota, tetapi Raden percaya keberhasilan itu akan memaksa istana menilai dirinya kembali.
+#### Manifestasi akhir
 
-Raden memperoleh pendidikan, pelatihan, dan ilmu cahaya dari keluarga kerajaan. Perbandingan terus-menerus menumbuhkan inferioritas, iri hati, dan kebencian terhadap kakaknya. Sang kakak bukan antagonis yang secara sengaja merendahkan Raden; perhatian atau perlindungan dapat ditafsirkan Raden sebagai penghinaan. Raden tidak selalu benar dalam membaca orang lain.
+Kebencian Raden terhadap sang kakak telah membentuk persepsinya sedemikian rupa sehingga ia tidak lagi melihat kakaknya sebagai seorang manusia biasa, melainkan sebagai sosok sempurna yang mustahil dilampaui.
 
-Permohonan terlibat dalam ekspedisi ditolak dengan alasan risiko keselamatan, tanggung jawab dinasti, dan ketidakpastian kemampuan menghadapi ancaman ini. Ketidakpercayaan terhadapnya tetap menjadi konteks emosional. Ia masuk diam-diam karena rencana terbuka akan dicegah. Ia menginginkan pengakuan atas prestasi, bukan hadiah sayembara; akses dan pengetahuan sebagai bangsawan membantu mencapai kawasan yang pengawasannya tidak sempurna.
+Persepsi tersebut menjadi dasar manifestasi personal yang menantinya di kedalaman dungeon.
 
-### Simbol dan kekuatan
+Manifestasi sang kakak bukanlah representasi dari kepribadian atau kemampuan kakaknya yang sesungguhnya. Entitas tersebut merupakan perwujudan dari inferioritas, iri hati, dan obsesi Raden terhadap standar kesempurnaan yang selama ini menghantuinya.
 
-Cahaya dan mahkota berlawanan dengan kebencian serta bayang-bayang sang kakak.
+Ironisnya, sosok yang mengambil wujud sebagai penghalang terakhir dalam perjalanannya berasal dari ingatan mengenai satu-satunya orang yang masih memedulikannya.
 
-Raden mempertaruhkan kehormatan dan nyawanya untuk mengalahkan masa lalu yang terus membayanginya.
+Bagi Raden, mengalahkan manifestasi tersebut berarti memperoleh kesempatan untuk menaklukkan bayang-bayang yang telah mendominasi kehidupannya. Namun, kemenangan atas manifestasi itu tidak dengan sendirinya membuktikan bahwa dirinya lebih layak menjadi raja, sebagaimana kemenangan atas malapetaka tidak serta-merta memberinya hak atas mahkota.
 
-Ilmu cahaya berasal dari pendidikan dan pelatihan keluarga kerajaan. Posisi Raden sebagai bangsawan menjelaskan aksesnya ke pelatihan itu. Bentuk teknik dan senjata utamanya masih TBC.
+*Apakah Raden ingin mengalahkan kakaknya, atau ketidakmampuannya untuk menerima dirinya sendiri?*
 
-## Gameplay Fantasy
+</details>
+
+## Gameplay
 
 **Proposed.** Disiplin dan dorongan untuk membuktikan keunggulan dapat diterjemahkan ke pilihan yang menukar keluwesan dengan komitmen. Bentuk harga dalam giliran, passive, dan teknik cahaya belum diputuskan. Gagasan ini mengikuti [arah harga per karakter](../03-arsenal/core-gameplay.md#harga-yang-berbeda-untuk-setiap-karakter).
 
@@ -77,15 +84,11 @@ Ilmu cahaya berasal dari pendidikan dan pelatihan keluarga kerajaan. Posisi Rade
 
 Papan menempatkan bordir dan insignia di atas siluet busana istana modern. Potret tanpa mahkota menyandingkan privilese yang telah ia terima dengan kedudukan yang masih ia kejar. Rupa, palet, aksesori, dan desain senjata pada panel detail tetap usulan visual.
 
-## Beyond the Veil
+## Referensi canon internal
 
-> **Peringatan spoiler:** Bagian ini mengungkap identitas manifestasi akhir atau hasil perjalanan.
+**Approved · 29 November 2026.** Istana meremehkan Raden dan tidak menaruh kepercayaan kepadanya; kakaknya merupakan satu-satunya sosok yang masih memedulikannya secara tulus. Raden berbakat dalam ilmu cahaya tetapi naif dan picik dalam menyikapi perbandingan; ia meyakini satu kemenangan besar cukup membuktikan kelayakan, bukan jaminan objektif atas mahkota. Penolakan memperbesar amarah dan tekadnya untuk menyelinap. Ia tidak terdaftar sebagai peserta dan tidak mengejar hadiah; akses bangsawan dan perimeter yang tidak diawasi sempurna menjelaskan keberhasilannya. Fakta tersebut tetap canon meskipun tidak semuanya disebut eksplisit dalam narasi publik.
 
-### Manifestasi akhir
-
-Kabut menghadirkan gambaran sang kakak yang sempurna dan mustahil dilampaui menurut persepsi Raden. Wujud itu mencerminkan cara Raden melihat kakaknya.
-
-Aturan bersama dan hasil perjalanan dibahas pada [resolusi naratif](../01-world/narrative-bible.md#81-struktur-yang-disetujui).
+Aturan bersama dan hasil perjalanan dibahas pada [resolusi naratif (spoiler)](../01-world/narrative-bible.md#81-struktur-yang-disetujui). Hasil akhir Raden belum ditetapkan.
 
 ## Keputusan terbuka
 
