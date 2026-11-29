@@ -13,35 +13,53 @@
 
 <!-- END GENERATED V3: rastra-sewakotma identity -->
 
-| Latar | Sumber spiritual | Hubungan dengan sayembara |
+| Latar | Sumber spiritual | Harga |
 |---|---|---|
-| NAYAKALARA (afiliasi terdahulu) | The Mark | Kembali atas kehendak sendiri untuk menyelesaikan misi. Status registrasi masih terbuka. |
+| NAYAKALARA (afiliasi terdahulu) | The Mark | Kewarasan dan identitas |
 
-## The Story
-
-Sumber prosa: [Public Narrative V3](../01-world/public-narrative.md#rastra-sewakotma) · Draf kandidat yang menunggu persetujuan redaksional.
+## Narrative
 
 <!-- BEGIN GENERATED V3: rastra-sewakotma story -->
 
-Tidak pernah sekalipun Rastra Sewakotma membayangkan bahwa ia akan kembali dari sebuah misi seorang diri.
+Rastra Sewakotma mengenal orang-orang di bawah komandonya lebih dari sekadar nama yang tercantum dalam daftar personel.
 
-Sebagai komandan NAYAKALARA, ia terbiasa memimpin orang-orang yang mempercayakan nyawa mereka kepadanya. Namun, di balik kabut Kalimantan, ia menemukan korban-korban yang telah kehilangan bentuk kemanusiaannya dan makhluk-makhluk yang tak dapat dilukai oleh persenjataan terbaiknya.
+Bertahun-tahun menjalani berbagai operasi bersama telah membangun hubungan yang melampaui hierarki kepangkatan. Sebagai komandan NAYAKALARA, Rastra memahami kemampuan dan keterbatasan setiap anggota pasukannya. Kepercayaan yang mereka berikan kepadanya tumbuh dari pengalaman panjang di bawah kepemimpinannya.
 
-Sebagian anggota pasukannya ia saksikan gugur. Sebagian lainnya hanya meninggalkan suara terakhir dari balik perangkat komunikasi. Ketika suara-suara itu lenyap, Rastra bahkan tak lagi mengetahui ke arah mana ia harus mencari mereka.
+Setelah hilangnya kontak dengan sejumlah personel kepolisian yang dikerahkan ke kawasan terdampak di Kalimantan, kerajaan menugaskan NAYAKALARA untuk melanjutkan operasi pencarian sekaligus menyelidiki ancaman yang berada di balik kabut. Rastra memimpin ekspedisi tersebut bersama pasukan yang telah dipersiapkan untuk menghadapi berbagai kemungkinan ancaman.
 
-Ingatan mengenai saat-saat berikutnya terputus. Yang ia ingat ketika tersadar adalah sebuah tanda asing pada tubuhnya—*The Mark*—dan untuk pertama kalinya, serangannya mampu melukai makhluk yang sebelumnya tak tersentuh. Dengan kekuatan yang tak ia pahami itu, Rastra berhasil keluar dari kabut. Seorang diri.
+Di tengah pencarian, mereka menemukan sejumlah sosok dengan pakaian manusia yang masih melekat pada tubuh-tubuh dengan bentuk yang tidak lagi menyerupai manusia. Beberapa di antaranya memiliki persendian yang tertekuk ke arah yang berlawanan, sementara sosok lainnya bergerak dengan anggota tubuh yang tidak semestinya mereka miliki. Di antara barang-barang yang berserakan di sekitar mereka, terdapat tanda pengenal milik personel kepolisian yang sedang dicari.
 
-Ia pulang membawa sebuah laporan, tetapi tanda yang tampak pada tubuhnya justru menjadi alasan untuk meragukan setiap kata yang ia ucapkan. Di lingkungan istana, beredar tuduhan bahwa kutukan itulah yang membuatnya menghabisi pasukannya sendiri.
+Ketika pasukannya mulai berhadapan dengan berbagai entitas yang menghuni kawasan tersebut, tembakan yang dilepaskan hanya mampu merusak sebagian wujud fisik mereka. Makhluk-makhluk yang telah dihujani peluru kembali bergerak dan menerjang para prajurit. Bahkan setelah persenjataan yang mereka bawa dikerahkan, serangan para entitas tidak kunjung mereda.
 
-Tak seorang pun mampu membuktikannya. Kerajaan tetap merenggut pangkatnya dan menyingkirkannya dari NAYAKALARA.
+Rastra menyaksikan sebagian prajuritnya gugur sementara serangan dari berbagai penjuru terus memecah formasi pasukannya. Teriakan meminta pertolongan bersahutan dengan laporan melalui perangkat komunikasi yang semakin sulit dipahami. Di antara suara tembakan dan jeritan para prajurit, satu demi satu suara yang dikenalnya terputus.
 
-Tak lama kemudian, takhta menjanjikan segala sesuatu kepada siapa pun yang mampu menyelesaikan misi yang telah membuatnya kehilangan segalanya.
+Dengan tangan yang mulai gemetar, Rastra berulang kali menekan tombol komunikasi dan memanggil anggota pasukannya. Ia menoleh ke setiap arah datangnya suara, tetapi sosok-sosok yang bermunculan dari balik kabut bukan lagi orang-orang yang dicarinya. Perintah yang semula disampaikan dengan tegas perlahan berubah menjadi teriakan yang tak kunjung memperoleh jawaban.
 
-Sementara itu, setiap kali Rastra menggunakan kekuatan tanda tersebut, suara-suara yang ditinggalkannya di dalam kabut terdengar semakin jelas.
+Pandangan Rastra mulai kehilangan fokus. Jemarinya mencengkeram perangkat komunikasi sementara teriakannya semakin tidak beraturan. Di tengah kesadarannya yang mulai memudar, salah satu entitas berhasil menembus pertahanannya dan menusuk tubuhnya.
 
-Rastra kembali mempersiapkan persenjataannya.
+Ingatan mengenai apa yang terjadi setelahnya hanya tersisa dalam potongan-potongan yang samar. Di antara rasa sakit dan luapan emosi yang menguasainya, sebuah tanda asing mulai terbentuk pada tubuh Rastra.
 
-Ia tidak lagi memiliki perintah untuk dipatuhi, pangkat untuk dipertahankan, ataupun kerajaan untuk dilayani.
+Ketika kesadarannya berangsur kembali, Rastra secara naluriah berusaha melepaskan diri dari makhluk yang telah melukainya. Dengan amarah yang masih menguasainya, ia mengarahkan senjatanya kepada makhluk tersebut dan melepaskan tembakan. Namun, kali ini makhluk itu menjerit kesakitan sebelum akhirnya tersungkur di hadapannya.
+
+Rastra menatap makhluk tersebut, menunggu tubuhnya kembali bergerak sebagaimana yang telah berkali-kali disaksikannya sepanjang ekspedisi. Makhluk itu tidak pernah bangkit kembali.
+
+Belum sempat memahami apa yang baru saja terjadi, Rastra mendapati semakin banyak sosok bermunculan dari berbagai penjuru. Dengan satu tangan menekan luka pada tubuhnya, ia mengangkat kembali senjatanya dan berjuang menembus kepungan hingga akhirnya berhasil keluar dari kabut.
+
+Luka yang dibawa Rastra perlahan menutup dengan sendirinya. Tanda asing pada tubuhnya, yang kemudian dikenal sebagai *The Mark*, tidak hanya memungkinkan serangannya melukai entitas supernatural, tetapi juga memberikan kemampuan regenerasi yang melampaui kemampuan tubuh manusia.
+
+Namun, setiap kali tanda tersebut bereaksi selama pemulihannya, suara-suara dari ekspedisi itu kembali terdengar. Teriakan meminta pertolongan, panggilan melalui perangkat komunikasi, dan suara para prajurit yang memanggilnya semakin sulit dibedakan dari suara-suara di sekitarnya.
+
+Ketika memberikan laporan mengenai ekspedisi Kalimantan, Rastra beberapa kali kehilangan alur kesaksiannya. Tatapannya sesekali beralih ke arah yang tidak menarik perhatian seorang pun di ruangan tersebut. Ia mampu menjelaskan bagaimana pasukannya tercerai-berai, tetapi tidak mampu memberikan kesaksian yang utuh mengenai peristiwa setelah kemunculan tanda pada tubuhnya.
+
+Kondisi Rastra dan keberadaan The Mark menjadi dasar bagi pihak kerajaan untuk meragukan kesaksiannya. Beredar tuduhan bahwa kekuatan supernatural tersebut telah merenggut kendali Rastra atas dirinya sendiri dan menyebabkannya menghabisi pasukannya.
+
+Meskipun tuduhan tersebut tidak pernah terbukti, Rastra kehilangan pangkat dan kedudukannya di NAYAKALARA. Pengabdian yang telah ia berikan selama bertahun-tahun berakhir dengan namanya tercemar oleh kematian orang-orang yang selama ini menjadi tanggung jawabnya.
+
+Suara-suara yang selama ini menghantui Rastra perlahan mulai terdengar semakin nyata. Di antara penggalan percakapan dan teriakan yang dikenalnya, terdengar sebuah panggilan meminta pertolongan. Rastra sontak meraih perangkat komunikasinya dan mencoba menjawab panggilan tersebut, meskipun perangkat itu bahkan tidak sedang menyala.
+
+Rastra kembali mempersiapkan persenjataannya, mengandalkan kekuatan yang tidak dimilikinya ketika pertama kali memasuki kabut.
+
+Kali ini, tidak ada perintah dari kerajaan yang harus ia patuhi.
 
 Namun, masih ada sebuah misi yang belum selesai.
 
@@ -49,31 +67,26 @@ Namun, masih ada sebuah misi yang belum selesai.
 
 <!-- END GENERATED V3: rastra-sewakotma story -->
 
-## Character Deep Dive
+### Beyond the Veil
 
-### Riwayat dan motivasi
+<details>
+<summary>Peringatan spoiler — buka untuk membaca manifestasi akhir Rastra.</summary>
 
-Rastra adalah komandan NAYAKALARA berpengalaman yang bertanggung jawab atas pasukannya. Dalam ekspedisi Kalimantan, ia menyaksikan korban hilang ditemukan dalam kondisi tragis, menghadapi entitas yang tidak dapat dilawan secara efektif, dan melihat anggota pasukannya gugur atau menghilang. Sebagian diketahui gugur, sebagian belum diketahui nasibnya. Ia satu-satunya anggota yang diketahui kembali.
+#### Manifestasi akhir
 
-Pada tahap akhir ekspedisi, dalam keadaan shock, kebingungan dan putus asa, Rastra mengalami peristiwa supernatural yang ingatannya tidak utuh. The Mark muncul pada tubuhnya dan memungkinkan ia menyerang esensi spiritual, membuka peluang untuk mundur dan bertahan hidup. Asal-usul persis tanda sengaja belum ditetapkan. Ia tidak pernah diketahui telah mencapai pusat anomali.
+Di kedalaman kabut, ingatan Rastra mengenai pasukannya memperoleh wujud dalam sebuah manifestasi yang menyatukan sosok-sosok prajurit yang gugur maupun menghilang selama ekspedisi.
 
-The Mark terlihat jelas bagi orang lain dan menjadi dasar untuk mendiskreditkan kesaksiannya. Kerajaan menjadikannya kambing hitam atas kegagalan ekspedisi, dengan narasi bahwa kutukan mengendalikan Rastra dan ia menghabisi pasukannya sendiri. Tuduhan itu **bukan fakta objektif yang telah terbukti**. Ia kehilangan pangkat, kedudukan dan kehormatan; ia tidak ditahan. Status hukum dan redaksi resmi tuduhan masih terbuka.
+Wajah-wajah yang pernah dikenalnya, suara-suara yang pernah menjawab perintahnya, dan sisa-sisa perlengkapan NAYAKALARA menjadi bagian dari satu entitas yang berdiri di hadapannya.
 
-Kerajaan dapat mengetahui ancaman telah melampaui kemampuan militernya tanpa mengakui ketidakadilan terhadap Rastra. Ironi: Rastra kehilangan segalanya karena gagal menyelesaikan misi, lalu takhta menjanjikan segalanya kepada siapa pun yang menyelesaikan misi yang sama.
+Di antara suara-suara yang berasal dari manifestasi tersebut, Rastra mendengar panggilan yang sudah lama tidak mampu ia jawab.
 
-Ia kembali bukan demi pangkat, hadiah, atau balas dendam, tetapi untuk menyelesaikan misi terakhir, menemukan nasib pasukannya, dan memastikan pengorbanan mereka tidak sia-sia. Penggunaan The Mark memperburuk corruption, mengikis kewarasan dan persepsinya. Ia mempunyai kesempatan melawan yang sebelumnya tidak dimiliki, bukan kepastian menang.
+*“Komandan... kapan kita pulang?”*
 
-### Simbol dan kekuatan
+</details>
 
-Kekuatan yang menyelamatkan hidupnya menjadi alasan hilangnya kehormatan dan dapat merenggut identitasnya.
+## Gameplay
 
-Rastra masih terikat pada masa lalu. Kewarasan dan identitasnya dipertaruhkan ketika ia kembali ke kabut.
-
-The Mark membuat serangannya mampu menyentuh esensi spiritual. Pemakaiannya memperburuk corruption dalam canon. Posisi, asal persis, dan penerjemahannya ke combat masih TBC.
-
-## Gameplay Fantasy
-
-**Proposed.** Penguasaan senjata dan dorongan untuk memakai The Mark dapat mempertemukan keandalan seorang prajurit dengan risiko corruption. Belum ada meter, passive, atau efek gameplay yang ditetapkan. Gagasan ini mengikuti [arah harga per karakter](../03-arsenal/core-gameplay.md#harga-yang-berbeda-untuk-setiap-karakter).
+**Proposed.** Penguasaan senjata dan dorongan untuk memakai The Mark dapat mempertemukan keandalan seorang prajurit dengan risiko corruption. Regenerasi adalah kemampuan canon, bukan mekanik yang sudah disetujui. Penerjemahan regenerasi, serangan spiritual, dan corruption ke gameplay tetap Proposed/TBC; belum ada meter, passive, angka, atau efek gameplay yang ditetapkan. Gagasan ini mengikuti [arah harga per karakter](../03-arsenal/core-gameplay.md#harga-yang-berbeda-untuk-setiap-karakter).
 
 ## Art & Character Design
 
@@ -85,15 +98,17 @@ The Mark membuat serangannya mampu menyentuh esensi spiritual. Pemakaiannya memp
 
 Papan mempertemukan siluet perlengkapan taktis dengan satu eksplorasi The Mark di wajah. Detail radio dan tanda pengenal mengingatkan pada tugas dan pasukan yang ia tinggalkan. Letak, bentuk, dan kemungkinan tanda menjalar tetap TBC.
 
-## Beyond the Veil
+## Referensi canon internal
 
-> **Peringatan spoiler:** Bagian ini mengungkap identitas manifestasi akhir atau hasil perjalanan.
+**Approved · 29 November 2026.** Rastra adalah komandan NAYAKALARA berpengalaman dengan hubungan erat dan kepercayaan timbal balik bersama pasukannya. Ekspedisinya melanjutkan pencarian personel kepolisian yang hilang dan menyelidiki ancaman. Identitas objektif sosok yang ditemukan tetap terbuka. Serangan konvensional hanya memengaruhi wujud fisik entitas tanpa menghentikan esensinya secara efektif. Sebagian prajurit diketahui gugur, sebagian hilang; Rastra satu-satunya yang diketahui kembali.
 
-### Manifestasi akhir
+Pada tahap akhir ekspedisi, luapan emosi dan pengaruh kabut melahirkan The Mark sebagai manifestasi yang melekat pada tubuh Rastra, bertepatan dengan luka tusuk dan kesadaran yang terganggu. Pemicu dan mekanisme persis belum diketahui; luka bukan sumber kekuatan yang sudah terbukti. Ia menyingkirkan entitas yang melukainya, menyadari tembakannya kini efektif, dan menembus kepungan demi bertahan hidup. Ia tidak diketahui mencapai pusat anomali dalam ekspedisi awal. The Mark memungkinkan serangan menyentuh esensi spiritual dan regenerasi fisik, termasuk setelah keluar dari kabut. Batas dan laju regenerasi tetap TBC; bukan keabadian. Pemakaian/aktivasi berulang memperburuk corruption dan gangguan persepsi; trauma ekspedisi tetap terpisah dari pengaruh supernatural ini.
 
-Kabut membentuk peleburan anggota pasukan yang gugur atau hilang dari ingatan dan rasa bersalah Rastra. Wujud itu mencerminkan persepsinya. Nasib anggota yang masih hilang tetap terbuka.
+Rastra melaporkan ekspedisi dalam kondisi terganggu, dengan celah ingatan. Kerajaan memanfaatkan kondisi dan tanda yang terlihat untuk mendiskreditkan kesaksiannya dan menjadikannya kambing hitam. Tuduhan bahwa ia membunuh pasukannya bukan fakta terbukti; pangkat dan kedudukannya dicabut, ia tidak ditahan. Motivasi politik spesifik, prosedur dan status hukum formal tetap terbuka.
 
-Aturan bersama dan hasil perjalanan dibahas pada [resolusi naratif](../01-world/narrative-bible.md#81-struktur-yang-disetujui).
+Ia menerima kemungkinan terburuk bagi pasukannya, tetapi sugesti palsu The Mark membuat panggilan pertolongan terdengar nyata; ia mencoba menjawab perangkat komunikasi yang tidak menyala. Ia kembali untuk penebusan dan menyelesaikan misi, didorong oleh harapan palsu serta keyakinan bahwa kemampuan barunya cukup untuk melawan. Bukan demi hadiah, pangkat atau balas dendam; sayembara bukan pemicunya. Registrasi tetap TBC jika relevan. Nasib objektif anggota yang hilang tidak dipastikan.
+
+**Spoiler internal:** manifestasi akhir adalah amalgamasi dari ingatan dan rasa bersalah Rastra mengenai pasukannya, bukan bukti arwah mereka benar-benar hadir. Dialog penutup merupakan prosa kompendium, bukan penetapan wajib dialog in-game. Resolusi setelah mengakses sumber, nasib The Mark, dan anggota yang hilang tetap TBC. Lihat [resolusi naratif](../01-world/narrative-bible.md#81-struktur-yang-disetujui).
 
 ## Keputusan terbuka
 
@@ -101,7 +116,7 @@ Pilihan varian gender dan penggunaannya dalam game masih [TBC-G15](../handbook/o
 
 Kemungkinan bahwa tuduhan berfungsi sebagai stigma atau alasan pemberhentian tanpa pembuktian pidana masih berupa usulan. Penahanan dan pengawasan intensif tidak menjadi bagian dari canon.
 
-**TBC:** posisi The Mark (wajah atau punggung tangan), bentuk, apakah menjalar, detail perolehan, seberapa jauh Rastra meragukan dirinya, kebenaran akhir tuduhan, status administratif, bentuk corruption secara visual dan mekanis.
+**TBC:** posisi The Mark (wajah atau punggung tangan), bentuk, apakah menjalar, mekanisme persis manifestasi yang melekat, batas regenerasi, kebenaran akhir tuduhan, status administratif, asal persenjataan setelah pemberhentian, bentuk corruption secara visual dan mekanis.
 
 Lacak [S-01–S-07 dan C-01–C-02](../handbook/open-decisions.md#2-karakter-dan-aset-visual) serta [TBC-G07](../handbook/open-decisions.md#5-gameplay).
 
