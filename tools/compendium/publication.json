@@ -14,189 +14,514 @@
   },
   "volumes": [
     {
-      "id": "world", "numeral": "I", "asset": "01-world", "title": "The World Beyond the Fog", "bandLines": ["The World", "Beyond the Fog"],
+      "id": "world",
+      "numeral": "I",
+      "asset": "01-world",
+      "title": "The World Beyond the Fog",
+      "bandLines": [
+        "The World",
+        "Beyond the Fog"
+      ],
       "chapters": [
         {
-          "id": "calamity", "title": "The Calamity of Kalimantan", "protected": "calamity",
+          "id": "calamity",
+          "title": "The Calamity of Kalimantan",
+          "protected": "calamity",
           "parts": [
-            {"note": "Public Narrative V3 · Draf kandidat yang menunggu persetujuan redaksional."}
+            {
+              "note": "Public Narrative V3 · Draf kandidat yang menunggu persetujuan redaksional."
+            }
           ]
         },
         {
-          "id": "kingdoms", "title": "Kerajaan dan dunia spiritual",
+          "id": "kingdoms",
+          "title": "Kerajaan dan dunia spiritual",
           "parts": [
-            {"source": "bible", "section": "2. Identitas naratif"},
-            {"source": "bible", "section": "3.1 Persekutuan kerajaan Nusantara (Approved)", "heading": "Persekutuan dan Mandala Raya"},
-            {"source": "bible", "section": "3.2 Keberadaan dunia supernatural (Approved)", "heading": "Sebelum malapetaka"},
-            {"source": "bible", "section": "3.3 Hukum interaksi spiritual (Approved)", "heading": "Hukum interaksi spiritual"}
+            {
+              "source": "bible",
+              "section": "2. Identitas naratif"
+            },
+            {
+              "source": "bible",
+              "section": "3.1 Persekutuan kerajaan Nusantara (Approved)",
+              "heading": "Persekutuan dan Mandala Raya"
+            },
+            {
+              "source": "bible",
+              "section": "3.2 Keberadaan dunia supernatural (Approved)",
+              "heading": "Sebelum malapetaka"
+            },
+            {
+              "source": "bible",
+              "section": "3.3 Hukum interaksi spiritual (Approved)",
+              "heading": "Hukum interaksi spiritual"
+            }
           ]
         },
         {
-          "id": "decree", "title": "Respons kerajaan dan sayembara",
+          "id": "decree",
+          "title": "Respons kerajaan dan sayembara",
           "parts": [
-            {"source": "bible", "section": "3.4 Respons kerajaan dan sayembara (Approved)"},
-            {"source": "bible", "section": "Hadiah dan ukuran keberhasilan", "heading": "Hadiah dan ukuran keberhasilan"},
-            {"markdown": "Baca kembali [titah takhta](#royal-decree) di kisah pembuka."},
-            {"source": "bible", "section": "4. Kronologi internal (Approved)", "heading": "Urutan malapetaka"}
+            {
+              "source": "bible",
+              "section": "3.4 Respons kerajaan dan sayembara (Approved)"
+            },
+            {
+              "source": "bible",
+              "section": "Hadiah dan ukuran keberhasilan",
+              "heading": "Hadiah dan ukuran keberhasilan"
+            },
+            {
+              "markdown": "Baca kembali [titah takhta](#royal-decree) di kisah pembuka."
+            },
+            {
+              "source": "bible",
+              "section": "4. Kronologi internal (Approved)",
+              "heading": "Urutan malapetaka"
+            }
           ]
         }
       ]
     },
     {
-      "id": "characters", "numeral": "II", "asset": "02-characters", "title": "The Four Desires",
+      "id": "characters",
+      "numeral": "II",
+      "asset": "02-characters",
+      "title": "The Four Desires",
       "chapters": [
         {
-          "id": "raden-mandala", "title": "Raden Mandala", "profile": "raden", "accent": "#B99558", "plate": "Potret bersulam, studi ekspresi, siluet busana istana, aksesori, dan studi senjata.", "protected": "raden-mandala",
+          "id": "raden-mandala",
+          "title": "Raden Mandala",
+          "profile": "raden",
+          "accent": "#B99558",
+          "plate": "Potret bersulam, studi ekspresi, siluet busana istana, aksesori, dan studi senjata.",
+          "protected": "raden-mandala",
+          "parts": [],
+          "profileEnd": [
+            {
+              "source": "raden",
+              "section": "Gameplay",
+              "heading": "Gameplay"
+            },
+            {
+              "heading": "Art & Character Design",
+              "markdown": ""
+            },
+            {
+              "source": "raden",
+              "section": "Catatan visual",
+              "heading": "Catatan visual",
+              "level": 4
+            }
+          ],
+          "integratedNarrative": true,
+          "inlineSpoiler": {
+            "source": "raden",
+            "section": "Manifestasi akhir",
+            "id": "beyond-raden"
+          }
+        },
+        {
+          "id": "indrayani",
+          "title": "Indrayani",
+          "profile": "indrayani",
+          "accent": "#8770A2",
+          "plate": "Desain Opsi 3 dengan lapisan kain ritual, studi ekspresi, aksesori, dan studi senjata.",
+          "protected": "indrayani",
           "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "raden", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
+            {
+              "heading": "Character Deep Dive",
+              "markdown": ""
+            },
+            {
+              "source": "indrayani",
+              "section": "Riwayat dan motivasi",
+              "heading": "Riwayat dan motivasi",
+              "level": 4
+            }
           ],
           "profileEnd": [
-            {"source": "raden", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "raden", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
-            {"heading": "Art & Character Design", "markdown": ""},
-            {"source": "raden", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
+            {
+              "source": "indrayani",
+              "section": "Simbol dan kekuatan",
+              "heading": "Simbol dan kekuatan",
+              "level": 4
+            },
+            {
+              "source": "indrayani",
+              "section": "Gameplay Fantasy",
+              "heading": "Gameplay Fantasy"
+            },
+            {
+              "heading": "Art & Character Design",
+              "markdown": ""
+            },
+            {
+              "source": "indrayani",
+              "section": "Catatan visual",
+              "heading": "Catatan visual",
+              "level": 4
+            }
           ]
         },
         {
-          "id": "indrayani", "title": "Indrayani", "profile": "indrayani", "accent": "#8770A2", "plate": "Desain Opsi 3 dengan lapisan kain ritual, studi ekspresi, aksesori, dan studi senjata.", "protected": "indrayani",
+          "id": "rastra-sewakotma",
+          "title": "Rastra Sewakotma",
+          "profile": "rastra",
+          "accent": "#9B484D",
+          "plate": "Perlengkapan lapangan, tanda pengenal, studi ekspresi, dan satu eksplorasi visual The Mark.",
+          "protected": "rastra-sewakotma",
           "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "indrayani", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
+            {
+              "heading": "Character Deep Dive",
+              "markdown": ""
+            },
+            {
+              "source": "rastra",
+              "section": "Riwayat dan motivasi",
+              "heading": "Riwayat dan motivasi",
+              "level": 4
+            }
           ],
           "profileEnd": [
-            {"source": "indrayani", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "indrayani", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
-            {"heading": "Art & Character Design", "markdown": ""},
-            {"source": "indrayani", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
+            {
+              "source": "rastra",
+              "section": "Simbol dan kekuatan",
+              "heading": "Simbol dan kekuatan",
+              "level": 4
+            },
+            {
+              "source": "rastra",
+              "section": "Gameplay Fantasy",
+              "heading": "Gameplay Fantasy"
+            },
+            {
+              "heading": "Art & Character Design",
+              "markdown": ""
+            },
+            {
+              "source": "rastra",
+              "section": "Catatan visual",
+              "heading": "Catatan visual",
+              "level": 4
+            }
           ]
         },
         {
-          "id": "rastra-sewakotma", "title": "Rastra Sewakotma", "profile": "rastra", "accent": "#9B484D", "plate": "Perlengkapan lapangan, tanda pengenal, studi ekspresi, dan satu eksplorasi visual The Mark.", "protected": "rastra-sewakotma",
+          "id": "pandung-cora",
+          "title": "Pandung Cora",
+          "profile": "pandung",
+          "accent": "#578A79",
+          "plate": "Busana berlapis, studi ekspresi, liontin keluarga, dan sepasang belati.",
+          "protected": "pandung-cora",
           "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "rastra", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
+            {
+              "heading": "Character Deep Dive",
+              "markdown": ""
+            },
+            {
+              "source": "pandung",
+              "section": "Riwayat dan motivasi",
+              "heading": "Riwayat dan motivasi",
+              "level": 4
+            }
           ],
           "profileEnd": [
-            {"source": "rastra", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "rastra", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
-            {"heading": "Art & Character Design", "markdown": ""},
-            {"source": "rastra", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
+            {
+              "source": "pandung",
+              "section": "Simbol dan kekuatan",
+              "heading": "Simbol dan kekuatan",
+              "level": 4
+            },
+            {
+              "source": "pandung",
+              "section": "Gameplay Fantasy",
+              "heading": "Gameplay Fantasy"
+            },
+            {
+              "heading": "Art & Character Design",
+              "markdown": ""
+            },
+            {
+              "source": "pandung",
+              "section": "Catatan visual",
+              "heading": "Catatan visual",
+              "level": 4
+            }
           ]
         },
         {
-          "id": "pandung-cora", "title": "Pandung Cora", "profile": "pandung", "accent": "#578A79", "plate": "Busana berlapis, studi ekspresi, liontin keluarga, dan sepasang belati.", "protected": "pandung-cora",
+          "id": "character-foundation",
+          "title": "Character Foundation",
           "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "pandung", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
-          ],
-          "profileEnd": [
-            {"source": "pandung", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "pandung", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
-            {"heading": "Art & Character Design", "markdown": ""},
-            {"source": "pandung", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
+            {
+              "source": "bible",
+              "section": "5. Character foundation"
+            }
           ]
         },
         {
-          "id": "character-foundation", "title": "Character Foundation",
+          "id": "character-antitheses",
+          "title": "Antitesis karakter",
           "parts": [
-            {"source": "bible", "section": "5. Character foundation"}
-          ]
-        },
-        {
-          "id": "character-antitheses", "title": "Antitesis karakter",
-          "parts": [
-            {"source": "bible", "section": "6. Antitesis karakter"},
-            {"source": "bible", "section": "Raden × Pandung — Privilege and Poverty", "heading": "Privilege and Poverty"},
-            {"source": "bible", "section": "Indrayani × Rastra — Obsession and Sacrifice", "heading": "Obsession and Sacrifice"},
-            {"source": "bible", "section": "Antitesis tambahan", "heading": "Empat antitesis lain"},
-            {"source": "bible", "section": "Hubungan dengan masa lalu (dipertahankan verbatim)", "heading": "Hubungan dengan masa lalu"}
+            {
+              "source": "bible",
+              "section": "6. Antitesis karakter"
+            },
+            {
+              "source": "bible",
+              "section": "Raden × Pandung — Privilege and Poverty",
+              "heading": "Privilege and Poverty"
+            },
+            {
+              "source": "bible",
+              "section": "Indrayani × Rastra — Obsession and Sacrifice",
+              "heading": "Obsession and Sacrifice"
+            },
+            {
+              "source": "bible",
+              "section": "Antitesis tambahan",
+              "heading": "Empat antitesis lain"
+            },
+            {
+              "source": "bible",
+              "section": "Hubungan dengan masa lalu (dipertahankan verbatim)",
+              "heading": "Hubungan dengan masa lalu"
+            }
           ]
         }
       ]
     },
     {
-      "id": "arsenal", "numeral": "III", "asset": "03-arsenal", "title": "The Arsenal",
+      "id": "arsenal",
+      "numeral": "III",
+      "asset": "03-arsenal",
+      "title": "The Arsenal",
       "chapters": [
         {
-          "id": "game-identity", "title": "Game Identity",
+          "id": "game-identity",
+          "title": "Game Identity",
           "parts": [
-            {"source": "identity", "section": "Game Identity", "omitImages": ["../../assets/branding/the-price-of-desire.svg"]},
-            {"heading": "Empat pilar gameplay", "markdown": ""},
-            {"source": "identity", "section": "Master Your Arsenal", "heading": "Master Your Arsenal", "level": 4},
-            {"source": "identity", "section": "Every Power Has a Price", "heading": "Every Power Has a Price", "level": 4},
-            {"source": "identity", "section": "The Dungeon Knows You", "heading": "The Dungeon Knows You", "level": 4},
-            {"source": "identity", "section": "Decisions Over Repetition", "heading": "Decisions Over Repetition", "level": 4},
-            {"source": "identity", "section": "Mengapa format ini", "heading": "Mengapa format ini"}
+            {
+              "source": "identity",
+              "section": "Game Identity",
+              "omitImages": [
+                "../../assets/branding/the-price-of-desire.svg"
+              ]
+            },
+            {
+              "heading": "Empat pilar gameplay",
+              "markdown": ""
+            },
+            {
+              "source": "identity",
+              "section": "Master Your Arsenal",
+              "heading": "Master Your Arsenal",
+              "level": 4
+            },
+            {
+              "source": "identity",
+              "section": "Every Power Has a Price",
+              "heading": "Every Power Has a Price",
+              "level": 4
+            },
+            {
+              "source": "identity",
+              "section": "The Dungeon Knows You",
+              "heading": "The Dungeon Knows You",
+              "level": 4
+            },
+            {
+              "source": "identity",
+              "section": "Decisions Over Repetition",
+              "heading": "Decisions Over Repetition",
+              "level": 4
+            },
+            {
+              "source": "identity",
+              "section": "Mengapa format ini",
+              "heading": "Mengapa format ini"
+            }
           ]
         },
         {
-          "id": "core-gameplay", "title": "Core Gameplay",
+          "id": "core-gameplay",
+          "title": "Core Gameplay",
           "parts": [
-            {"source": "gameplay", "section": "Core Gameplay"},
-            {"source": "gameplay", "section": "Tiga skala keputusan", "heading": "Tiga skala keputusan", "omitImages": ["../../assets/documentation/diagrams/core-loop.svg"]},
-            {"figure": "assets/documentation/diagrams/core-loop.svg", "alt": "Giliran, encounter, dan run sebagai tiga skala keputusan yang saling terkait.", "caption": "Alur konseptual dari giliran ke encounter dan run. Bagan ini menggambarkan keputusan pemain dalam tiga skala."},
-            {"source": "gameplay", "section": "Senjata aktif dan pertumbuhan arsenal", "heading": "Senjata aktif dan pertumbuhan arsenal"},
-            {"source": "gameplay", "section": "Hadiah dan perkembangan antar-run", "heading": "Hadiah dan perkembangan antar-run"},
-            {"source": "gameplay", "section": "Harga yang berbeda untuk setiap karakter", "heading": "Harga yang berbeda untuk setiap karakter"},
-            {"source": "gameplay", "section": "Replay, ketidakpastian, dan durasi", "heading": "Replay, ketidakpastian, dan durasi"}
+            {
+              "source": "gameplay",
+              "section": "Core Gameplay"
+            },
+            {
+              "source": "gameplay",
+              "section": "Tiga skala keputusan",
+              "heading": "Tiga skala keputusan",
+              "omitImages": [
+                "../../assets/documentation/diagrams/core-loop.svg"
+              ]
+            },
+            {
+              "figure": "assets/documentation/diagrams/core-loop.svg",
+              "alt": "Giliran, encounter, dan run sebagai tiga skala keputusan yang saling terkait.",
+              "caption": "Alur konseptual dari giliran ke encounter dan run. Bagan ini menggambarkan keputusan pemain dalam tiga skala."
+            },
+            {
+              "source": "gameplay",
+              "section": "Senjata aktif dan pertumbuhan arsenal",
+              "heading": "Senjata aktif dan pertumbuhan arsenal"
+            },
+            {
+              "source": "gameplay",
+              "section": "Hadiah dan perkembangan antar-run",
+              "heading": "Hadiah dan perkembangan antar-run"
+            },
+            {
+              "source": "gameplay",
+              "section": "Harga yang berbeda untuk setiap karakter",
+              "heading": "Harga yang berbeda untuk setiap karakter"
+            },
+            {
+              "source": "gameplay",
+              "section": "Replay, ketidakpastian, dan durasi",
+              "heading": "Replay, ketidakpastian, dan durasi"
+            }
           ]
         }
       ]
     },
     {
-      "id": "manifestations", "numeral": "IV", "asset": "04-manifestations", "title": "The Manifestations",
+      "id": "manifestations",
+      "numeral": "IV",
+      "asset": "04-manifestations",
+      "title": "The Manifestations",
       "chapters": [
         {
-          "id": "manifestation-rules", "title": "Wujud di balik kabut",
+          "id": "manifestation-rules",
+          "title": "Wujud di balik kabut",
           "parts": [
-            {"source": "bible", "section": "7.1 Aturan (Approved)"},
-            {"figure": "assets/documentation/compendium/diagrams/manifestation-progression.svg", "alt": "Tiga pendekatan naratif. Kolektif dan regional, campuran, lalu personal.", "caption": "Skema konseptual perkembangan naratif. Pembagian encounter dan susunan stage masih terbuka."},
-            {"source": "bible", "section": "7.2 Perkembangan tiga stage (arah naratif disetujui)", "heading": "Dari regional ke personal"},
-            {"markdown": "Lihat [Stage Design](#stages) untuk implikasi arah tersebut pada rute. [Beyond the Veil](#beyond) membahas puncak konflik tiap tokoh."}
+            {
+              "source": "bible",
+              "section": "7.1 Aturan (Approved)"
+            },
+            {
+              "figure": "assets/documentation/compendium/diagrams/manifestation-progression.svg",
+              "alt": "Tiga pendekatan naratif. Kolektif dan regional, campuran, lalu personal.",
+              "caption": "Skema konseptual perkembangan naratif. Pembagian encounter dan susunan stage masih terbuka."
+            },
+            {
+              "source": "bible",
+              "section": "7.2 Perkembangan tiga stage (arah naratif disetujui)",
+              "heading": "Dari regional ke personal"
+            },
+            {
+              "markdown": "Lihat [Stage Design](#stages) untuk implikasi arah tersebut pada rute. [Beyond the Veil](#beyond) membahas puncak konflik tiap tokoh."
+            }
           ]
         }
       ]
     },
     {
-      "id": "dungeon", "numeral": "V", "asset": "05-dungeon", "title": "Into the Fog",
+      "id": "dungeon",
+      "numeral": "V",
+      "asset": "05-dungeon",
+      "title": "Into the Fog",
       "chapters": [
         {
-          "id": "fogbound-paths", "title": "Fogbound Paths",
+          "id": "fogbound-paths",
+          "title": "Fogbound Paths",
           "parts": [
-            {"source": "fog", "section": "Fogbound Paths"},
-            {"figure": "assets/documentation/compendium/diagrams/fogbound-paths-concept.svg", "alt": "Percabangan rute dengan petunjuk yang lebih jelas di sekitar posisi pemain dan kian samar di kejauhan.", "caption": "Skema konseptual rute bercabang. Jumlah node, susunan rute, dan jangkauan informasi masih terbuka."},
-            {"source": "fog", "section": "Membaca rute di tepi kabut", "heading": "Membaca rute di tepi kabut"},
-            {"source": "fog", "section": "Parameter rute yang terbuka", "heading": "Parameter rute yang terbuka"}
+            {
+              "source": "fog",
+              "section": "Fogbound Paths"
+            },
+            {
+              "figure": "assets/documentation/compendium/diagrams/fogbound-paths-concept.svg",
+              "alt": "Percabangan rute dengan petunjuk yang lebih jelas di sekitar posisi pemain dan kian samar di kejauhan.",
+              "caption": "Skema konseptual rute bercabang. Jumlah node, susunan rute, dan jangkauan informasi masih terbuka."
+            },
+            {
+              "source": "fog",
+              "section": "Membaca rute di tepi kabut",
+              "heading": "Membaca rute di tepi kabut"
+            },
+            {
+              "source": "fog",
+              "section": "Parameter rute yang terbuka",
+              "heading": "Parameter rute yang terbuka"
+            }
           ]
         },
         {
-          "id": "stages", "title": "Stage Design", "newPage": true,
+          "id": "stages",
+          "title": "Stage Design",
+          "newPage": true,
           "parts": [
-            {"source": "stages", "section": "Stage Design"},
-            {"source": "stages", "section": "Konten bersama dan variasi rute", "heading": "Konten bersama dan variasi rute"}
+            {
+              "source": "stages",
+              "section": "Stage Design"
+            },
+            {
+              "source": "stages",
+              "section": "Konten bersama dan variasi rute",
+              "heading": "Konten bersama dan variasi rute"
+            }
           ]
         }
       ]
     },
     {
-      "id": "art-and-design", "numeral": "VI", "asset": "06-art-and-design", "title": "Art & Design Works",
+      "id": "art-and-design",
+      "numeral": "VI",
+      "asset": "06-art-and-design",
+      "title": "Art & Design Works",
       "chapters": [
         {
-          "id": "art-direction", "title": "Art Direction",
+          "id": "art-direction",
+          "title": "Art Direction",
           "parts": [
-            {"source": "art", "section": "Art Direction"},
-            {"source": "art", "section": "Sasaran visual", "heading": "Sasaran visual"},
-            {"source": "art", "section": "Papan konsep yang tersedia", "heading": "Empat papan konsep"},
-            {"source": "art", "section": "Arah visual yang masih terbuka", "heading": "Arah visual yang masih terbuka"}
+            {
+              "source": "art",
+              "section": "Art Direction"
+            },
+            {
+              "source": "art",
+              "section": "Sasaran visual",
+              "heading": "Sasaran visual"
+            },
+            {
+              "source": "art",
+              "section": "Papan konsep yang tersedia",
+              "heading": "Empat papan konsep"
+            },
+            {
+              "source": "art",
+              "section": "Arah visual yang masih terbuka",
+              "heading": "Arah visual yang masih terbuka"
+            }
           ]
         },
         {
-          "id": "visual-identity", "title": "Visual Identity", "newPage": true,
+          "id": "visual-identity",
+          "title": "Visual Identity",
+          "newPage": true,
           "parts": [
-            {"source": "visual", "section": "Identitas proyek"},
-            {"source": "visual", "section": "Identitas editorial"},
-            {"palette": ["Obsidian", "Earth", "Antique Gold", "Parchment", "Crimson"]}
+            {
+              "source": "visual",
+              "section": "Identitas proyek"
+            },
+            {
+              "source": "visual",
+              "section": "Identitas editorial"
+            },
+            {
+              "palette": [
+                "Obsidian",
+                "Earth",
+                "Antique Gold",
+                "Parchment",
+                "Crimson"
+              ]
+            }
           ]
         }
       ]
@@ -204,34 +529,48 @@
   ],
   "bonus": [
     {
-      "id": "beyond-raden", "title": "Raden Mandala",
+      "id": "beyond-indrayani",
+      "title": "Indrayani",
       "parts": [
-        {"source": "raden", "section": "Manifestasi akhir"}
+        {
+          "source": "indrayani",
+          "section": "Manifestasi akhir"
+        }
       ]
     },
     {
-      "id": "beyond-indrayani", "title": "Indrayani",
+      "id": "beyond-rastra",
+      "title": "Rastra Sewakotma",
       "parts": [
-        {"source": "indrayani", "section": "Manifestasi akhir"}
+        {
+          "source": "rastra",
+          "section": "Manifestasi akhir"
+        }
       ]
     },
     {
-      "id": "beyond-rastra", "title": "Rastra Sewakotma",
+      "id": "beyond-pandung",
+      "title": "Pandung Cora",
       "parts": [
-        {"source": "rastra", "section": "Manifestasi akhir"}
+        {
+          "source": "pandung",
+          "section": "Manifestasi akhir"
+        }
       ]
     },
     {
-      "id": "beyond-pandung", "title": "Pandung Cora",
+      "id": "beyond-resolution",
+      "title": "Resolusi perjalanan",
       "parts": [
-        {"source": "pandung", "section": "Manifestasi akhir"}
-      ]
-    },
-    {
-      "id": "beyond-resolution", "title": "Resolusi perjalanan",
-      "parts": [
-        {"source": "bible", "section": "8.1 Struktur yang disetujui"},
-        {"source": "bible", "section": "Kontras hasil perjalanan", "heading": "Kontras hasil perjalanan"}
+        {
+          "source": "bible",
+          "section": "8.1 Struktur yang disetujui"
+        },
+        {
+          "source": "bible",
+          "section": "Kontras hasil perjalanan",
+          "heading": "Kontras hasil perjalanan"
+        }
       ]
     }
   ]
