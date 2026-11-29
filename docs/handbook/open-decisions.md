@@ -89,11 +89,11 @@ G10 menetapkan perjalanan independen tanpa time loop. E-04 tetap melacak posisi 
 | TBC-G02 | Biaya, batas, efek, dan waktu weapon swap | Critical |
 | TBC-G03 | Kapasitas arsenal dan aturan loadout | Critical |
 | TBC-G04 | Senjata universal atau eksklusif per karakter dan starting loadout | Critical |
-| TBC-G05 | Urutan, struktur giliran, dan aksi yang tersedia | Critical |
+| TBC-G05 | Detail urutan Player–Enemy Phase, timing dan aksi yang tersedia; hanya aksi senjata aktif disetujui (COMBAT-A2/A3) | Critical |
 | TBC-G06 | Enemy intent dan transparansi informasi | High |
 | TBC-G07 | Passive, resource, dan mekanik harga per karakter | High |
 | TBC-G08 | Generasi graf Fogbound Paths, visibilitas dan boss visibility, backtracking, scouting, batas dan jaminan resource, interaksi peta, serta strategi seed | High |
-| TBC-G09 | Jenis, jumlah, dan distribusi encounter | High |
+| TBC-G09 | Jenis, jumlah maksimum, distribusi encounter dan aturan target; musuh tunggal/jamak, targeting individual dan AoE disetujui (COMBAT-A9) | High |
 | TBC-G10 | Kategori dan jumlah pilihan hadiah, distribusi, dan fairness | High |
 | TBC-G11 | HP, penyembuhan, mata uang, consumable, dan pengelolaan resource | High |
 | TBC-G12 | Tingkat kesulitan dan challenge modifier | Medium |
@@ -102,6 +102,8 @@ G10 menetapkan perjalanan independen tanpa time loop. E-04 tetap melacak posisi 
 | TBC-G15 | Penggunaan varian gender sebagai pilihan, kosmetik, alternatif, atau eksplorasi saja | Medium |
 | TBC-G16 | Kamera, produksi sprite/animasi, layout, dan UX platform | High |
 | TBC-G17 | Pemilihan karakter prototipe pertama | High |
+
+**Combat Foundation Round 1:** [empat keputusan parsial dan lima pertanyaan TBC](../03-arsenal/core-gameplay.md#combat-foundation--round-1). Action economy (A1/TBC-G01), swap (A4/TBC-G02), pengulangan aksi (A5), enemy intent (A7/TBC-G06), dan combat randomness (A8) belum dipilih. Hybrid Defense disetujui sebagai arah; detail pertahanan, reaction, targeting, posisi dan interaksi status masih TBC. Contoh sandbox tidak menjadi angka balancing.
 
 ## 6. Backlog ilustrasi
 
