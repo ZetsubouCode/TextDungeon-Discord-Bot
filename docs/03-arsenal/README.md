@@ -9,7 +9,7 @@ Setiap senjata membuka tindakan yang dapat dipelajari. Pilihan rute, hadiah, dan
 - [Game Identity](game-identity.md) memuat fondasi **Approved** G01–G12 dan empat pilar desain.
 - [Core Gameplay](core-gameplay.md) menguraikan giliran, encounter, run, senjata aktif, progresi, dan ruang lingkup prototipe pertama.
 
-Combat System & Arsenal Building menjadi pembahasan desain berikutnya. Action economy, aturan senjata, dan balancing masih **TBC**. [Lihat backlog gameplay](../handbook/open-decisions.md#5-gameplay).
+Combat System & Arsenal Building sedang dibahas. [Combat Foundation Round 1](core-gameplay.md#combat-foundation--round-1) mencatat empat keputusan parsial dan lima pertanyaan terbuka. Action economy, aturan senjata, dan balancing masih **TBC**. [Lihat backlog gameplay](../handbook/open-decisions.md#5-gameplay).
 
 ---
 
