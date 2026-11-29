@@ -42,6 +42,29 @@ Randomness terutama memberi variasi pada rute, encounter, hadiah, dan build yang
 
 Target **40–60 menit untuk run sukses lengkap** memberi ruang bagi perubahan build dan pendekatan dari konflik regional ke konflik personal. Durasi itu juga memperbesar biaya kekalahan di akhir dan risiko repetisi jika encounter terlalu serupa. Save/resume masih berupa usulan agar pemain bisa menjeda perjalanan. Aturan penyimpanan dan pacing masih terbuka.
 
+## Combat Foundation — Round 1
+
+**Approved parsial · Keputusan pemilik, 29 November 2026.** Empat pilihan berikut telah dipilih secara eksplisit; Combat System & Arsenal Building secara keseluruhan masih dalam pembahasan. Lima pilihan yang belum dijawab tetap TBC.
+
+| ID | Arah disetujui | Batas keputusan |
+|---|---|---|
+| COMBAT-A2 (opsi A) | Player–Enemy Phase | Pemain menyelesaikan fase tindakannya sebelum fase musuh. Urutan tindakan antar musuh, timing efek, fase pembuka dan pengecualian reaction/interrupt belum ditetapkan. |
+| COMBAT-A3 (opsi B) | Active Weapon Actions | Hanya aksi dari senjata aktif yang dapat digunakan sebagai aksi senjata; akses aksi senjata lain memerlukan swap. Aksi umum dan ability karakter, waktu, biaya serta batas swap tetap TBC. |
+| COMBAT-A6 (opsi F) | Hybrid Defense | Beberapa metode pertahanan dapat berdampingan sesuai karakter dan senjata, dengan pertahanan dasar yang tersedia. Aturan Block, Guard, Parry/Counter, Evasion, Disruption, resource dan distribusi metode belum disetujui. |
+| COMBAT-A9 (opsi E) | Single/multiple enemies | Dukung encounter satu atau beberapa musuh, targeting individual, AoE, dan kemungkinan interaksi posisi terbatas bila diperlukan. Tidak menetapkan grid, formasi, jumlah maksimum musuh atau rumus target. |
+
+| ID | Pertanyaan TBC |
+|---|---|
+| COMBAT-A1 | Action economy: single action, AP, slot, stamina atau hybrid; jumlah, biaya, regenerasi dan carryover belum ditetapkan. |
+| COMBAT-A4 | Weapon swap: kapan dapat dilakukan, biaya, batas, cooldown, efek kontekstual dan apakah boleh di tengah fase. |
+| COMBAT-A5 | Penggunaan aksi berulang: batas per fase, cooldown, biaya atau syarat aksi; aturan reusable G05 tidak berarti semua aksi dapat diulang tanpa batas. |
+| COMBAT-A7 | Enemy intent: informasi tindakan, nilai, pengecualian, discovery dan visibilitas. |
+| COMBAT-A8 | Combat randomness: damage, accuracy, crit, evasion dan status. G11 tetap berlaku; deterministik secara default masih usulan, bukan keputusan baru. |
+
+Keempat keputusan kompatibel: struktur fase menyediakan ruang untuk memilih aksi senjata aktif dan pertahanan terhadap satu atau beberapa ancaman. Namun, action economy memengaruhi trade-off swap, pengulangan aksi dan pertahanan; enemy intent memengaruhi keterbacaan pertahanan, sedangkan randomness menentukan reliabilitas rencana. Ini adalah implikasi desain, bukan aturan tambahan yang disetujui.
+
+**Urutan pembahasan yang diusulkan:** action economy terlebih dahulu, kemudian weapon swap, action repetition, enemy intent dan combat randomness. Evaluasi integrasi pertahanan, targeting dan pacing setelahnya. Tidak ada angka AP, damage, jumlah aksi, ability, senjata spesifik, UI atau aturan balancing dari sandbox yang disetujui. Prototipe combat-first satu karakter (G12) tetap berlaku; implementasi belum diotorisasi.
+
 ## Prototipe combat-first
 
 Perkiraan lama 20–35 menit, termasuk contoh sekitar 30 menit, telah digantikan G04.
