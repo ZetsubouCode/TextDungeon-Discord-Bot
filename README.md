@@ -23,7 +23,7 @@ Takhta membuka sayembara. Siapa pun yang mampu mengakhiri malapetaka dapat menga
 
 ## The Four Desires
 
-Profil memuat cerita lengkap, riwayat, dan catatan desain tiap tokoh. Pengungkapan tentang lawan terakhir dan hasil perjalanan ditandai sebagai spoiler. Papan di bawah adalah *concept drafts — not final production art*.
+Profil memuat narasi, riwayat, dan catatan desain tiap tokoh. Keempat protagonis telah menggunakan narasi terpadu yang disetujui. Pengungkapan tentang lawan terakhir dan hasil perjalanan ditandai sebagai spoiler. Papan di bawah adalah *concept drafts — not final production art*.
 
 | Karakter | Desire dan motivasi | Papan konsep |
 |---|---|---|
@@ -49,20 +49,20 @@ Profil memuat cerita lengkap, riwayat, dan catatan desain tiap tokoh. Pengungkap
 | Rute | Fogbound Paths, jalur bercabang dengan informasi yang terungkap bertahap |
 | Durasi | Target 40–60 menit untuk satu run sukses lengkap |
 | Progresi dalam run | Hybrid dengan penekanan horizontal dan selective rewards |
-| Progresi antar-run | Content & knowledge unlock |
+| Progresi antar-run | Content & knowledge unlock; [Echo System](docs/03-arsenal/echo-system.md) |
 | Engine | Godot 4.x direncanakan |
 
 ## Explore the Compendium
 
 [Buka Compendium PDF](exports/Nusantara_Dungeon_Official_Compendium.pdf) untuk membaca enam volume secara offline. Untuk membuat ulang PDF dari sumber, ikuti [panduan rebuild](tools/compendium/README.md).
 
-Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung ke [Public Narrative V3](docs/01-world/public-narrative.md), calon naskah publik yang masih menunggu persetujuan redaksional. Beberapa bab internal memuat spoiler dan menampilkan peringatan sebelum materi terkait.
+Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung ke [Public Narrative V3](docs/01-world/public-narrative.md), naskah publik dengan narasi keempat protagonis disetujui; bagian dunia yang belum difinalisasi tetap kandidat. Beberapa bab internal memuat spoiler dan menampilkan peringatan sebelum materi terkait.
 
 | Volume | Isi |
 |---|---|
 | I · [The World Beyond the Fog](docs/01-world/README.md) | Malapetaka, kerajaan, dan hukum spiritual. |
 | II · [The Four Desires](docs/02-characters/README.md) | Empat profil, konflik, dan papan konsep. |
-| III · [The Arsenal](docs/03-arsenal/README.md) | Identitas dan core gameplay. Detail combat masih terbuka. |
+| III · [The Arsenal](docs/03-arsenal/README.md) | Identitas, core gameplay, dan Echo System. Detail combat masih terbuka. |
 | IV · [The Manifestations](docs/04-manifestations/README.md) | Ancaman kolektif dan personal. Bestiary dan desain boss menyusul. |
 | V · [Into the Fog](docs/05-dungeon/README.md) | Fogbound Paths dan arah tiga stage. |
 | VI · [Art & Design Works](docs/06-art-and-design/README.md) | Arah seni game dan identitas editorial. |
