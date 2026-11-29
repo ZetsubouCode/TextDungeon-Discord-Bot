@@ -25,6 +25,36 @@ Register ini mencatat persetujuan dan alasannya. Rincian berlaku dari bab yang m
 | G11 | Randomness terutama di encounter, hadiah, dan build | Ketidakpastian menjaga variasi, sementara aturan combat yang terbaca mendukung perencanaan. | [Ketidakpastian](../03-arsenal/core-gameplay.md#replay-ketidakpastian-dan-durasi) |
 | G12 | Prototipe satu karakter, combat-first | Interaksi terpenting dapat diuji sebelum produksi empat karakter lengkap. | [Prototipe combat-first](../03-arsenal/core-gameplay.md#prototipe-combat-first) |
 
+## Echo System
+
+**Approved Game Design · Keputusan pemilik proyek, 28 November 2026.** Konsolidasi Round 1–3 beserta G1–G10 disetujui tanpa pengecualian. Gunakan namespace ECHO agar tidak bertabrakan dengan G01–G12; tidak ada perubahan substansi persetujuan. Sumber aturan lengkap: [Echo System](../03-arsenal/echo-system.md). G09, G10 dan G12 sebelumnya tetap berlaku.
+
+| ID asal | Keputusan yang dikonsolidasikan |
+|---|---|
+| A1 C+A; A2 G (dibatasi klarifikasi); A3 A+E | Independent parallel journeys; tidak berpapasan, interaksi melalui dampak dan peninggalan; keterhubungan antar-run abstraksi gameplay. Klarifikasi pemilik menggantikan usulan interaksi fisik, party dan duel. |
+| B1 E; B2 B; B3 C; B4 C,A,B,F,G,K,J,E; B5 E | Pengaruh multifaset, terarah, berbobot dan kontekstual; bentuk stat, conditional, resource, encounter, narrative, ability unik sementara dan world modifier. Tidak otomatis menyetujui Soul Inheritance, starting equipment atau psychological trait independen. |
+| C1 H; C2 G; C3 C; C4 D+E; C5 F; C6 C | Hasil, pencapaian personal dan keputusan; efek sementara vs unlock persisten, stacking terbatas, mandatory/optional dan solusi di dungeon, anti-farming dan progressive discovery. |
+| D1 C,F,I,B,A | Lore berfungsi, memahami karakter melalui gameplay, signature mechanic, variasi dan insentif mencoba roster. |
+| E1 D; E2 D; E3 D; E4 E; E5 D | Influence, Remnants, Discovery; primer asimetris; Remnant disengaja/otomatis; aktivasi dan konsumsi menurut jenis. |
+| E6 E; E7 E; E8 D; E9 C; E10 D | Konsumsi berdasarkan penggunaan atau penyelesaian; primer hingga Major, sekunder hingga Moderate; standar dengan solusi; self-Remnant boleh, self-Influence tidak; abstraksi gameplay dengan representasi naratif. |
+| F1 A; F2 B; F3 B; F4 C+D | Siklus Raden → Pandung → Indrayani → Rastra → Raden; Triumph, Adversity, Conviction; dua slot global Remnant; muncul kontekstual dan peluang pencarian rute. |
+| F5 D; F6 D+E; F7 D; F8 E | Discovery pengetahuan/konten/variasi tanpa statistik permanen; retensi, penanganan dan penggantian Influence; transparansi efek aktif tanpa spoiler; challenge, storytelling dan filosofi karakter. |
+
+| ID | Keputusan | Alasan / dependensi |
+|---|---|---|
+| ECHO-G01 | Milestone Qualification | Progres bermakna menentukan kelayakan; kekalahan dini/abandon tidak menghasilkan Influence. Ambang TBC. |
+| ECHO-G02 | Negative Influence Protection | Solusi realistis tidak sepenuhnya RNG dan fallback tanpa hadiah kekalahan atau kewajiban memainkan sumber. |
+| ECHO-G03 | Opportunity Rejection | Penolakan eksplisit mengonsumsi kesempatan; event yang tidak ditemukan belum mengonsumsinya. |
+| ECHO-G04 | Conflict Resolution | Primer diprioritaskan jika aturan tidak kompatibel; efek numerik dibatasi balancing. |
+| ECHO-G05 | Remnant Persistence | Peninggalan sah dapat bertahan setelah kalah, tanpa duplikasi, pembatalan biaya atau farming. |
+| ECHO-G06 | Persistent State Integrity | Mutasi state tepat sekali untuk tindakan sah; save/resume tidak mengulang reward. |
+| ECHO-G07 | Generation Coverage | Nol hingga tiga Influence kontekstual; maksimal satu per penerima dari sumber yang sama. |
+| ECHO-G08 | Active Run Snapshot | Snapshot saat mulai, dipertahankan ketika resume; satu active run per profil untuk fondasi awal. |
+| ECHO-G09 | Component Independence | Influence dan Remnant dapat berasal dari tindakan sama, tetapi fungsi berbeda. |
+| ECHO-G10 | Canon Integrity | Antar-run merupakan abstraksi gameplay, bukan kronologi literal atau canon baru. |
+
+Tidak ada angka balancing, ability, event spesifik, ending, aset atau implementasi Godot yang disetujui melalui keputusan ini. Combat-first tetap mendahului prototipe Echo. [Backlog Echo](open-decisions.md#10-echo-system) melacak detail yang masih terbuka. 
+
 ## D01–D09
 
 **Approved · Keputusan pemilik proyek, 28 November 2026.** Penerapan dan prosedur dirawat di [Documentation Guide](documentation-guide.md).
@@ -56,6 +86,24 @@ Register ini mencatat persetujuan dan alasannya. Rincian berlaku dari bab yang m
 
 Prosedur pelaksanaan ada pada [Standar narasi dan PDF](documentation-guide.md#standar-narasi-dan-pdf).
 
+## N01–N23 · Penyajian karakter
+
+**Approved · 29 November 2026.** Narasi dan gameplay dipisahkan berdasarkan perspektif pembaca; Story dan Deep Dive dilebur melalui penyuntingan, bukan concatenation otomatis. Public Narrative menjadi sumber prosa yang dilindungi. Pertahankan substansi canon, gaya biografi sastra yang informatif dan sedikit puitis, nuansa karakter, narasi yang tidak dibatasi panjang artifisial, dan desain visual PDF. Gameplay yang belum disetujui tetap Proposed; catatan internal tetap tersedia. Gunakan narrative summary, direct dan indirect characterization secara seimbang, hindari dramatisasi dan repetisi antarvolume, hormati persepsi subjektif karakter, dan tempatkan Beyond the Veil di akhir Narrative sebagai bacaan opsional.
+
+**Raden Mandala · Approved:** redaksi Iteration II dengan tiga kalimat yang ditolak dihapus, paragraf penolakan dan masuk diam-diam direvisi sesuai persetujuan terakhir, serta paragraf tentang mahkota sebagai hadiah dihapus. Lingkungan istana tidak mempercayainya; kakaknya masih peduli dengan tulus. Raden memiliki kemampuan spiritual baik tetapi naif dan petty dalam cara menilai pengakuan dan suksesi. Tidak mendaftar dan tidak mengejar hadiah tetap canon. [Sumber prosa](../01-world/public-narrative.md#raden-mandala) · [Profil dan fakta internal](../02-characters/raden-mandala.md).
+
+Prinsip editorial yang ditegaskan pemilik: hindari penjelasan berlebihan dan hubungan sebab-akibat tanpa dasar; berikan ruang bagi pembaca untuk memahami implikasi sendiri. Paragraf perlu mengembangkan konteks, bukan mengulang motivasi. Fakta internal tidak harus semuanya disebut eksplisit di prosa publik. N24–N33 merupakan usulan penomoran/formalisasi prinsip tersebut, bukan persetujuan terpisah terhadap tiap ID.
+
+**Indrayani · Approved (29 November 2026):** Iteration VI dengan koreksi akhir tentang peningkatan laporan orang hilang, penyelidikan, dan pengungkapan tempat ritual. Ia adalah praktisi paling dihormati di Jayawijaya; pujian membentuk god complex dan hasrat mencapai derajat ketuhanan. Ritual berulang dan pembantaian disengaja, bukan kecelakaan; reputasi dimanfaatkan untuk memperoleh korban. Lokasi dan kondisi tempat ritual mengikuti prosa final, tanpa indikator kesegaran jasad. Reaksi terhadap kabut ditampilkan melalui gestur. Beyond the Veil disetujui tanpa perubahan hasil akhir canon. [Sumber prosa](../01-world/public-narrative.md#indrayani) · [Profil dan fakta internal](../02-characters/indrayani.md).
+
+**Balanced Exposition & Implication · Approved:** pemilik menegaskan keseimbangan penjelasan langsung, deskripsi konkret, gestur, subteks, simbolisme, dan kepercayaan terhadap pembaca. Pertahankan konteks yang bermakna; hilangkan interpretasi yang mendikte penilaian atau mengulang kesimpulan yang sudah tersampaikan. Pedoman permanen ada di [Documentation Guide](documentation-guide.md#literary-character-biography). N34–N43 merupakan rumusan editorial prinsip tersebut, bukan canon peristiwa baru.
+
+**Rastra · Approved (29 November 2026):** Iteration V dengan jembatan penutup terakhir (panggilan pertolongan palsu dan radio yang tidak menyala). The Mark berasal dari manifestasi luapan emosi dalam kabut, memberi kemampuan menyerang esensi spiritual dan regenerasi, dengan corruption yang mengganggu persepsi. Luka tusuk dan kepungan mendorong pelarian; kesaksian yang terganggu dan tanda menjadi dasar tuduhan yang tidak terbukti. Motif kembali adalah penebusan dan sugesti palsu, bukan sayembara atau balas dendam. Nasib objektif anggota yang hilang serta mekanisme persis tanda tetap TBC. [Sumber prosa](../01-world/public-narrative.md#rastra-sewakotma) · [Profil dan fakta internal](../02-characters/rastra-sewakotma.md).
+
+**Pandung · Approved (29 November 2026):** Iteration VIII. Masa kecil dalam kemiskinan, kontras rasa syukur orang tua dan kemarahan Pandung kepada Tuhan, pencurian makanan semasa kedua orang tua hidup, pengembalian makanan dan pemukulan ayah, hilangnya kemampuan bekerja dan kematian kedua orang tua secara bertahap. Ibu menyerahkan liontin menjelang kematian; Pandung tumbuh mati rasa terhadap kejahatan tetapi tetap terikat kepada keluarga. Papan pengumuman mengarahkannya ke pos, praktisi mengenali energi liontin, dan Pandung mengetahui daya sebelum mendaftar. Pendaftaran tetap canon internal. Beyond the Veil memperlihatkan penghakiman diri, bukan arwah asli. [Sumber prosa](../01-world/public-narrative.md#pandung-cora) · [Profil dan fakta internal](../02-characters/pandung-cora.md).
+
+Keempat narasi karakter telah disetujui. Tidak ada perubahan mekanik gameplay atau ending melalui persetujuan narasi ini.
+
 ## Canon naratif yang diwarisi
 
 > **Peringatan spoiler:** Bagian ini merujuk pada keputusan dunia, manifestasi akhir, dan resolusi karakter.
@@ -75,6 +123,19 @@ Keputusan berikut berstatus **Approved / Canon** dalam Narrative Bible dan profi
 - **Deprecated.** Rekomendasi compact run 20–35 menit, termasuk contoh sekitar 30 menit, digantikan G04.
 - **Legacy.** [Dokumentasi Discord](../../legacy/discord-bot/README.md) menyimpan cerita dan mekanik terdahulu. [Narrative Bible](../01-world/narrative-bible.md#10-gameplay-boundary-dan-legacy) mencatat konsep yang sudah diganti.
 - **Exploratory.** Gagasan combat terdahulu, termasuk AP, efek swap, passive, atau angka prototipe, menunggu pembahasan dan persetujuan mekanik. [Open Decisions](open-decisions.md#5-gameplay) mencatat rinciannya.
+
+## Combat Foundation — Round 1
+
+**Approved parsial · Keputusan pemilik proyek, 29 November 2026.** [Core Gameplay · Combat Foundation](../03-arsenal/core-gameplay.md#combat-foundation--round-1) adalah sumber aturan. Namespace COMBAT-A mempertahankan nomor pertanyaan pembahasan dan menghindari benturan dengan ID lama.
+
+| ID | Pilihan | Keputusan dan batas |
+|---|---|---|
+| COMBAT-A2 | A | Player–Enemy Phase; detail urutan dan timing tetap TBC. |
+| COMBAT-A3 | B | Hanya aksi senjata aktif; aturan swap dan aksi non-senjata tetap TBC. |
+| COMBAT-A6 | F | Hybrid Defense dengan pertahanan dasar; metode spesifik dan nilainya tetap TBC. |
+| COMBAT-A9 | E | Encounter tunggal/jamak, targeting individual dan AoE; posisi terbatas bila perlu, tanpa menetapkan grid atau kapasitas. |
+
+COMBAT-A1, A4, A5, A7 dan A8 belum dijawab dan tetap TBC. G01–G12 tidak digantikan. Tidak ada approval untuk angka dan contoh kemampuan sandbox. Tidak ada perubahan lore, Echo System atau otorisasi implementasi Godot.
 
 ## Format entri
 
