@@ -69,13 +69,11 @@
         },
         {
           "id": "rastra-sewakotma", "title": "Rastra Sewakotma", "profile": "rastra", "accent": "#9B484D", "plate": "Perlengkapan lapangan, tanda pengenal, studi ekspresi, dan satu eksplorasi visual The Mark.", "protected": "rastra-sewakotma",
-          "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "rastra", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
-          ],
+          "integratedNarrative": true,
+          "parts": [],
+          "inlineSpoiler": {"source": "rastra", "section": "Manifestasi akhir", "id": "beyond-rastra"},
           "profileEnd": [
-            {"source": "rastra", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "rastra", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
+            {"source": "rastra", "section": "Gameplay", "heading": "Gameplay"},
             {"heading": "Art & Character Design", "markdown": ""},
             {"source": "rastra", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
           ]
@@ -199,12 +197,6 @@
     }
   ],
   "bonus": [
-    {
-      "id": "beyond-rastra", "title": "Rastra Sewakotma",
-      "parts": [
-        {"source": "rastra", "section": "Manifestasi akhir"}
-      ]
-    },
     {
       "id": "beyond-pandung", "title": "Pandung Cora",
       "parts": [
