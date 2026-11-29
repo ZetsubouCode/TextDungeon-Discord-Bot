@@ -64,7 +64,11 @@ Prosedur pelaksanaan ada pada [Standar narasi dan PDF](documentation-guide.md#st
 
 Prinsip editorial yang ditegaskan pemilik: hindari penjelasan berlebihan dan hubungan sebab-akibat tanpa dasar; berikan ruang bagi pembaca untuk memahami implikasi sendiri. Paragraf perlu mengembangkan konteks, bukan mengulang motivasi. Fakta internal tidak harus semuanya disebut eksplisit di prosa publik. N24–N33 merupakan usulan penomoran/formalisasi prinsip tersebut, bukan persetujuan terpisah terhadap tiap ID.
 
-Penerapan profil lain menunggu persetujuan naskah masing-masing. Tidak ada perubahan gameplay atau ending.
+**Indrayani · Approved (29 November 2026):** Iteration VI dengan koreksi akhir tentang peningkatan laporan orang hilang, penyelidikan, dan pengungkapan tempat ritual. Ia adalah praktisi paling dihormati di Jayawijaya; pujian membentuk god complex dan hasrat mencapai derajat ketuhanan. Ritual berulang dan pembantaian disengaja, bukan kecelakaan; reputasi dimanfaatkan untuk memperoleh korban. Lokasi dan kondisi tempat ritual mengikuti prosa final, tanpa indikator kesegaran jasad. Reaksi terhadap kabut ditampilkan melalui gestur. Beyond the Veil disetujui tanpa perubahan hasil akhir canon. [Sumber prosa](../01-world/public-narrative.md#indrayani) · [Profil dan fakta internal](../02-characters/indrayani.md).
+
+**Balanced Exposition & Implication · Approved:** pemilik menegaskan keseimbangan penjelasan langsung, deskripsi konkret, gestur, subteks, simbolisme, dan kepercayaan terhadap pembaca. Pertahankan konteks yang bermakna; hilangkan interpretasi yang mendikte penilaian atau mengulang kesimpulan yang sudah tersampaikan. Pedoman permanen ada di [Documentation Guide](documentation-guide.md#literary-character-biography). N34–N43 merupakan rumusan editorial prinsip tersebut, bukan canon peristiwa baru.
+
+Penerapan Rastra dan Pandung menunggu persetujuan naskah masing-masing. Tidak ada perubahan gameplay atau ending.
 
 ## Canon naratif yang diwarisi
 
