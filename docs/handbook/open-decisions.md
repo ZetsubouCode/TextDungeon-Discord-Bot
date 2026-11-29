@@ -35,15 +35,15 @@ Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti [profil ka
 | R-03 | Raden | Senjata utama dan bentuk visual ilmu cahaya | Saat character/combat design |
 | R-04 | Raden | Hasil klaim takhta setelah kemenangan | Opsional; saat ending |
 | I-01 | Indrayani | Rupa, pakaian, atribut spiritual yang tidak mengklaim tradisi nyata secara keliru | Sebelum ilustrasi utama |
-| I-02 | Indrayani | Bentuk ritual terlarang dan identitas korban | Hanya jika diperlukan konten; tidak wajib dijelaskan |
+| I-02 | Indrayani | Mekanisme spiritual ritual, identitas dan jumlah korban, durasi, serta metode penyelidikan (praktik berulang dan penemuan melalui laporan orang hilang sudah disetujui) | Hanya jika diperlukan konten; tidak wajib dijelaskan |
 | I-03 | Indrayani | Visual ilmu terlarang/kegelapan, senjata dan batas kekuatan | Saat character/combat design |
 | I-04 | Indrayani | Detail penyerapan sumber dan efek jangka panjang | Saat resolusi; hasil dasarnya telah disetujui |
 | S-01 | Rastra | Lokasi The Mark: wajah atau punggung tangan | Sebelum ilustrasi utama; prioritas tinggi |
 | S-02 | Rastra | Bentuk, warna, motif, kemungkinan menjalar dari tangan ke wajah | Sebelum concept art/efek; penyebaran belum canon |
 | S-03 | Rastra | Seragam/perlengkapan NAYAKALARA dan pakaian setelah diberhentikan | Sebelum ilustrasi utama |
-| S-04 | Rastra | Asal persis The Mark, celah ingatan dan kebenaran tuduhan | Dapat tetap menjadi misteri; tuduhan tidak boleh dinyatakan terbukti |
-| S-05 | Rastra | Apakah ia meragukan ingatan sendiri; status hukum formal tuduhan | Bila diperlukan; tidak ditahan adalah keputusan aktif |
-| S-06 | Rastra | Visual corruption dan pengaruhnya terhadap combat | Saat character/combat design |
+| S-04 | Rastra | Mekanisme persis The Mark (asal manifestasi emosi sudah disetujui), celah ingatan dan kebenaran tuduhan | Dapat tetap menjadi misteri; tuduhan tidak boleh dinyatakan terbukti |
+| S-05 | Rastra | Derajat keraguan atas ingatan sendiri; status hukum formal dan motivasi politik spesifik tuduhan | Bila diperlukan; tidak ditahan adalah keputusan aktif |
+| S-06 | Rastra | Batas/laju regenerasi, visual corruption dan penerjemahan kedua efek ke combat | Saat character/combat design |
 | S-07 | Rastra | Nasib anggota yang hilang, akhir kutukan, status registrasi | Opsional; bila relevan dengan ending |
 | P-01 | Pandung | Bentuk, material, motif dan warna liontin | Sebelum ilustrasi utama; prioritas tinggi |
 | P-02 | Pandung | Rupa, pakaian, visual dual dagger | Sebelum ilustrasi utama |
@@ -77,7 +77,7 @@ Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti [profil ka
 | E-03 | Redaksi ending Indrayani | Ia memperoleh kekuatan, menyelamatkan Kalimantan tanpa niat, tidak mengklaim hadiah |
 | E-04 | Hubungan antar-run dan canon universal | Perjalanan independen; tidak ada protagonis tunggal yang telah ditetapkan |
 
-G10 menetapkan perjalanan independen tanpa time loop. E-04 tetap melacak posisi karakter lain dalam satu rute dan hubungan canon antarrute. Pertanyaan tentang retensi data ada di TBC-G14.
+G10 menetapkan perjalanan independen tanpa time loop. Echo System kini menetapkan tidak ada pertemuan fisik protagonis, dan keterhubungan antar-run merupakan abstraksi gameplay. E-04 tetap melacak detail hubungan canon antarrute yang belum ditetapkan. Retensi Echo mengikuti desain Approved; detail save/resume ada di TBC-G14 dan TBC-ECHO-07.
 
 ## 5. Gameplay
 
@@ -89,11 +89,11 @@ G10 menetapkan perjalanan independen tanpa time loop. E-04 tetap melacak posisi 
 | TBC-G02 | Biaya, batas, efek, dan waktu weapon swap | Critical |
 | TBC-G03 | Kapasitas arsenal dan aturan loadout | Critical |
 | TBC-G04 | Senjata universal atau eksklusif per karakter dan starting loadout | Critical |
-| TBC-G05 | Urutan, struktur giliran, dan aksi yang tersedia | Critical |
+| TBC-G05 | Detail urutan Player–Enemy Phase, timing dan aksi yang tersedia; hanya aksi senjata aktif disetujui (COMBAT-A2/A3) | Critical |
 | TBC-G06 | Enemy intent dan transparansi informasi | High |
 | TBC-G07 | Passive, resource, dan mekanik harga per karakter | High |
 | TBC-G08 | Generasi graf Fogbound Paths, visibilitas dan boss visibility, backtracking, scouting, batas dan jaminan resource, interaksi peta, serta strategi seed | High |
-| TBC-G09 | Jenis, jumlah, dan distribusi encounter | High |
+| TBC-G09 | Jenis, jumlah maksimum, distribusi encounter dan aturan target; musuh tunggal/jamak, targeting individual dan AoE disetujui (COMBAT-A9) | High |
 | TBC-G10 | Kategori dan jumlah pilihan hadiah, distribusi, dan fairness | High |
 | TBC-G11 | HP, penyembuhan, mata uang, consumable, dan pengelolaan resource | High |
 | TBC-G12 | Tingkat kesulitan dan challenge modifier | Medium |
@@ -102,6 +102,10 @@ G10 menetapkan perjalanan independen tanpa time loop. E-04 tetap melacak posisi 
 | TBC-G15 | Penggunaan varian gender sebagai pilihan, kosmetik, alternatif, atau eksplorasi saja | Medium |
 | TBC-G16 | Kamera, produksi sprite/animasi, layout, dan UX platform | High |
 | TBC-G17 | Pemilihan karakter prototipe pertama | High |
+
+[Echo System](../03-arsenal/echo-system.md) telah disetujui; rincian mekaniknya dilacak pada [bagian 10](#10-echo-system).
+
+**Combat Foundation Round 1:** [empat keputusan parsial dan lima pertanyaan TBC](../03-arsenal/core-gameplay.md#combat-foundation--round-1). Action economy (A1/TBC-G01), swap (A4/TBC-G02), pengulangan aksi (A5), enemy intent (A7/TBC-G06), dan combat randomness (A8) belum dipilih. Hybrid Defense disetujui sebagai arah; detail pertahanan, reaction, targeting, posisi dan interaksi status masih TBC. Contoh sandbox tidak menjadi angka balancing.
 
 ## 6. Backlog ilustrasi
 
@@ -138,6 +142,23 @@ Untuk format, status, dan sinkronisasi keputusan, gunakan [Documentation Guide](
 ## 9. Identitas proyek dan publikasi
 
 **TBC · Peluang mendatang.** Logo, banner, dan sampul volume resmi, kemungkinan perubahan judul atau branding, dan kemungkinan rename repositori menunggu keputusan pemilik. Framework situs Compendium dan format artbook menunggu kematangan materi serta keputusan publikasi.
+
+## 10. Echo System
+
+Fondasi [Echo System](../03-arsenal/echo-system.md) dan [ECHO-G01–ECHO-G10](decision-register.md#echo-system) **Approved**. Pertanyaan berikut adalah detail desain dan implementasi, bukan pembukaan kembali fondasi yang disetujui.
+
+| ID | Detail TBC | Dependensi |
+|---|---|---|
+| TBC-ECHO-01 | Milestone kelayakan Triumph/Adversity/Conviction, prioritas pemicu per penerima, cakupan pembentukan | Struktur run, personal objective dan ending |
+| TBC-ECHO-02 | Katalog efek primer/sekunder, durasi, parameter, ability, cap numerik, konflik sesama sekunder | Combat, arsenal dan resource |
+| TBC-ECHO-03 | Solusi debuff, akses yang tidak bergantung RNG, fallback dan syarat konsumsi run-wide/stage | Rute, event, ekonomi dan difficulty |
+| TBC-ECHO-04 | Jenis Remnant, biaya, validitas, prioritas penggantian Residual, konfirmasi Deliberate, commit pada abandon dan konsumsi per jenis | Event, reward dan run lifecycle |
+| TBC-ECHO-05 | Distribusi Remnant per stage, jalur pencarian, respons dan reuse aset | Fogbound Paths dan encounter |
+| TBC-ECHO-06 | Discovery unlock, catatan, spoiler dan tampilan character selection/compendium | UX, event dan content progression |
+| TBC-ECHO-07 | Skema save profile, snapshot, atomicity/idempotensi, pemulihan dan pengujian state | TBC-G14, arsitektur Godot kelak |
+| TBC-ECHO-08 | Scope dan kriteria playtest Echo, interaksi efek, viabilitas zero-Echo | Prototipe combat-first dan run dasar |
+
+Tidak ada perubahan lore canon atau penambahan aturan spiritual. E-04 tidak lagi terbuka mengenai pertemuan fisik protagonis atau kronologi literal antar-run; status ending universal tetap mengikuti canon dan keputusan naratif yang belum ditetapkan.
 
 ---
 
