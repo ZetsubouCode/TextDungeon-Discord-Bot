@@ -23,7 +23,7 @@ Takhta membuka sayembara. Siapa pun yang mampu mengakhiri malapetaka dapat menga
 
 ## The Four Desires
 
-Profil memuat narasi, riwayat, dan catatan desain tiap tokoh. Raden dan Indrayani telah menggunakan narasi terpadu yang disetujui. Pengungkapan tentang lawan terakhir dan hasil perjalanan ditandai sebagai spoiler. Papan di bawah adalah *concept drafts — not final production art*.
+Profil memuat narasi, riwayat, dan catatan desain tiap tokoh. Raden, Indrayani, dan Rastra telah menggunakan narasi terpadu yang disetujui. Pengungkapan tentang lawan terakhir dan hasil perjalanan ditandai sebagai spoiler. Papan di bawah adalah *concept drafts — not final production art*.
 
 | Karakter | Desire dan motivasi | Papan konsep |
 |---|---|---|
@@ -56,7 +56,7 @@ Profil memuat narasi, riwayat, dan catatan desain tiap tokoh. Raden dan Indrayan
 
 [Buka Compendium PDF](exports/Nusantara_Dungeon_Official_Compendium.pdf) untuk membaca enam volume secara offline.
 
-Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung ke [Public Narrative V3](docs/01-world/public-narrative.md), naskah publik dengan narasi Raden dan Indrayani disetujui dan bagian lain masih menunggu persetujuan redaksional. Beberapa bab internal memuat spoiler dan menampilkan peringatan sebelum materi terkait.
+Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung ke [Public Narrative V3](docs/01-world/public-narrative.md), naskah publik dengan narasi Raden, Indrayani, dan Rastra disetujui dan bagian lain masih menunggu persetujuan redaksional. Beberapa bab internal memuat spoiler dan menampilkan peringatan sebelum materi terkait.
 
 | Volume | Isi |
 |---|---|
