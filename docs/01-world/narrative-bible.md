@@ -26,12 +26,12 @@ Dokumen ini adalah referensi internal, bukan naskah yang wajib diperlihatkan kep
 - **TBC — To Be Confirmed / Discussed:** detail yang belum ditetapkan. Usulan di dalamnya bukan canon.
 - **Deprecated / Legacy:** konsep terdahulu yang diganti atau tidak lagi digunakan sebagai fondasi.
 
-Jika naskah publik diduga bertentangan dengan canon, catat perbedaannya untuk peninjauan pemilik proyek. Redaksi V3 dilindungi; narasi terpadu Raden dan Indrayani sudah disetujui pada 29 November 2026, sedangkan bagian lainnya masih menunggu persetujuan. Perubahan redaksi atau canon memerlukan persetujuan eksplisit. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
+Jika naskah publik diduga bertentangan dengan canon, catat perbedaannya untuk peninjauan pemilik proyek. Redaksi V3 dilindungi; narasi terpadu Raden, Indrayani, dan Rastra sudah disetujui pada 29 November 2026, sedangkan bagian lainnya masih menunggu persetujuan. Perubahan redaksi atau canon memerlukan persetujuan eksplisit. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
 
 ### Prinsip penulisan publik
 
 - Cerita utama berdiri sendiri tanpa menjadikan satu playable character sebagai protagonis utama.
-- Profil karakter bergerak menuju Literary Character Biography: Narrative memadukan cerita, psikologi, motif, dan kronologi secara utuh tanpa Deep Dive terpisah; Gameplay membahas desain permainan. Beyond the Veil berada di akhir Narrative dan bersifat opsional. Raden dan Indrayani telah disetujui; profil lain menunggu penyuntingan masing-masing.
+- Profil karakter bergerak menuju Literary Character Biography: Narrative memadukan cerita, psikologi, motif, dan kronologi secara utuh tanpa Deep Dive terpisah; Gameplay membahas desain permainan. Beyond the Veil berada di akhir Narrative dan bersifat opsional. Raden, Indrayani, dan Rastra telah disetujui; profil lain menunggu penyuntingan masing-masing.
 - Informasi yang pemain perlukan harus dapat dipahami tanpa membaca dokumen internal.
 - Misteri disengaja boleh tidak terjawab; kontradiksi sebab-akibat tidak boleh ditutupi dengan label misteri.
 - Detail gameplay dan kemampuan numerik tidak ditetapkan oleh dokumen ini.
@@ -88,7 +88,7 @@ Sumber yang sudah ditetapkan:
 |---|---|---|
 | Raden | Ilmu cahaya kerajaan (Royal Spiritual Arts) | Privilese dan pelatihan |
 | Indrayani | Ilmu spiritual terlarang (Forbidden Spiritual Arts) | Ambisi dan pengetahuan |
-| Rastra | The Mark | Tragedi dan kutukan |
+| Rastra | The Mark | Manifestasi emosi yang melekat pada tubuh; serangan spiritual, regenerasi, corruption |
 | Pandung | Liontin suci (Sacred Heirloom) | Warisan dan kasih sayang |
 
 Cahaya dan ilmu terlarang tidak otomatis menentukan moralitas pemiliknya. Hukum umum tentang akumulasi energi dari emosi, niat, dan tindakan: **TBC**. Kasus minimum liontin Pandung yang mengakumulasi energi positif dari sikap orang tuanya sudah disetujui; jangan menyimpulkan semua benda otomatis memperoleh kekuatan dari emosi.
@@ -127,10 +127,10 @@ Tanggal dan jarak waktu pasti **TBC**. Urutan berikut menjadi batas kontinuitas;
 | The Arrival | LAPAN mendeteksi objek langit tak dikenal yang jatuh di pedalaman Kalimantan. |
 | The Fog | Kabut menutupi lokasi objek, meluas, laporan orang hilang dan manifestasi mulai muncul. |
 | The Disappearances | Tim kepolisian kehilangan kontak dalam operasi pencarian. |
-| The Failed Expedition | NAYAKALARA gagal; Rastra memperoleh The Mark pada tahap akhir dan kembali seorang diri dalam kondisi terguncang. |
+| The Failed Expedition | NAYAKALARA gagal; Rastra terluka ketika terkepung, memperoleh The Mark sebagai manifestasi emosinya, mendapati serangannya efektif dan keluar demi bertahan hidup. Regenerasi memulihkan tubuhnya, tetapi trauma dan corruption mengganggu persepsinya. |
 | The Disgrace | Rastra dipersalahkan, dituduh kehilangan kendali akibat kutukan, dicopot dan disingkirkan; tidak ditahan. |
 | The Royal Decree | Mandala Raya mengumumkan sayembara. |
-| The Four Desires | Raden ditolak dan menyelinap masuk; Indrayani mengejar kemungkinan kekuatan tanpa mendaftar; Rastra kembali atas kehendak sendiri; Pandung mengetahui kemampuan liontinnya di pos sebelum memutuskan ikut sayembara. |
+| The Four Desires | Raden ditolak dan menyelinap masuk; Indrayani mengejar kemungkinan kekuatan tanpa mendaftar; Rastra kembali atas kehendak sendiri demi penebusan dan panggilan pertolongan palsu dari The Mark, bukan sebagai respons terhadap sayembara; Pandung mengetahui kemampuan liontinnya di pos sebelum memutuskan ikut sayembara. |
 | The Dungeon | Perjalanan playable character dimulai selama malapetaka belum berakhir. |
 
 Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter tidak harus masuk bersamaan atau bertemu. Setiap rute merupakan kemungkinan perjalanan tersendiri. [Replay](../03-arsenal/core-gameplay.md#replay-ketidakpastian-dan-durasi) terdiri dari perjalanan independen tanpa kebangkitan atau time loop. Belum ada protagonis atau ending universal. Posisi karakter lain dalam satu rute tetap terbuka.
@@ -142,8 +142,8 @@ Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter
 | Desire | Recognition | Power | Redemption | Freedom |
 | Emosi dominan | Iri hati, amarah terpendam | Keserakahan, obsesi | Rasa bersalah, keputusasaan | Rasa malu, frustrasi |
 | Pendorong | Suksesi dan penolakan | Fenomena spiritual baru | Tragedi ekspedisi dan pengkhianatan | Kemiskinan, rasa muak terhadap diri |
-| Motivasi | Membuktikan kelayakan atas takhta | Menguasai kekuatan di balik kabut | Menyelesaikan misi dan mencari nasib pasukan | Kehidupan tanpa mencuri |
-| Hubungan sayembara | Tidak terdaftar; menyelinap | Tidak terdaftar; tidak peduli hadiah | Kembali atas kehendak sendiri; registrasi TBC jika relevan | Peserta resmi, menginginkan hadiah |
+| Motivasi | Membuktikan kelayakan atas takhta | Menguasai kekuatan di balik kabut | Penebusan dan menyelesaikan misi; panggilan palsu pasukan | Kehidupan tanpa mencuri |
+| Hubungan sayembara | Tidak terdaftar; menyelinap | Tidak terdaftar; tidak peduli hadiah | Kembali atas kehendak sendiri, tidak dipicu sayembara; registrasi TBC jika relevan | Peserta resmi, menginginkan hadiah |
 | Sikap terhadap kerajaan | Merasa diremehkan | Tidak peduli | Merasa dikhianati | Harapan pragmatis |
 | Harga | Kehormatan, nyawa | Kemanusiaan | Kewarasan, identitas | Kesempatan terakhir untuk hidup lebih baik |
 | Hubungan masa lalu | Mengalahkan | Melampaui | Tidak sanggup meninggalkan | Berdamai |
@@ -158,7 +158,7 @@ Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter
 
 ### 5.3 Rastra Sewakotma — The Cursed Survivor
 
-[Profil Rastra Sewakotma](../02-characters/rastra-sewakotma.md) memuat cerita V3 lengkap, epigraf aktif, biografi, dan rincian kekuatan.
+[Profil Rastra Sewakotma](../02-characters/rastra-sewakotma.md) memuat narasi terpadu yang disetujui, epigraf aktif dan canon internal. The Mark lahir dari luapan emosinya di bawah pengaruh kabut saat ia terluka dan terkepung; mekanisme persisnya TBC. Tanda memungkinkan serangan terhadap esensi spiritual dan regenerasi, dengan corruption yang memperburuk persepsi. Ia kembali demi penebusan, dipicu panggilan pertolongan palsu, bukan sayembara atau balas dendam. Nasib objektif prajurit yang hilang tetap terbuka.
 
 ### 5.4 Pandung Cora — The Reluctant Thief
 
@@ -200,7 +200,7 @@ Bagi Indrayani, menjadi monster mungkin sebuah pencapaian. Bagi Rastra, menjadi 
 
 ### 7.1 Aturan (Approved)
 
-Kabut mampu memanifestasikan ingatan, ketakutan, kepercayaan, trauma, kebencian, obsesi, serta keinginan manusia menjadi entitas dengan konsekuensi nyata. Manifestasi tidak sekadar halusinasi. Asal ontologis kabut dan apakah sebagian entitas berkaitan dengan makhluk spiritual yang sudah ada tetap misteri.
+Kabut mampu memanifestasikan ingatan, ketakutan, kepercayaan, trauma, kebencian, obsesi, serta keinginan manusia menjadi fenomena dengan konsekuensi nyata, termasuk entitas. Kasus khusus yang disetujui: The Mark lahir dari emosi Rastra dan melekat pada tubuhnya. Tidak berarti setiap emosi ekstrem menghasilkan kekuatan; syarat, mekanisme, dan generalisasi manifestasi melekat tetap TBC. Gangguan persepsi akibat The Mark bukan bukti adanya entitas atau panggilan nyata. Manifestasi tidak sekadar halusinasi. Asal ontologis kabut dan apakah sebagian entitas berkaitan dengan makhluk spiritual yang sudah ada tetap misteri.
 
 - **Collective Manifestation:** bersumber pada cerita, kepercayaan, dan ketakutan kolektif. Folklor daerah lain dapat hadir karena dibawa masyarakat, pendatang, atau orang yang memasuki kawasan, tetapi roster tidak wajib mencakup semua folklor Nusantara.
 - **Personal Manifestation:** bersumber pada kesadaran, trauma atau hasrat seorang individu. Entitas merepresentasikan persepsi karakter, bukan kebenaran objektif atau otomatis arwah asli.
