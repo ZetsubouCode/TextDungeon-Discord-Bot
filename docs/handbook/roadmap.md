@@ -13,7 +13,7 @@ Nusantara Dungeon berada pada tahap **pre-production**. Game standalone direncan
 | Game identity and core gameplay | G01–G12 **Approved** | Fondasi tercatat di [The Arsenal](../03-arsenal/README.md) dengan rincian mekanik tetap terbuka. |
 | Documentation design | D01–D09 **Approved** | Terapkan struktur dan tata kelola dalam Compendium, Handbook, dan README. |
 | Repository documentation update | Selesai dan tervalidasi secara lokal | Compendium, Handbook, dan README telah diperiksa untuk tautan, canon, ID, serta integritas pemindahan. |
-| Combat System & Arsenal Building | Pembahasan berikutnya | Gunakan fondasi G01–G12 untuk membahas giliran, aksi, senjata, dan pertanyaan yang harus dijawab prototipe. |
+| Combat System & Arsenal Building | Dalam pembahasan · empat keputusan Approved parsial | [Combat Foundation Round 1](../03-arsenal/core-gameplay.md#combat-foundation--round-1) mencatat arah fase, akses aksi senjata, pertahanan dan targeting. Action economy, swap, pengulangan, intent dan randomness masih TBC; desain final dan implementasi belum disetujui. |
 | Character-specific mechanics | Direncanakan | Setelah dasar combat tersedia, uji cara trade-off tiap karakter memengaruhi keputusan. |
 | Dungeon & encounter design | Direncanakan | Jabarkan Fogbound Paths, distribusi encounter, hadiah, dan pacing dengan dasar combat yang jelas. |
 | Bestiary & bosses | Direncanakan | Riset folklor dan cocokkan rancangan lawan dengan kebutuhan combat serta batas manifestasi. |
