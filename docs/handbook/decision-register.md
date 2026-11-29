@@ -56,6 +56,16 @@ Register ini mencatat persetujuan dan alasannya. Rincian berlaku dari bab yang m
 
 Prosedur pelaksanaan ada pada [Standar narasi dan PDF](documentation-guide.md#standar-narasi-dan-pdf).
 
+## N01–N23 · Penyajian karakter
+
+**Approved · 29 November 2026.** Narasi dan gameplay dipisahkan berdasarkan perspektif pembaca; Story dan Deep Dive dilebur melalui penyuntingan, bukan concatenation otomatis. Public Narrative menjadi sumber prosa yang dilindungi. Pertahankan substansi canon, gaya biografi sastra yang informatif dan sedikit puitis, nuansa karakter, narasi yang tidak dibatasi panjang artifisial, dan desain visual PDF. Gameplay yang belum disetujui tetap Proposed; catatan internal tetap tersedia. Gunakan narrative summary, direct dan indirect characterization secara seimbang, hindari dramatisasi dan repetisi antarvolume, hormati persepsi subjektif karakter, dan tempatkan Beyond the Veil di akhir Narrative sebagai bacaan opsional.
+
+**Raden Mandala · Approved:** redaksi Iteration II dengan tiga kalimat yang ditolak dihapus, paragraf penolakan dan masuk diam-diam direvisi sesuai persetujuan terakhir, serta paragraf tentang mahkota sebagai hadiah dihapus. Lingkungan istana tidak mempercayainya; kakaknya masih peduli dengan tulus. Raden memiliki kemampuan spiritual baik tetapi naif dan petty dalam cara menilai pengakuan dan suksesi. Tidak mendaftar dan tidak mengejar hadiah tetap canon. [Sumber prosa](../01-world/public-narrative.md#raden-mandala) · [Profil dan fakta internal](../02-characters/raden-mandala.md).
+
+Prinsip editorial yang ditegaskan pemilik: hindari penjelasan berlebihan dan hubungan sebab-akibat tanpa dasar; berikan ruang bagi pembaca untuk memahami implikasi sendiri. Paragraf perlu mengembangkan konteks, bukan mengulang motivasi. Fakta internal tidak harus semuanya disebut eksplisit di prosa publik. N24–N33 merupakan usulan penomoran/formalisasi prinsip tersebut, bukan persetujuan terpisah terhadap tiap ID.
+
+Penerapan profil lain menunggu persetujuan naskah masing-masing. Tidak ada perubahan gameplay atau ending.
+
 ## Canon naratif yang diwarisi
 
 > **Peringatan spoiler:** Bagian ini merujuk pada keputusan dunia, manifestasi akhir, dan resolusi karakter.
