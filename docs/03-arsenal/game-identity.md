@@ -6,7 +6,7 @@
 
 Di balik kabut, memahami senjata sama pentingnya dengan menemukan senjata baru. Pemain membawa satu dari empat karakter, membaca jalan yang mulai tersingkap, dan menyusun arsenal untuk menghadapi ancaman yang semakin pribadi. Setiap pilihan membawa harga yang berbeda bagi karakter yang menjalaninya.
 
-Nusantara Dungeon adalah **single-player, supernatural, turn-based arsenal-building roguelite** berlatar alternate-history Nusantara. *The Price of Desire* menyatukan empat kemungkinan perjalanan independen dalam malapetaka yang sama. Target satu run sukses lengkap adalah **40–60 menit**, dengan rute Fogbound Paths dan meta progression melalui pengetahuan dan akses konten.
+Nusantara Dungeon adalah **single-player, supernatural, turn-based arsenal-building roguelite** berlatar alternate-history Nusantara. *The Price of Desire* menyatukan empat kemungkinan perjalanan independen dalam malapetaka yang sama. Target satu run sukses lengkap adalah **40–60 menit**, dengan rute Fogbound Paths dan meta progression melalui pengetahuan dan akses konten. [Echo System](echo-system.md) merupakan desain gameplay yang disetujui untuk variasi antar-run melalui antitesis, tanpa mengganti empat pilar atau mewajibkan peningkatan statistik permanen.
 
 <p align="center"><img src="../../assets/branding/the-price-of-desire.svg" width="400" alt="Ornamen garis emas dengan wajik di tengah"></p>
 
@@ -34,16 +34,16 @@ Hadiah dan encounter seharusnya memberi alasan untuk membaca situasi, mengubah r
 
 | ID | Arah yang disetujui | Batas desain |
 |---|---|---|
-| G01 | **Turn-based Arsenal Roguelite** | Single-player supernatural dungeon crawler dengan strategi berbasis senjata. Algoritme giliran masih TBC. |
+| G01 | **Turn-based Arsenal Roguelite** | Single-player supernatural dungeon crawler dengan strategi berbasis senjata. Player–Enemy Phase disetujui (COMBAT-A2); detail algoritme giliran masih TBC. |
 | G02 | **Empat pilar gameplay** | Master Your Arsenal, Every Power Has a Price, The Dungeon Knows You, dan Decisions Over Repetition menjadi dasar evaluasi desain. |
 | G03 | **Fogbound Paths (hybrid)** | Peta node bercabang berpadu dengan pilihan encounter berurutan dan informasi yang terungkap bertahap. Graf, jarak pandang, dan backtracking masih TBC. |
 | G04 | **Target run 40–60 menit** | Target untuk satu run sukses lengkap. Durasi aktual perlu diuji. Rekomendasi compact run 20–35 menit berstatus Deprecated. |
-| G05 | **Senjata aktif dengan beberapa aksi** | Senjata memberi aksi yang dapat digunakan kembali. Jumlah aksi, biaya swap, batas, dan ketersediaannya masih TBC. |
+| G05 | **Senjata aktif dengan beberapa aksi** | Senjata memberi aksi yang dapat digunakan kembali. Hanya aksi senjata aktif disetujui (COMBAT-A3); jumlah aksi, biaya swap, batas, dan detail ketersediaannya masih TBC. |
 | G06 | **Progresi hybrid dengan penekanan horizontal** | Perluas opsi dan sinergi dengan pertumbuhan daya yang terukur. Hindari penggantian linear wajib dan inflasi statistik. |
 | G07 | **Selective rewards** | Hadiah melibatkan pilihan dan biaya peluang. Jumlah opsi, pool, kemungkinan melewati hadiah, pemulihan, dan distribusi masih TBC. |
 | G08 | **Harga khusus per karakter** | Trade-off mencerminkan hasrat tiap karakter. Passive dan resource final masih TBC. Meter corruption bersama tidak diwajibkan. |
-| G09 | **Content & knowledge unlock** | Meta progression memperluas opsi dan pemahaman pemain, tanpa grinding statistik permanen. Syarat dan cakupan unlock masih TBC. |
-| G10 | **Perjalanan independen tanpa time loop** | Gagal dan bermain ulang tidak memerlukan kebangkitan atau perjalanan waktu. Tidak ada satu rute menang universal. Retensi data dan retreat masih TBC. |
+| G09 | **Content & knowledge unlock** | Meta progression memperluas opsi dan pemahaman pemain, tanpa grinding statistik permanen. Fondasi Echo telah disetujui; syarat dan cakupan unlock spesifik masih TBC. |
+| G10 | **Perjalanan independen tanpa time loop** | Gagal dan bermain ulang tidak memerlukan kebangkitan atau perjalanan waktu. Tidak ada satu rute menang universal. Echo mempertahankan independensi cerita; aturan retensi Echo disetujui, detail penyimpanan dan retreat masih TBC. |
 | G11 | **Randomness terutama di encounter, hadiah, dan build** | Ketidakpastian terukur dan aturan combat terbaca. Variasi damage, visibilitas intent, seed, dan implementasi RNG masih TBC. |
 | G12 | **Prototipe satu karakter, combat-first** | Validasi inti combat mendahului produksi empat karakter lengkap. Pilihan karakter, jumlah konten, waktu, dan spesifikasi prototipe masih TBC. |
 
