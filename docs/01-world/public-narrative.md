@@ -9,7 +9,7 @@
 *The Price of Desire*
 
 **Public Narrative — V3.0**  
-Bahasa: Indonesia · Status: narasi Raden disetujui 29 November 2026; bagian lain masih calon naskah publik.
+Bahasa: Indonesia · Status: narasi Raden dan Indrayani disetujui 29 November 2026; bagian lain masih calon naskah publik.
 
 ---
 
@@ -89,21 +89,21 @@ Dengan mempertaruhkan nyawa dan kehormatannya, Raden membawa ilmu cahaya yang di
 
 Di antara pegunungan Jayawijaya, nama Indrayani pernah diucapkan dengan penuh harapan oleh mereka yang tidak lagi dapat ditolong dengan cara biasa.
 
-Kini, nama yang sama tercantum dalam daftar buronan.
+Kemahirannya dalam ilmu spiritual memungkinkan Indrayani menangani berbagai fenomena supernatural yang berada di luar kemampuan praktisi lain. Keberhasilannya dalam menolong masyarakat perlahan mengangkat namanya menjadi praktisi spiritual paling dihormati di kawasan tersebut.
 
-Bagi seorang praktisi spiritual yang telah lama melampaui batas ilmu sesamanya, perbedaan antara ilmu suci dan ilmu terlarang tak lebih dari keberanian untuk mempelajarinya. Orang-orang yang mempercayakan hidup mereka kepadanya kelak menjadi bagian dari sebuah ritual yang tak pernah seharusnya dilakukan.
+Pujian yang diterimanya selama bertahun-tahun perlahan mengubah cara Indrayani memandang dirinya. Penghormatan yang semula lahir dari rasa syukur masyarakat mulai dianggapnya sebagai sesuatu yang sudah sepantasnya ia terima. Ia bahkan mulai memandang dirinya sebagai sosok ilahi, meskipun kekuatan yang dimilikinya masih jauh dari kuasa yang ia yakini pantas dimilikinya.
 
-Ketika pihak berwenang menemukan tempat ritual tersebut, Indrayani telah menghilang. Yang tersisa hanyalah para korban dan jejak praktik spiritual yang tak mampu mereka pahami.
+Ketidakpuasan terhadap keterbatasan tersebut mendorong Indrayani mendalami berbagai praktik spiritual terlarang, termasuk ilmu yang memungkinkannya mengambil energi spiritual dari makhluk lain. Baginya, perbedaan antara ilmu suci dan ilmu terlarang tak lebih dari keberanian untuk mempelajarinya.
 
-Kalimantan semula hanyalah tempat persembunyian. Hingga sesuatu jatuh dari langit dan kabut mulai menampakkan fenomena yang membuat seluruh pencapaiannya terasa begitu kecil.
+Dengan memanfaatkan kepercayaan yang telah diperolehnya selama bertahun-tahun, Indrayani menjadikan orang-orang yang datang untuk meminta pertolongan sebagai tumbal dalam ritual peningkatan kekuatan spiritualnya. Namun, seiring meningkatnya ambisi Indrayani, laporan mengenai orang-orang yang tidak pernah kembali setelah mengunjunginya mulai bermunculan. Jumlah laporan yang terus bertambah akhirnya mendorong pihak berwenang untuk melakukan penyelidikan.
 
-Di perbatasan kabut, Indrayani mengenali gejala spiritual yang tak pernah ia saksikan dalam seluruh pencariannya. Kisah-kisah yang selama ini hanya berbisik di telinga manusia kini memperoleh wujud. Jika sesuatu di dalamnya mampu melakukan hal semacam itu, kemungkinan apa lagi yang tersimpan di sana?
+Penyelidikan tersebut membawa mereka ke sebuah tempat ritual. Jasad para korban telah dibaringkan mengelilingi altar dalam pola yang nyaris simetris. Kepala-kepala yang terpisah dari tubuhnya ditempatkan pada setiap sudut altar, membentuk bagian dari susunan ritual. Di rak-rak kayu, bola mata, ruas-ruas jari, dan potongan organ disimpan dalam wadah kaca yang dikelompokkan menurut jenisnya, berdampingan dengan perlengkapan ritual dan catatan penelitian. Tidak jauh dari altar, sesosok jasad terbaring dengan rongga perut terbuka, di samping beberapa wadah kaca yang masih kosong.
 
-Ketika orang-orang berusaha menjauh dari kabut, Indrayani justru mendekatinya. Ia tak pernah menyerahkan namanya kepada petugas sayembara.
+Indrayani sendiri telah melarikan diri ke pedalaman Kalimantan. Luasnya wilayah dan perbedaan yurisdiksi memungkinkannya hidup jauh dari pengejaran pihak berwenang.
 
-Kerajaan menginginkan akhir dari fenomena itu.
+Kemunculan kabut di Kalimantan mempertemukan Indrayani dengan fenomena spiritual yang belum pernah dijumpainya. Makhluk-makhluk yang selama ini hanya hidup dalam cerita rakyat kini memperoleh wujud di hadapannya. Matanya terbelalak, mengamati setiap manifestasi tanpa mampu mengalihkan pandangannya. Perlahan, kedua sudut bibirnya terangkat, hingga senyum lebar menghiasi wajahnya.
 
-Indrayani menginginkan awal dari sesuatu yang jauh lebih besar.
+Dengan senyum yang belum juga sirna dari wajahnya, Indrayani merentangkan kedua tangannya dan melangkah menyongsong kabut, seolah sedang menyambut sebuah anugerah.
 
 *Knowledge without restraint. Ambition without end.*
 
