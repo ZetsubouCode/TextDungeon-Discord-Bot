@@ -55,8 +55,8 @@ Letakkan peringatan spoiler sebelum pengungkapan atau tautan yang mengarah langs
 
 [D10–D15](decision-register.md#d10d15) melindungi prosa, kelengkapan bab, klasifikasi spoiler, dan kesinambungan canon.
 
-- Keenam bagian Public Narrative V3 mempertahankan kata, tanda baca, kutipan, penekanan, dan urutan paragraf. Perubahan apa pun pada prosa yang dilindungi memerlukan persetujuan eksplisit. V3 tetap draf kandidat. Catat dugaan konflik untuk peninjauan sebelum menyunting naskah atau canon.
-- Profil mempertahankan salinan turunan identitas dan cerita V3 di antara penanda `GENERATED V3`. Sunting prosa di sumber V3 setelah persetujuan, lalu jalankan sinkronisasi. Ubah bagian biografi dan analisis di profil pemilik topik.
+- Keenam bagian Public Narrative V3 mempertahankan kata, tanda baca, kutipan, penekanan, dan urutan paragraf. Perubahan apa pun pada prosa yang dilindungi memerlukan persetujuan eksplisit. Narasi keempat protagonis telah disetujui; bagian dunia V3 yang belum difinalisasi tetap draf kandidat. Catat dugaan konflik untuk peninjauan sebelum menyunting naskah atau canon.
+- Profil mempertahankan salinan turunan identitas dan cerita V3 di antara penanda `GENERATED V3`. Sunting prosa di sumber V3 setelah persetujuan, lalu jalankan sinkronisasi. Pertahankan fakta canon internal di profil pemilik topik, terpisah dari prosa publik; jangan menerbitkan ulang sebagai Deep Dive apabila sudah dilebur.
 - Manifest PDF memilih bagian pembaca secara eksplisit. Bagian terpilih diterbitkan utuh dan paragraf baru ikut terbit. Pisahkan catatan administratif, teknis, historis, dan pengungkapan dari bagian tersebut pada batas heading yang jelas. Pertahankan semua pembatas fakta, usulan, dan perkara yang masih terbuka.
 - Pagination mengikuti naskah. Periksa awal dan lanjutan profil, tabel, kutipan pendek, papan konsep, halaman peringatan, serta tautan internal. Bandingkan bagian naratif di HTML dan PDF dengan sumber, termasuk penekanan, slogan dan motto. Periksa juga kecocokan salinan turunan sebelum publikasi.
 
@@ -68,6 +68,14 @@ python tools/compendium/build.py --sync-mirrors
 ```
 
 `--check-mirrors` hanya membaca. `--sync-mirrors` hanya memperbarui isi daerah bertanda. Build PDF memeriksa drift dan berhenti jika salinan berbeda.
+
+### Literary Character Biography
+
+- Narrative merupakan biografi sastra yang informatif, mengalir, elegan, dan sedikit puitis; bukan cerpen, bukan daftar sifat. Gunakan narrative summary, direct/indirect characterization, hubungan sebab-akibat yang berdasar, serta simbolisme selektif.
+- Fokus pada karakter: jangan mengulang peristiwa dunia yang sudah dijelaskan di Volume I. Percayai pembaca; hindari redundansi semantik, penjelasan kesimpulan yang sudah tersirat, dan pengulangan motivasi. Jangan membuat implikasi canon baru demi transisi atau kalimat dramatis. Simpan fakta implisit di referensi internal.
+- Letakkan Beyond the Veil sebagai bacaan opsional di ujung Narrative, sebelum Gameplay. Markdown menggunakan details; PDF menggunakan tautan buka/lewati ke halaman spoiler terpisah dan kembali ke Gameplay, bukan kontrol collapse yang bergantung PDF reader. Pertahankan desain PDF yang ada. Keempat protagonis menggunakan format ini.
+- **Balanced Exposition & Implication (Approved, 29 November 2026):** jelaskan langsung fakta, latar belakang, aturan dunia, dan hubungan sebab-akibat yang belum diketahui pembaca. Gunakan citraan konkret, tindakan, ekspresi, dan gestur untuk memperlihatkan keadaan, sifat dan emosi yang dapat disimpulkan pembaca. Hindari mengulang makna sebelum atau sesudah deskripsi yang efektif. Jangan memaksakan show, don't tell: konteks deskriptif dan simbolisme yang memperkaya makna tetap penting. Periksa setiap detail terhadap kronologi dan canon; jangan mengisi kekosongan dengan klaim baru tanpa persetujuan. Sesuaikan proporsi teknik dengan karakter. Contoh: hukum suksesi Raden dijelaskan langsung; keadaan tempat ritual dan reaksi Indrayani terhadap kabut memperlihatkan makna melalui deskripsi dan gestur, tanpa narator mendikte kesimpulan.
+- Gameplay membahas pengalaman bermain dan membedakan arah yang telah disetujui dari gagasan Proposed atau TBC. Art & Character Design tetap tersedia.
 
 ## Struktur dan penamaan
 
@@ -88,6 +96,7 @@ Keputusan eksplisit terbaru pemilik adalah otoritas tertinggi. Bab pemilik memua
 | Prosa cerita publik, slogan aktif, judul dan motto V3 | [Public Narrative](../01-world/public-narrative.md) | Profil memuat salinan turunan verbatim. PDF mengambil langsung dari V3. README proyek memberi pengantar ringkas. |
 | Identitas game, pilar, G01–G12 | [Game Identity](../03-arsenal/game-identity.md) | Register memberi indeks, alasan, dan riwayat. |
 | Loop, progresi, hadiah, dan kebijakan replay | [Core Gameplay](../03-arsenal/core-gameplay.md) | Game Identity merangkum landasannya. |
+| Echo System, matriks Influence, Remnants, Discovery, lifecycle dan batas lintas run | [Echo System](../03-arsenal/echo-system.md) | Core Gameplay memberi ringkasan; Register mengindeks persetujuan; canon antitesis tetap di Narrative Bible. |
 | Konsep rute | [Fogbound Paths](../05-dungeon/fogbound-paths.md) | Core Gameplay menautkan pembahasan rute. |
 | Canon tiga stage dan implikasi desain | [Narrative Bible](../01-world/narrative-bible.md#72-perkembangan-tiga-stage-arah-naratif-disetujui) untuk canon · [Stage Design](../05-dungeon/stage-design.md) untuk implikasi | Indeks meringkas perkembangan. |
 | Detail papan konsep serta arah seni bersama | [Profil karakter](../02-characters/README.md) dan [Art Direction](../06-art-and-design/art-direction.md) | README dan indeks memberi tautan pratinjau. |
