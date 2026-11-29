@@ -20,7 +20,7 @@ Cerita V3 lengkap, profil canon, papan konsep **Draft**, dan gagasan gameplay **
 
 ### III · [The Arsenal](03-arsenal/README.md)
 
-Identitas game dan putaran keputusan dari satu giliran hingga satu run. Fondasi **Approved**. Combat dan aturan senjata terperinci masih **TBC**.
+Identitas game dan putaran keputusan dari satu giliran hingga satu run. Fondasi **Approved**. [Echo System](03-arsenal/echo-system.md) berstatus **Approved Game Design**; combat, aturan senjata dan detail efek masih **TBC**.
 
 ### IV · [The Manifestations](04-manifestations/README.md)
 
