@@ -9,7 +9,7 @@
 *The Price of Desire*
 
 **Public Narrative — V3.0**  
-Bahasa: Indonesia · Status: narasi Raden dan Indrayani disetujui 29 November 2026; bagian lain masih calon naskah publik.
+Bahasa: Indonesia · Status: narasi Raden, Indrayani, dan Rastra disetujui 29 November 2026; bagian lain masih calon naskah publik.
 
 ---
 
@@ -116,25 +116,45 @@ Dengan senyum yang belum juga sirna dari wajahnya, Indrayani merentangkan kedua 
 
 > Semua telah direnggut dariku. Jika menjadi monster adalah harga yang perlu kubayar, kenapa aku harus takut?
 
-Tidak pernah sekalipun Rastra Sewakotma membayangkan bahwa ia akan kembali dari sebuah misi seorang diri.
+Rastra Sewakotma mengenal orang-orang di bawah komandonya lebih dari sekadar nama yang tercantum dalam daftar personel.
 
-Sebagai komandan NAYAKALARA, ia terbiasa memimpin orang-orang yang mempercayakan nyawa mereka kepadanya. Namun, di balik kabut Kalimantan, ia menemukan korban-korban yang telah kehilangan bentuk kemanusiaannya dan makhluk-makhluk yang tak dapat dilukai oleh persenjataan terbaiknya.
+Bertahun-tahun menjalani berbagai operasi bersama telah membangun hubungan yang melampaui hierarki kepangkatan. Sebagai komandan NAYAKALARA, Rastra memahami kemampuan dan keterbatasan setiap anggota pasukannya. Kepercayaan yang mereka berikan kepadanya tumbuh dari pengalaman panjang di bawah kepemimpinannya.
 
-Sebagian anggota pasukannya ia saksikan gugur. Sebagian lainnya hanya meninggalkan suara terakhir dari balik perangkat komunikasi. Ketika suara-suara itu lenyap, Rastra bahkan tak lagi mengetahui ke arah mana ia harus mencari mereka.
+Setelah hilangnya kontak dengan sejumlah personel kepolisian yang dikerahkan ke kawasan terdampak di Kalimantan, kerajaan menugaskan NAYAKALARA untuk melanjutkan operasi pencarian sekaligus menyelidiki ancaman yang berada di balik kabut. Rastra memimpin ekspedisi tersebut bersama pasukan yang telah dipersiapkan untuk menghadapi berbagai kemungkinan ancaman.
 
-Ingatan mengenai saat-saat berikutnya terputus. Yang ia ingat ketika tersadar adalah sebuah tanda asing pada tubuhnya—*The Mark*—dan untuk pertama kalinya, serangannya mampu melukai makhluk yang sebelumnya tak tersentuh. Dengan kekuatan yang tak ia pahami itu, Rastra berhasil keluar dari kabut. Seorang diri.
+Di tengah pencarian, mereka menemukan sejumlah sosok dengan pakaian manusia yang masih melekat pada tubuh-tubuh dengan bentuk yang tidak lagi menyerupai manusia. Beberapa di antaranya memiliki persendian yang tertekuk ke arah yang berlawanan, sementara sosok lainnya bergerak dengan anggota tubuh yang tidak semestinya mereka miliki. Di antara barang-barang yang berserakan di sekitar mereka, terdapat tanda pengenal milik personel kepolisian yang sedang dicari.
 
-Ia pulang membawa sebuah laporan, tetapi tanda yang tampak pada tubuhnya justru menjadi alasan untuk meragukan setiap kata yang ia ucapkan. Di lingkungan istana, beredar tuduhan bahwa kutukan itulah yang membuatnya menghabisi pasukannya sendiri.
+Ketika pasukannya mulai berhadapan dengan berbagai entitas yang menghuni kawasan tersebut, tembakan yang dilepaskan hanya mampu merusak sebagian wujud fisik mereka. Makhluk-makhluk yang telah dihujani peluru kembali bergerak dan menerjang para prajurit. Bahkan setelah persenjataan yang mereka bawa dikerahkan, serangan para entitas tidak kunjung mereda.
 
-Tak seorang pun mampu membuktikannya. Kerajaan tetap merenggut pangkatnya dan menyingkirkannya dari NAYAKALARA.
+Rastra menyaksikan sebagian prajuritnya gugur sementara serangan dari berbagai penjuru terus memecah formasi pasukannya. Teriakan meminta pertolongan bersahutan dengan laporan melalui perangkat komunikasi yang semakin sulit dipahami. Di antara suara tembakan dan jeritan para prajurit, satu demi satu suara yang dikenalnya terputus.
 
-Tak lama kemudian, takhta menjanjikan segala sesuatu kepada siapa pun yang mampu menyelesaikan misi yang telah membuatnya kehilangan segalanya.
+Dengan tangan yang mulai gemetar, Rastra berulang kali menekan tombol komunikasi dan memanggil anggota pasukannya. Ia menoleh ke setiap arah datangnya suara, tetapi sosok-sosok yang bermunculan dari balik kabut bukan lagi orang-orang yang dicarinya. Perintah yang semula disampaikan dengan tegas perlahan berubah menjadi teriakan yang tak kunjung memperoleh jawaban.
 
-Sementara itu, setiap kali Rastra menggunakan kekuatan tanda tersebut, suara-suara yang ditinggalkannya di dalam kabut terdengar semakin jelas.
+Pandangan Rastra mulai kehilangan fokus. Jemarinya mencengkeram perangkat komunikasi sementara teriakannya semakin tidak beraturan. Di tengah kesadarannya yang mulai memudar, salah satu entitas berhasil menembus pertahanannya dan menusuk tubuhnya.
 
-Rastra kembali mempersiapkan persenjataannya.
+Ingatan mengenai apa yang terjadi setelahnya hanya tersisa dalam potongan-potongan yang samar. Di antara rasa sakit dan luapan emosi yang menguasainya, sebuah tanda asing mulai terbentuk pada tubuh Rastra.
 
-Ia tidak lagi memiliki perintah untuk dipatuhi, pangkat untuk dipertahankan, ataupun kerajaan untuk dilayani.
+Ketika kesadarannya berangsur kembali, Rastra secara naluriah berusaha melepaskan diri dari makhluk yang telah melukainya. Dengan amarah yang masih menguasainya, ia mengarahkan senjatanya kepada makhluk tersebut dan melepaskan tembakan. Namun, kali ini makhluk itu menjerit kesakitan sebelum akhirnya tersungkur di hadapannya.
+
+Rastra menatap makhluk tersebut, menunggu tubuhnya kembali bergerak sebagaimana yang telah berkali-kali disaksikannya sepanjang ekspedisi. Makhluk itu tidak pernah bangkit kembali.
+
+Belum sempat memahami apa yang baru saja terjadi, Rastra mendapati semakin banyak sosok bermunculan dari berbagai penjuru. Dengan satu tangan menekan luka pada tubuhnya, ia mengangkat kembali senjatanya dan berjuang menembus kepungan hingga akhirnya berhasil keluar dari kabut.
+
+Luka yang dibawa Rastra perlahan menutup dengan sendirinya. Tanda asing pada tubuhnya, yang kemudian dikenal sebagai *The Mark*, tidak hanya memungkinkan serangannya melukai entitas supernatural, tetapi juga memberikan kemampuan regenerasi yang melampaui kemampuan tubuh manusia.
+
+Namun, setiap kali tanda tersebut bereaksi selama pemulihannya, suara-suara dari ekspedisi itu kembali terdengar. Teriakan meminta pertolongan, panggilan melalui perangkat komunikasi, dan suara para prajurit yang memanggilnya semakin sulit dibedakan dari suara-suara di sekitarnya.
+
+Ketika memberikan laporan mengenai ekspedisi Kalimantan, Rastra beberapa kali kehilangan alur kesaksiannya. Tatapannya sesekali beralih ke arah yang tidak menarik perhatian seorang pun di ruangan tersebut. Ia mampu menjelaskan bagaimana pasukannya tercerai-berai, tetapi tidak mampu memberikan kesaksian yang utuh mengenai peristiwa setelah kemunculan tanda pada tubuhnya.
+
+Kondisi Rastra dan keberadaan The Mark menjadi dasar bagi pihak kerajaan untuk meragukan kesaksiannya. Beredar tuduhan bahwa kekuatan supernatural tersebut telah merenggut kendali Rastra atas dirinya sendiri dan menyebabkannya menghabisi pasukannya.
+
+Meskipun tuduhan tersebut tidak pernah terbukti, Rastra kehilangan pangkat dan kedudukannya di NAYAKALARA. Pengabdian yang telah ia berikan selama bertahun-tahun berakhir dengan namanya tercemar oleh kematian orang-orang yang selama ini menjadi tanggung jawabnya.
+
+Suara-suara yang selama ini menghantui Rastra perlahan mulai terdengar semakin nyata. Di antara penggalan percakapan dan teriakan yang dikenalnya, terdengar sebuah panggilan meminta pertolongan. Rastra sontak meraih perangkat komunikasinya dan mencoba menjawab panggilan tersebut, meskipun perangkat itu bahkan tidak sedang menyala.
+
+Rastra kembali mempersiapkan persenjataannya, mengandalkan kekuatan yang tidak dimilikinya ketika pertama kali memasuki kabut.
+
+Kali ini, tidak ada perintah dari kerajaan yang harus ia patuhi.
 
 Namun, masih ada sebuah misi yang belum selesai.
 
