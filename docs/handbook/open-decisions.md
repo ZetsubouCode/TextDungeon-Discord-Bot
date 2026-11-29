@@ -41,9 +41,9 @@ Semua nama, judul, motivasi, slogan aktif dan asal kekuatan mengikuti [profil ka
 | S-01 | Rastra | Lokasi The Mark: wajah atau punggung tangan | Sebelum ilustrasi utama; prioritas tinggi |
 | S-02 | Rastra | Bentuk, warna, motif, kemungkinan menjalar dari tangan ke wajah | Sebelum concept art/efek; penyebaran belum canon |
 | S-03 | Rastra | Seragam/perlengkapan NAYAKALARA dan pakaian setelah diberhentikan | Sebelum ilustrasi utama |
-| S-04 | Rastra | Asal persis The Mark, celah ingatan dan kebenaran tuduhan | Dapat tetap menjadi misteri; tuduhan tidak boleh dinyatakan terbukti |
-| S-05 | Rastra | Apakah ia meragukan ingatan sendiri; status hukum formal tuduhan | Bila diperlukan; tidak ditahan adalah keputusan aktif |
-| S-06 | Rastra | Visual corruption dan pengaruhnya terhadap combat | Saat character/combat design |
+| S-04 | Rastra | Mekanisme persis The Mark (asal manifestasi emosi sudah disetujui), celah ingatan dan kebenaran tuduhan | Dapat tetap menjadi misteri; tuduhan tidak boleh dinyatakan terbukti |
+| S-05 | Rastra | Derajat keraguan atas ingatan sendiri; status hukum formal dan motivasi politik spesifik tuduhan | Bila diperlukan; tidak ditahan adalah keputusan aktif |
+| S-06 | Rastra | Batas/laju regenerasi, visual corruption dan penerjemahan kedua efek ke combat | Saat character/combat design |
 | S-07 | Rastra | Nasib anggota yang hilang, akhir kutukan, status registrasi | Opsional; bila relevan dengan ending |
 | P-01 | Pandung | Bentuk, material, motif dan warna liontin | Sebelum ilustrasi utama; prioritas tinggi |
 | P-02 | Pandung | Rupa, pakaian, visual dual dagger | Sebelum ilustrasi utama |
