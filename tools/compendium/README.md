@@ -4,34 +4,42 @@ Edisi pembaca terbit di [exports/Nusantara_Dungeon_Official_Compendium.pdf](../.
 
 ## Penyiapan Windows
 
-Gunakan Python 3.10 atau lebih baru dan Pango 64-bit. Jika Pango belum tersedia, ikuti bagian Windows pada [panduan instalasi WeasyPrint](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#windows). Dengan MSYS2, jalankan ini sekali di shell **MSYS2 UCRT64**.
+Jika `.venv` sudah disiapkan, langsung ikuti langkah rebuild. Untuk checkout baru, gunakan Python x64 3.10 atau lebih baru dan Pango 64-bit. Ikuti bagian Windows pada [panduan instalasi WeasyPrint 68.0](https://doc.courtbouillon.org/weasyprint/v68.0/first_steps.html#windows). Jika menggunakan MSYS2, jalankan ini sekali di shell **MSYS2 UCRT64**.
 
 ```sh
 pacman -S mingw-w64-ucrt-x86_64-pango
 ```
 
-Dari PowerShell di root repositori, buat lingkungan Python dan pasang dependensi. Sesuaikan lokasi DLL jika MSYS2 dipasang di lokasi lain.
+Dari PowerShell di root repositori, buat lingkungan Python dan pasang dependensi.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r tools/compendium/requirements.txt
-$env:WEASYPRINT_DLL_DIRECTORIES = 'C:\msys64\ucrt64\bin'
-.\.venv\Scripts\python.exe -m weasyprint --info
 ```
 
-Build edisi ini diverifikasi langsung di Windows x64 dengan Python 3.11.0, WeasyPrint 68.0, dan Pango 1.56.4 dari paket Windows resmi WeasyPrint. Fontconfig pada lingkungan uji diarahkan ke folder font Windows. Jalur instalasi MSYS2 di atas mengikuti panduan resmi. Di Linux atau macOS dengan Pango dan Fontconfig yang sudah tersedia, pasang berkas dependensi yang sama dalam virtual environment dan jalankan dengan Python dari lingkungan tersebut.
+`rebuild.ps1` menguji apakah WeasyPrint bisa memuat DLL sebelum merender PDF. Skrip mencoba `.venv/weasy-native` dan konfigurasi font di folder itu terlebih dahulu, lalu `WEASYPRINT_DLL_DIRECTORIES`, instalasi MSYS2 UCRT64 di drive Windows, dan lokasi bawaan WeasyPrint. Jika memakai MSYS2 di lokasi khusus dan belum punya DLL lokal proyek, atur `$env:WEASYPRINT_DLL_DIRECTORIES` ke folder `ucrt64\bin` sebelum rebuild.
+
+Jika semua lokasi gagal, pesan error menampilkan lokasi yang sudah diuji. Pastikan dependensi Python sudah terpasang dan folder Pango berasal dari instalasi x64 yang lengkap. Jika `.venv` dibuat ulang, siapkan kembali Pango melalui MSYS2 atau runtime lokal.
+
+Build edisi ini diverifikasi di Windows x64 dengan Python 3.11.0, WeasyPrint 68.0, dan Pango 1.56.4 dari [paket Windows WeasyPrint](https://github.com/Kozea/WeasyPrint/releases/tag/v68.0). Fontconfig pada lingkungan uji diarahkan ke folder font Windows. Di Linux atau macOS dengan Pango dan Fontconfig yang sudah tersedia, pasang dependensi yang sama dalam virtual environment dan jalankan `python tools/compendium/build.py` dengan Python dari lingkungan tersebut.
 
 Templat mengutamakan Noto Serif dan Noto Sans bila terpasang. Hasil uji menggunakan Georgia dan Arial lokal, dengan Times New Roman sebagai fallback glif. PDF menyematkan subset karakter yang dipakai. Repositori tidak mendistribusikan berkas font, dan konfigurasi font lain dapat mengubah pagination.
 
 ## Rebuild
 
-Aktifkan virtual environment yang sudah disiapkan, atau gunakan executable Python-nya secara langsung seperti contoh di atas. Dari root repositori, jalankan perintah ini.
+Dari PowerShell di root repositori, jalankan perintah ini untuk memperbarui PDF di `exports/`. Skrip memakai Python dari `.venv` secara langsung.
 
 ```powershell
-python tools/compendium/build.py
+.\tools\compendium\rebuild.ps1
 ```
 
-Build berikutnya berjalan offline. Renderer hanya dapat membuka aset lokal yang telah dipilih oleh pipeline. Gunakan `--output "D:\lokasi\Compendium.pdf"` untuk salinan tinjauan. Jika pembaca PDF sedang mengunci edisi lama ketika build menggantinya, tutup tab tersebut dan ulangi perintah. Berkas lama dipertahankan bila penulisan gagal.
+Untuk membuat salinan tinjauan dengan nama berbeda, jalankan perintah berikut.
+
+```powershell
+.\tools\compendium\rebuild.ps1 --output ".\exports\Compendium Preview.pdf"
+```
+
+Setelah penyiapan, rebuild berjalan offline. Renderer hanya dapat membuka aset lokal yang telah dipilih oleh pipeline. Jika pembaca PDF sedang mengunci edisi lama ketika build menggantinya, tutup tab tersebut dan ulangi perintah. Berkas lama dipertahankan bila penulisan gagal.
 
 ## Memperbarui edisi
 
@@ -40,8 +48,8 @@ Build berikutnya berjalan offline. Renderer hanya dapat membuka aset lokal yang 
 3. Rebuild dan tinjau PDF. Periksa nomor daftar isi terhadap halaman sebenarnya, navigasi dua arah profil dan papan konsep, tautan lewati spoiler, perubahan pagination, serta keterbacaan teks dan gambar. Papan konsep tetap memakai PNG asli. `print.css` dan `template.html` mengatur tata letak buku.
 
 ```powershell
-python tools/compendium/build.py --check-mirrors
-python tools/compendium/build.py --sync-mirrors
+.\tools\compendium\rebuild.ps1 --check-mirrors
+.\tools\compendium\rebuild.ps1 --sync-mirrors
 ```
 
 Pemeriksaan hanya membaca. Sinkronisasi memperbarui isi dua daerah `GENERATED V3` pada tiap profil, termasuk identitas dan cerita beserta motto. Kedua mode salinan dapat dijalankan tanpa Pango. Build biasa memeriksa salinan dan menolak drift sebelum merender PDF.

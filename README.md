@@ -54,7 +54,7 @@ Profil memuat cerita lengkap, riwayat, dan catatan desain tiap tokoh. Pengungkap
 
 ## Explore the Compendium
 
-[Buka Compendium PDF](exports/Nusantara_Dungeon_Official_Compendium.pdf) untuk membaca enam volume secara offline.
+[Buka Compendium PDF](exports/Nusantara_Dungeon_Official_Compendium.pdf) untuk membaca enam volume secara offline. Untuk membuat ulang PDF dari sumber, ikuti [panduan rebuild](tools/compendium/README.md).
 
 Mulai dari [daftar isi Official Game Compendium](docs/README.md) atau langsung ke [Public Narrative V3](docs/01-world/public-narrative.md), calon naskah publik yang masih menunggu persetujuan redaksional. Beberapa bab internal memuat spoiler dan menampilkan peringatan sebelum materi terkait.
 
