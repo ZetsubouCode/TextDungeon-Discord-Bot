@@ -26,12 +26,12 @@ Dokumen ini adalah referensi internal, bukan naskah yang wajib diperlihatkan kep
 - **TBC — To Be Confirmed / Discussed:** detail yang belum ditetapkan. Usulan di dalamnya bukan canon.
 - **Deprecated / Legacy:** konsep terdahulu yang diganti atau tidak lagi digunakan sebagai fondasi.
 
-Jika naskah publik diduga bertentangan dengan canon, catat perbedaannya untuk peninjauan pemilik proyek. Redaksi V3 dilindungi dan masih menunggu persetujuan. Perubahan redaksi atau canon memerlukan persetujuan eksplisit. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
+Jika naskah publik diduga bertentangan dengan canon, catat perbedaannya untuk peninjauan pemilik proyek. Redaksi V3 dilindungi; narasi terpadu Raden sudah disetujui pada 29 November 2026, sedangkan bagian lainnya masih menunggu persetujuan. Perubahan redaksi atau canon memerlukan persetujuan eksplisit. Referensi historis: [TextDungeon-Discord-Bot](https://github.com/ZetsubouCode/TextDungeon-Discord-Bot). [README dan kode proyek lama](../../legacy/discord-bot/README.md) berstatus **Legacy**.
 
 ### Prinsip penulisan publik
 
 - Cerita utama berdiri sendiri tanpa menjadikan satu playable character sebagai protagonis utama.
-- Prosa V3 memakai subteks, citraan, tindakan, dan benda simbolis. Profil karakter menampilkan cerita itu secara utuh, lalu memberi konteks psikologi dan kronologi dalam bagian tersendiri.
+- Profil karakter bergerak menuju Literary Character Biography: Narrative memadukan cerita, psikologi, motif, dan kronologi secara utuh tanpa Deep Dive terpisah; Gameplay membahas desain permainan. Beyond the Veil berada di akhir Narrative dan bersifat opsional. Raden telah disetujui; profil lain menunggu penyuntingan masing-masing.
 - Informasi yang pemain perlukan harus dapat dipahami tanpa membaca dokumen internal.
 - Misteri disengaja boleh tidak terjawab; kontradiksi sebab-akibat tidak boleh ditutupi dengan label misteri.
 - Detail gameplay dan kemampuan numerik tidak ditetapkan oleh dokumen ini.
@@ -150,7 +150,7 @@ Indrayani mungkin memperhatikan kabut sejak awal kemunculannya. Keempat karakter
 
 ### 5.1 Raden Mandala — The Overshadowed Prince
 
-[Profil Raden Mandala](../02-characters/raden-mandala.md) memuat cerita V3 lengkap, epigraf aktif, biografi, dan rincian kekuatan.
+[Profil Raden Mandala](../02-characters/raden-mandala.md) memuat narasi terpadu yang disetujui, epigraf aktif, dan fakta canon internal. Lingkungan istana tidak percaya pada kemampuannya; sang kakak adalah satu-satunya yang masih memedulikannya. Raden naif dan picik dalam menilai keadaan, menganggap kepedulian sebagai belas kasihan dan penolakan sebagai dorongan untuk membuktikan diri. Keyakinannya bahwa keberhasilan membuktikan kelayakan tidak sama dengan ketentuan suksesi.
 
 ### 5.2 Indrayani — The Forbidden Seeker
 
