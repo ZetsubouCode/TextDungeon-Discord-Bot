@@ -58,13 +58,11 @@
         },
         {
           "id": "indrayani", "title": "Indrayani", "profile": "indrayani", "accent": "#8770A2", "plate": "Desain Opsi 3 dengan lapisan kain ritual, studi ekspresi, aksesori, dan studi senjata.", "protected": "indrayani",
-          "parts": [
-            {"heading": "Character Deep Dive", "markdown": ""},
-            {"source": "indrayani", "section": "Riwayat dan motivasi", "heading": "Riwayat dan motivasi", "level": 4}
-          ],
+          "integratedNarrative": true,
+          "parts": [],
+          "inlineSpoiler": {"source": "indrayani", "section": "Manifestasi akhir", "id": "beyond-indrayani"},
           "profileEnd": [
-            {"source": "indrayani", "section": "Simbol dan kekuatan", "heading": "Simbol dan kekuatan", "level": 4},
-            {"source": "indrayani", "section": "Gameplay Fantasy", "heading": "Gameplay Fantasy"},
+            {"source": "indrayani", "section": "Gameplay", "heading": "Gameplay"},
             {"heading": "Art & Character Design", "markdown": ""},
             {"source": "indrayani", "section": "Catatan visual", "heading": "Catatan visual", "level": 4}
           ]
@@ -201,12 +199,6 @@
     }
   ],
   "bonus": [
-    {
-      "id": "beyond-indrayani", "title": "Indrayani",
-      "parts": [
-        {"source": "indrayani", "section": "Manifestasi akhir"}
-      ]
-    },
     {
       "id": "beyond-rastra", "title": "Rastra Sewakotma",
       "parts": [
